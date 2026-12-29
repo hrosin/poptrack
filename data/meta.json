@@ -1,1 +1,558 @@
-{"h-quality": {"fmt": "solo", "ren": 1, "jury": "Jeff et Franqey (popping).", "prize": "1 000 € en popping", "venue": "Salle des fêtes, 11 avenue Foch, 93360 Neuilly-Plaisance", "guests": "Jikay et Short-E, qualifiés d’office en top 16.", "dj": "DJ Bade et DJ Arabic Flavor. Speaker : Youval."}, "poppers-college": {"fmt": "solo", "ren": 0}, "kp-goppingen": {"fmt": "solo", "ren": 0, "venue": "NFB, Schulstraße 10, 73033 Göppingen", "jury": "aucun, ce sont les participants qui votent.", "dj": "Luiquide. MC : Traveller et KoKo."}, "kp-odori": {"fmt": "solo", "ren": 0, "venue": "AERoFAB Taproom, 21 quai des Antilles, 44200 Nantes", "jury": "Pas encore annoncé."}, "kp-serres": {"fmt": "solo", "ren": 0, "venue": "Movement Dance Center, Serres, Grèce", "guests": "Chris Kross, atelier à 14h."}, "kp-vibz": {"fmt": "solo", "ren": 0, "prize": "300 €", "venue": "VA School, 8 Coron Croix, 59770 Marly, France", "jury": "Redwan, annoncé pour le locking. Juge popping pas indiqué.", "dj": "DJ T-Bull. MC : Funky No."}, "kp-lty": {"fmt": "solo", "ren": 0, "jury": "Temps (popping).", "prize": "300 €", "dj": "Funky Elegant.", "venueNote": "adresse pas encore publiée"}, "kartel": {"fmt": "solo", "ren": 2, "venue": "B Club, rue de la Servette 6, 1201 Genève", "jury": "Noms pas trouvés (page jury à part sur le site de l’organisateur).", "guests": "Aux stages : Poppin’ Pete, GreenTeck, Hoan, Darren et Willis, Larry Bourgeois."}, "gnm": {"fmt": "solo", "ren": 2, "venue": "Concorde espace culture, avenue de l’Ain 60, 1219 Châtelaine, Suisse", "jury": "Pas encore annoncé."}, "kotf": {"fmt": "solo", "ren": 1, "prize": "800 € annoncés", "venue": "Centre culturel de Couillet, Charleroi", "venueNote": "lieu de l’édition 2025, à confirmer", "jury": "pas encore annoncé pour 2027 (en 2025 : Ykay, Frankey et Baloo)."}, "unbound": {"fmt": "solo", "ren": 1}, "kp-iampop": {"fmt": "popx", "ren": 1, "jury": "nuriabf, Tweetson et bougito.", "venue": "Cooltura, Okopowa 7, 80-748 Gdańsk, Pologne", "dj": "Kriss Boogie."}, "kp-allinadam": {"fmt": "popx", "ren": 0, "jury": "Salah"}, "kp-viana": {"fmt": "duo", "ren": 0, "jury": "parisrhiannecrossley"}, "kp-funkexp": {"fmt": "duo", "ren": 0}, "roc": {"fmt": "duo", "ren": 1}, "kp-roots": {"fmt": "funk1", "ren": 0, "venue": "Le Tetris, 33 rue du 329e RI, 76600 Le Havre", "jury": "Silex (funkstyle).", "dj": "Walkman, Big Daddy et The Dude. MC : Toretto."}, "jd-tokyo": {"fmt": "duo", "ren": 1, "venue": "Shibuya Stream Hall, Tokyo, Japon"}, "jd-it": {"fmt": "duo", "ren": 1}, "jd-nl": {"fmt": "duo", "ren": 1, "venue": "Annabel, Schiestraat 20, Rotterdam"}, "jd-be": {"fmt": "duo", "ren": 1}, "jd-uk": {"fmt": "duo", "ren": 1}, "jd-final": {"fmt": "duo", "ren": 2, "jury": "Ness (popping).", "venueNote": "salle 2027 pas encore publiée par l’organisateur"}, "lof-02": {"fmt": "popx", "ren": 0}, "lof-03": {"fmt": "popx", "ren": 0}, "lof-05": {"fmt": "popx", "ren": 0}, "lof-06": {"fmt": "popx", "ren": 0}, "jdee": {"fmt": "popx", "ren": 0, "venue": "Bahnhofstraße 21, Thannhausen, Allemagne"}, "ascension": {"fmt": "popx", "ren": 0}, "kp-loop": {"fmt": "popx", "ren": 0}, "btts": {"fmt": "popx", "ren": 1}, "ugb": {"fmt": "popx", "ren": 1}, "sous-pression": {"fmt": "popx", "ren": 1}, "sdf-winter": {"fmt": "unk", "ren": 2}, "sdf-summer": {"fmt": "unk", "ren": 2}, "kymia": {"fmt": "unk", "ren": 0}, "kp-ubattle": {"fmt": "unk", "ren": 0}, "kp-jazzy": {"fmt": "unk", "ren": 0}, "sdk": {"fmt": "unk", "ren": 1}, "focus": {"fmt": "unk", "ren": 0}, "attitude": {"fmt": "unk", "ren": 0}, "sharpshooters": {"fmt": "unk", "ren": 0, "venue": "Schouwburg Kortrijk, Courtrai, Belgique"}, "fusion": {"fmt": "unk", "ren": 0}, "blockparty": {"fmt": "unk", "ren": 0}, "nolimit": {"fmt": "none", "ren": 0}, "cdance": {"fmt": "none", "ren": 0}, "nlcontest": {"fmt": "none", "ren": 0, "venue": "Skatepark de la Rotonde, Strasbourg"}, "allstyle-smh": {"fmt": "all", "ren": 0}, "frap": {"fmt": "all", "ren": 0, "venue": "Salle des Fêtes de Fives, Lille"}, "origins": {"fmt": "all", "ren": 0}, "express": {"fmt": "all", "ren": 0}, "kas-01": {"fmt": "all", "ren": 0}, "kas-02": {"fmt": "all", "ren": 0}, "kas-03": {"fmt": "all", "ren": 0}, "kas-04": {"fmt": "all", "ren": 0}, "kas-05": {"fmt": "all", "ren": 0}, "kas-06": {"fmt": "all", "ren": 0}, "kas-07": {"fmt": "all", "ren": 0}, "kas-08": {"fmt": "all", "ren": 0}, "kas-09": {"fmt": "all", "ren": 0}, "kas-10": {"fmt": "all", "ren": 0}, "kas-11": {"fmt": "all", "ren": 0}, "kas-12": {"fmt": "all", "ren": 0}, "kas-13": {"fmt": "all", "ren": 0}, "kas-14": {"fmt": "all", "ren": 0}, "kas-15": {"fmt": "all", "ren": 0}, "kas-16": {"fmt": "all", "ren": 0}, "kas-17": {"fmt": "all", "ren": 0}, "kas-18": {"fmt": "all", "ren": 0}, "kas-19": {"fmt": "all", "ren": 0}, "kas-20": {"fmt": "all", "ren": 0}, "kas-21": {"fmt": "all", "ren": 0}, "kas-22": {"fmt": "all", "ren": 0}, "kas-23": {"fmt": "all", "ren": 0}, "kas-24": {"fmt": "all", "ren": 0}, "kas-25": {"fmt": "all", "ren": 0}, "kas-26": {"fmt": "all", "ren": 0}, "kas-27": {"fmt": "all", "ren": 0}, "kas-28": {"fmt": "all", "ren": 0}, "kas-29": {"fmt": "all", "ren": 0}, "kas-30": {"fmt": "all", "ren": 0}, "kas-31": {"fmt": "all", "ren": 0}, "kas-32": {"fmt": "all", "ren": 0}, "kas-33": {"fmt": "all", "ren": 0}, "kas-34": {"fmt": "all", "ren": 0}, "kas-35": {"fmt": "all", "ren": 0}, "kas-36": {"fmt": "all", "ren": 0}, "kas-37": {"fmt": "all", "ren": 0}, "kas-38": {"fmt": "all", "ren": 0}, "popsession-0131": {"venue": "Le Premier Lieu, 19 route de Brumath, Vendenheim", "guests": "Nelson."}, "show-macera-selestat": {"venue": "Les Tanzmatten, Sélestat"}, "show-macera-vogelgrun": {"venue": "Art’Rhena, île du Rhin, Vogelgrun"}, "show-baroque": {"venue": "Conservatoire, Cité de la musique et de la danse, Strasbourg"}, "show-witch-meyrin": {"venue": "Théâtre Forum Meyrin, Suisse"}, "show-promenade-geneve": {"venue": "Comédie de Genève, Suisse"}, "show-promenade-ludwigshafen": {"venue": "Theater im Pfalzbau, Ludwigshafen, Allemagne"}, "show-promenade-charenton": {"venue": "Théâtre des 2 Rives, Charenton-le-Pont"}, "circle-of-dancers": {"venue": "Le Point d’Eau, 17 allée René Cassin, 67540 Ostwald", "jury": "jury de professionnels, noms pas encore annoncés."}, "hit-the-lake": {"fmt": "solo", "ren": 1, "venue": "Bodenseeforum, Reichenaustr. 21, 78467 Konstanz", "venueNote": "Salle des dernières éditions, à confirmer pour 2027."}, "lbc-summertime": {"fmt": "solo", "ren": 1, "venue": "Kunstverein Wagenhalle, Innerer Nordbahnhof 1, 70191 Stuttgart", "venueNote": "Salle de 2026, à confirmer pour 2027."}, "joat-montreal-2027": {"fmt": "popx", "ren": 2}, "100-dancibel": {"fmt": "solo", "ren": 1, "venue": "Kulturwerkstatt Auf AEG, Fürther Str. 244d, 90429 Nürnberg", "venueNote": "Salle de 2026, à confirmer."}, "urban-talent-fresnes": {"fmt": "solo", "venue": "Gymnase Périquoi, Chemin de la Tour aux Chartiers, 94260 Fresnes", "venueNote": "Salle de 2026, à confirmer."}}
+{
+ "h-quality": {
+  "fmt": "solo",
+  "ren": 1,
+  "jury": "Jeff et Franqey (popping).",
+  "prize": "1 000 € en popping",
+  "venue": "Salle des fêtes, 11 avenue Foch, 93360 Neuilly-Plaisance",
+  "guests": "Jikay et Short-E, qualifiés d’office en top 16.",
+  "dj": "DJ Bade et DJ Arabic Flavor. Speaker : Youval.",
+  "insta": "https://www.instagram.com/hquality/"
+ },
+ "poppers-college": {
+  "fmt": "solo",
+  "ren": 0
+ },
+ "kp-goppingen": {
+  "fmt": "solo",
+  "ren": 0,
+  "venue": "NFB, Schulstraße 10, 73033 Göppingen",
+  "jury": "aucun, ce sont les participants qui votent.",
+  "dj": "Luiquide. MC : Traveller et KoKo.",
+  "insta": "https://www.instagram.com/traveller.1810/"
+ },
+ "kp-odori": {
+  "fmt": "solo",
+  "ren": 0,
+  "venue": "AERoFAB Taproom, 21 quai des Antilles, 44200 Nantes",
+  "jury": "Pas encore annoncé.",
+  "insta": "https://www.instagram.com/odori.session/"
+ },
+ "kp-serres": {
+  "fmt": "solo",
+  "ren": 0,
+  "venue": "Movement Dance Center, Serres, Grèce",
+  "guests": "Chris Kross, atelier à 14h.",
+  "insta": "https://www.instagram.com/groove_the_moove/"
+ },
+ "kp-vibz": {
+  "fmt": "solo",
+  "ren": 0,
+  "prize": "300 €",
+  "venue": "VA School, 8 Coron Croix, 59770 Marly, France",
+  "jury": "Redwan, annoncé pour le locking. Juge popping pas indiqué.",
+  "dj": "DJ T-Bull. MC : Funky No.",
+  "insta": "https://www.instagram.com/funkyvib_z/"
+ },
+ "kp-lty": {
+  "fmt": "solo",
+  "ren": 0,
+  "jury": "Temps (popping).",
+  "prize": "300 €",
+  "dj": "Funky Elegant.",
+  "venueNote": "adresse pas encore publiée",
+  "insta": "https://www.instagram.com/lighttheyear_battles/"
+ },
+ "kartel": {
+  "fmt": "solo",
+  "ren": 2,
+  "venue": "B Club, rue de la Servette 6, 1201 Genève",
+  "jury": "Noms pas trouvés (page jury à part sur le site de l’organisateur).",
+  "guests": "Aux stages : Poppin’ Pete, GreenTeck, Hoan, Darren et Willis, Larry Bourgeois."
+ },
+ "gnm": {
+  "fmt": "solo",
+  "ren": 2,
+  "venue": "Concorde espace culture, avenue de l’Ain 60, 1219 Châtelaine, Suisse",
+  "jury": "Pas encore annoncé.",
+  "insta": "https://www.instagram.com/groovenmove/"
+ },
+ "kotf": {
+  "fmt": "solo",
+  "ren": 1,
+  "prize": "800 € annoncés",
+  "venue": "Centre culturel de Couillet, Charleroi",
+  "venueNote": "lieu de l’édition 2025, à confirmer",
+  "jury": "pas encore annoncé pour 2027 (en 2025 : Ykay, Frankey et Baloo).",
+  "insta": "https://www.instagram.com/king_onthefloor/"
+ },
+ "unbound": {
+  "fmt": "solo",
+  "ren": 1,
+  "insta": "https://www.instagram.com/unbound.battle/"
+ },
+ "kp-iampop": {
+  "fmt": "popx",
+  "ren": 1,
+  "jury": "nuriabf, Tweetson et bougito.",
+  "venue": "Cooltura, Okopowa 7, 80-748 Gdańsk, Pologne",
+  "dj": "Kriss Boogie.",
+  "insta": "https://www.instagram.com/i.am.popping/"
+ },
+ "kp-allinadam": {
+  "fmt": "popx",
+  "ren": 0,
+  "jury": "Salah",
+  "insta": "https://www.instagram.com/academia.ana.monteiro/"
+ },
+ "kp-viana": {
+  "fmt": "duo",
+  "ren": 0,
+  "jury": "parisrhiannecrossley",
+  "insta": "https://www.instagram.com/vianabattle/"
+ },
+ "kp-funkexp": {
+  "fmt": "duo",
+  "ren": 0,
+  "insta": "https://www.instagram.com/dance_through_art/"
+ },
+ "roc": {
+  "fmt": "duo",
+  "ren": 1,
+  "insta": "https://www.instagram.com/rallyofculture/"
+ },
+ "kp-roots": {
+  "fmt": "funk1",
+  "ren": 0,
+  "venue": "Le Tetris, 33 rue du 329e RI, 76600 Le Havre",
+  "jury": "Silex (funkstyle).",
+  "dj": "Walkman, Big Daddy et The Dude. MC : Toretto.",
+  "insta": "https://www.instagram.com/battle_back_to_the_roots/"
+ },
+ "jd-tokyo": {
+  "fmt": "duo",
+  "ren": 1,
+  "venue": "Shibuya Stream Hall, Tokyo, Japon",
+  "insta": "https://www.instagram.com/juste_debout_tokyo/"
+ },
+ "jd-it": {
+  "fmt": "duo",
+  "ren": 1,
+  "insta": "https://www.instagram.com/justedebout_officiel/"
+ },
+ "jd-nl": {
+  "fmt": "duo",
+  "ren": 1,
+  "venue": "Annabel, Schiestraat 20, Rotterdam",
+  "insta": "https://www.instagram.com/justedebout_officiel/"
+ },
+ "jd-be": {
+  "fmt": "duo",
+  "ren": 1,
+  "insta": "https://www.instagram.com/justedebout_officiel/"
+ },
+ "jd-uk": {
+  "fmt": "duo",
+  "ren": 1,
+  "insta": "https://www.instagram.com/justedebout_officiel/"
+ },
+ "jd-final": {
+  "fmt": "duo",
+  "ren": 2,
+  "jury": "Ness (popping).",
+  "venueNote": "salle 2027 pas encore publiée par l’organisateur",
+  "insta": "https://www.instagram.com/justedebout_officiel/"
+ },
+ "lof-02": {
+  "fmt": "popx",
+  "ren": 0,
+  "insta": "https://www.instagram.com/p/DhTKyCiKYzD/"
+ },
+ "lof-03": {
+  "fmt": "popx",
+  "ren": 0,
+  "insta": "https://www.instagram.com/p/DhTKyCiKYzD/"
+ },
+ "lof-05": {
+  "fmt": "popx",
+  "ren": 0,
+  "insta": "https://www.instagram.com/p/DhTKyCiKYzD/"
+ },
+ "lof-06": {
+  "fmt": "popx",
+  "ren": 0,
+  "insta": "https://www.instagram.com/p/DhTKyCiKYzD/"
+ },
+ "jdee": {
+  "fmt": "popx",
+  "ren": 0,
+  "venue": "Bahnhofstraße 21, Thannhausen, Allemagne",
+  "insta": "https://www.instagram.com/jdeebattle/"
+ },
+ "ascension": {
+  "fmt": "popx",
+  "ren": 0,
+  "insta": "https://www.instagram.com/_battle.ascension_/"
+ },
+ "kp-loop": {
+  "fmt": "popx",
+  "ren": 0,
+  "insta": "https://www.instagram.com/loopthebreak/"
+ },
+ "btts": {
+  "fmt": "popx",
+  "ren": 1,
+  "insta": "https://www.instagram.com/backtothestylebts/"
+ },
+ "ugb": {
+  "fmt": "popx",
+  "ren": 1,
+  "insta": "https://www.instagram.com/ugbcontest/"
+ },
+ "sous-pression": {
+  "fmt": "popx",
+  "ren": 1,
+  "insta": "https://www.instagram.com/p/DgvGq28uGvL/"
+ },
+ "sdf-winter": {
+  "fmt": "unk",
+  "ren": 2,
+  "insta": "https://www.instagram.com/summerdanceforever/"
+ },
+ "sdf-summer": {
+  "fmt": "unk",
+  "ren": 2,
+  "insta": "https://www.instagram.com/summerdanceforever/"
+ },
+ "kymia": {
+  "fmt": "unk",
+  "ren": 0
+ },
+ "kp-ubattle": {
+  "fmt": "unk",
+  "ren": 0,
+  "insta": "https://www.instagram.com/u.n.i.t.y_proiektua/"
+ },
+ "kp-jazzy": {
+  "fmt": "unk",
+  "ren": 0,
+  "insta": "https://www.instagram.com/jazzy_battle/"
+ },
+ "sdk": {
+  "fmt": "unk",
+  "ren": 1
+ },
+ "focus": {
+  "fmt": "unk",
+  "ren": 0
+ },
+ "attitude": {
+  "fmt": "unk",
+  "ren": 0,
+  "insta": "https://www.instagram.com/mily14.kwa/"
+ },
+ "sharpshooters": {
+  "fmt": "unk",
+  "ren": 0,
+  "venue": "Schouwburg Kortrijk, Courtrai, Belgique",
+  "insta": "https://www.instagram.com/sharpshooterssb/"
+ },
+ "fusion": {
+  "fmt": "unk",
+  "ren": 0,
+  "insta": "https://www.instagram.com/fusion_battle/"
+ },
+ "blockparty": {
+  "fmt": "unk",
+  "ren": 0
+ },
+ "nolimit": {
+  "fmt": "none",
+  "ren": 0,
+  "insta": "https://www.instagram.com/no_limit_dancebattle/"
+ },
+ "cdance": {
+  "fmt": "none",
+  "ren": 0,
+  "insta": "https://www.instagram.com/cdance_school_/"
+ },
+ "nlcontest": {
+  "fmt": "none",
+  "ren": 0,
+  "venue": "Skatepark de la Rotonde, Strasbourg",
+  "insta": "https://www.instagram.com/nl_contest/"
+ },
+ "allstyle-smh": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/p/DgX33c-xtx7/"
+ },
+ "frap": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "Salle des Fêtes de Fives, Lille",
+  "insta": "https://www.instagram.com/flowlille/"
+ },
+ "origins": {
+  "fmt": "all",
+  "ren": 0
+ },
+ "express": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/express_yourself_battle/"
+ },
+ "kas-01": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/breakinschool/"
+ },
+ "kas-02": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/mchiphopcontest/"
+ },
+ "kas-03": {
+  "fmt": "all",
+  "ren": 0
+ },
+ "kas-04": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/battle_sensation/"
+ },
+ "kas-05": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/stricthiphop/"
+ },
+ "kas-06": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/lmxevent/"
+ },
+ "kas-07": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/salontattoo43/"
+ },
+ "kas-08": {
+  "fmt": "all",
+  "ren": 0
+ },
+ "kas-09": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/supremelegacycrew/"
+ },
+ "kas-10": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/collectif_ultimatum/"
+ },
+ "kas-11": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/flowlille/"
+ },
+ "kas-12": {
+  "fmt": "all",
+  "ren": 0
+ },
+ "kas-13": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/the_underground_asso/"
+ },
+ "kas-14": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/battle_whoyouwant/"
+ },
+ "kas-15": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/alabonheur_asso/"
+ },
+ "kas-16": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/tellastoryswitzerland/"
+ },
+ "kas-17": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/ragnarok.arena/"
+ },
+ "kas-18": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/one__soc/"
+ },
+ "kas-19": {
+  "fmt": "all",
+  "ren": 0
+ },
+ "kas-20": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/boiscoland/"
+ },
+ "kas-21": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/cie.tsn/"
+ },
+ "kas-22": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/churchbattle/"
+ },
+ "kas-23": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/shadowinthecircle.milano/"
+ },
+ "kas-24": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/hhday_urbandancefestival/"
+ },
+ "kas-25": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/dancebattle.fl/"
+ },
+ "kas-26": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/housemusicanddancefestival/"
+ },
+ "kas-27": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/b_in_the_game/"
+ },
+ "kas-28": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/skillzoo_danceschool/"
+ },
+ "kas-29": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/udo.france/"
+ },
+ "kas-30": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/josebeatsurfer/"
+ },
+ "kas-31": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/breakingborabattle/"
+ },
+ "kas-32": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/makeyourmove.urbanfestival/"
+ },
+ "kas-33": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/madclash.thebattle/"
+ },
+ "kas-34": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/creart.battle/"
+ },
+ "kas-35": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/xfera__battle/"
+ },
+ "kas-36": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/bolo1move/"
+ },
+ "kas-37": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/rhythm_revolution/"
+ },
+ "kas-38": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/battleofthecapital/"
+ },
+ "popsession-0131": {
+  "venue": "Le Premier Lieu, 19 route de Brumath, Vendenheim",
+  "guests": "Nelson.",
+  "insta": "https://www.instagram.com/the_popsession/"
+ },
+ "show-macera-selestat": {
+  "venue": "Les Tanzmatten, Sélestat"
+ },
+ "show-macera-vogelgrun": {
+  "venue": "Art’Rhena, île du Rhin, Vogelgrun"
+ },
+ "show-baroque": {
+  "venue": "Conservatoire, Cité de la musique et de la danse, Strasbourg"
+ },
+ "show-witch-meyrin": {
+  "venue": "Théâtre Forum Meyrin, Suisse",
+  "insta": "https://www.instagram.com/annenguyen.cieparterre/"
+ },
+ "show-promenade-geneve": {
+  "venue": "Comédie de Genève, Suisse",
+  "insta": "https://www.instagram.com/annenguyen.cieparterre/"
+ },
+ "show-promenade-ludwigshafen": {
+  "venue": "Theater im Pfalzbau, Ludwigshafen, Allemagne",
+  "insta": "https://www.instagram.com/annenguyen.cieparterre/"
+ },
+ "show-promenade-charenton": {
+  "venue": "Théâtre des 2 Rives, Charenton-le-Pont",
+  "insta": "https://www.instagram.com/annenguyen.cieparterre/"
+ },
+ "circle-of-dancers": {
+  "venue": "Le Point d’Eau, 17 allée René Cassin, 67540 Ostwald",
+  "jury": "jury de professionnels, noms pas encore annoncés."
+ },
+ "hit-the-lake": {
+  "fmt": "solo",
+  "ren": 1,
+  "venue": "Bodenseeforum, Reichenaustr. 21, 78467 Konstanz",
+  "venueNote": "Salle des dernières éditions, à confirmer pour 2027.",
+  "insta": "https://www.instagram.com/hitthelakebattle/"
+ },
+ "lbc-summertime": {
+  "fmt": "solo",
+  "ren": 1,
+  "venue": "Kunstverein Wagenhalle, Innerer Nordbahnhof 1, 70191 Stuttgart",
+  "venueNote": "Salle de 2026, à confirmer pour 2027."
+ },
+ "joat-montreal-2027": {
+  "fmt": "popx",
+  "ren": 2,
+  "insta": "https://www.instagram.com/joat.festival/"
+ },
+ "100-dancibel": {
+  "fmt": "solo",
+  "ren": 1,
+  "venue": "Kulturwerkstatt Auf AEG, Fürther Str. 244d, 90429 Nürnberg",
+  "venueNote": "Salle de 2026, à confirmer.",
+  "insta": "https://www.instagram.com/100dancibel_official/"
+ },
+ "urban-talent-fresnes": {
+  "fmt": "solo",
+  "venue": "Gymnase Périquoi, Chemin de la Tour aux Chartiers, 94260 Fresnes",
+  "venueNote": "Salle de 2026, à confirmer.",
+  "insta": "https://www.instagram.com/battle_urbantalent/"
+ },
+ "ptf-0117": {
+  "insta": "https://www.instagram.com/popthatfonk/"
+ },
+ "movement-arena-augst-2027": {
+  "insta": "https://www.instagram.com/themovementarena/"
+ },
+ "soul-cypher-swiss-2027": {
+  "insta": "https://www.instagram.com/soulcypherswiss/"
+ },
+ "dance-is-beautiful-basel": {
+  "insta": "https://www.instagram.com/idancebeautiful/"
+ }
+}

@@ -79,7 +79,10 @@ h2{font:400 23px Shrikhand,cursive;margin:20px 0 8px;color:var(--gold)}#list h2:
 .verify ul{margin:0;padding-left:18px;opacity:.85}.ev p{margin:4px 0 0;font-size:14px}
 .links{display:flex;flex-wrap:wrap;gap:14px;margin-top:4px;font-size:13px}.links button{background:none;border:0;padding:0;color:var(--gold);text-decoration:underline;border-radius:0}
 .star{align-self:start;padding:4px 10px}.empty{color:var(--mute)}
-.trip{grid-column:2/-1;font-size:14px}.trip summary,#car summary{cursor:pointer;color:var(--gold);font-weight:600}
+.trip{grid-column:1/-1;font-size:14px;background:var(--panel);border-radius:14px;padding:4px 12px 12px}
+.way{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;padding:8px 0;border-bottom:1px solid var(--line)}.way .time{color:var(--mute);text-align:right}.way .cost{grid-column:1/-1;font-weight:800;font-size:16px;color:var(--gold)}.way .cost:empty{display:none}.way .cost.none{font-size:14px;color:var(--mute);font-weight:400}
+.trip .chips{margin-top:10px}.trip .chips a{padding:8px 12px}.trip details{margin-top:12px}.trip .box{padding:0}
+.insta{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--show);color:var(--ink);border-radius:999px;padding:6px 12px;text-decoration:none;font-weight:600;font-size:13px;overflow-wrap:anywhere}.insta svg{color:var(--show);flex:none}.row2 .insta{margin-top:8px;color:#1f0f2b;border-color:#a3195b}.row2 .insta svg{color:#a3195b}.links{align-items:center}.trip summary,#car summary{cursor:pointer;color:var(--gold);font-weight:600}
 .box{background:var(--panel);border-radius:14px;padding:12px;margin-top:8px}.box h4{margin:0 0 4px;font-size:14px}.box h4+p{margin-top:0}.box h4:not(:first-child){margin-top:12px}
 .fare{display:flex;flex-direction:column;gap:1px;padding:8px 0;border-top:1px solid var(--line)}.fare .cost{font-weight:800}
 .sum{width:100%;border-collapse:collapse;margin:6px 0}.sum td{padding:2px 0}.sum td:last-child{text-align:right;white-space:nowrap}.sum tr.total td{border-top:1px solid var(--line);font-weight:800;padding-top:5px}
@@ -253,60 +256,68 @@ function showSheet(c){open=c.id;const s=$('sheet');s.hidden=false;s.textContent=
 function onMap(e){showTab('carte');closeSheet();const[px,py]=proj([e.lon,e.lat]),k=Math.min(Math.max(T.k,120),350);
  svg.call(zoom.transform,d3.zoomIdentity.translate(W/2,H*.35).scale(k).translate(-px,-py));
  const c=clusters().find(c=>c.v.some(v=>v.id===e.id));if(c)showSheet(c)}
-let trips={},transit={},openTrips=new Set();
+let trips={},transit={},gares=[],openTrips=new Set();
 const eur=n=>Math.round(n).toLocaleString('fr-FR')+' €';
 const dur=m=>m<60?m+' min':Math.floor(m/60)+' h '+String(m%60).padStart(2,'0');
 const num=(id,d)=>{const v=parseFloat($(id).value);return v>0?v:d};
 function tripOf(e){if(!has(e)||e.zone==='Japon'||e.zone==='Monde'||km(e)>1500)return null;const t=trips[e.lat+','+e.lon];if(t)return t;const k=Math.round(km(e)*1.3);return{km:k,min:Math.round(k/90*60),toll:null,rough:true}}
 function links(list){const w=el('div','chips');for(const[n,u]of list){const a=el('a',null,n);a.href=u;a.target='_blank';a.rel='noopener';w.append(a)}return w}
 function carCost(e){const t=tripOf(e);if(!t||t.km<=15)return null;return{km:2*t.km,eur:2*t.km*num('conso',7)/100*num('fuel',1.89)+2*(t.toll||0)+(t.vig?t.vig.eur:0),partial:t.toll==null}}
-function tripBox(e){const box=el('div','box'),city=String(e.city).split('(')[0].trim(),q=encodeURIComponent(city),short=encodeURIComponent(city.split(',')[0].trim()),t=tripOf(e);
- const x=info(e),dest=x.venue?encodeURIComponent(x.venue):q,gm=mode=>'https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(addr())+'&destination='+dest+'&travelmode='+mode;
- box.append(el('h4',null,'Lieu'),el('p',null,x.venue?x.venue+(x.venueNote?' ('+x.venueNote+')':''):'Salle pas encore connue'+(x.venueNote?' : '+x.venueNote:'')+'. Les liens vont jusqu’à la ville.'));
- const when=e.date&&e.date>=today?e.date:'';
- if(t){box.append(el('h4',null,'En voiture'));
-  box.append(el('p',null,(t.rough?'Estimation grossière : environ ':'')+t.km.toLocaleString('fr-FR')+' km, '+dur(t.min)+' l’aller, sans les bouchons'+(x.venue?' (calcul jusqu’au centre-ville ; l’itinéraire Google Maps va jusqu’à la salle).':'.')));
-  if(t.km>15){const pax=Math.floor(num('pax',1)),fuel=2*t.km*num('conso',7)/100*num('fuel',1.89),tab=el('table','sum');let total=fuel;
-   const row=(a,b,c)=>{const r=el('tr',c);r.append(el('td',null,a),el('td',null,b));tab.append(r)};
-   row('Carburant',eur(fuel));
-   if(t.toll==null)row('Péages','à vérifier');else{row('Péages (ordre de grandeur)',t.toll?'≈ '+eur(2*t.toll):'0 €');total+=2*t.toll}
-   if(t.vig){row(t.vig.label,eur(t.vig.eur));total+=t.vig.eur}
-   row('Total aller-retour'+(t.extra||t.toll==null?', hors frais non comptés':''),'≈ '+eur(total),'total');
-   if(pax>1)row('Par personne, à '+pax,'≈ '+eur(total/pax));box.append(tab)}
-  if(t.note)box.append(el('p','meta',t.note));
-  box.append(links([['Itinéraire Google Maps',gm('driving')],['Péages sur ViaMichelin','https://www.viamichelin.fr/']]))
-  const gmNt='https://maps.google.com/maps?saddr='+encodeURIComponent(addr())+'&daddr='+dest+'&dirflg=t';
-  if(t.toll===0)box.append(el('p','meta','Aucun péage compté sur cet itinéraire : pas besoin d’une 2e option.'));
-  else{box.append(el('h4',null,'En voiture, sans péage'));
-   const n=t.nt;
-   if(n){const diff=n.min-t.min;
-    box.append(el('p',null,n.km.toLocaleString('fr-FR')+' km, '+dur(n.min)+' l’aller'+(diff>0?', soit '+dur(diff)+' de plus qu’avec péage.':'.')));
-    if(n.km>15){const pax=Math.floor(num('pax',1)),fuel=2*n.km*num('conso',7)/100*num('fuel',1.89),tab=el('table','sum');let total=fuel;
-     const row=(a,b,c)=>{const r=el('tr',c);r.append(el('td',null,a),el('td',null,b));tab.append(r)};
-     row('Carburant',eur(fuel));row('Péages','0 €');
-     if(t.vig){row(t.vig.label+(/Suisse/.test(t.vig.label)?', si tu prends les autoroutes suisses':''),eur(t.vig.eur));total+=t.vig.eur}
-     row('Total aller-retour','≈ '+eur(total),'total');
-     if(pax>1)row('Par personne, à '+pax,'≈ '+eur(total/pax));box.append(tab)}}
-   else box.append(el('p',null,'Durée pas encore calculée : le lien ci-dessous ouvre Google Maps avec les péages évités.'));
-   box.append(links([['Itinéraire sans péage',gmNt]]))}
-  }
- box.append(el('h4',null,t?'En train, bus ou avion':'En avion'));
- const l=[];if(t)l.push(['Google Maps transports',gm('transit')]);
- if(!t||t.km>15){l.push(['Comparer sur Rome2Rio','https://www.rome2rio.com/map/'+encodeURIComponent(addr())+'/'+short],['Vols sur Google Flights','https://www.google.com/travel/flights?q='+encodeURIComponent('Flights from Strasbourg to '+city+(when?' on '+when:''))]);
-  if(t)l.push(['BlaBlaCar','https://www.blablacar.fr/search?fn=Eckbolsheim&tn='+short+(when?'&db='+when:'')],['SNCF Connect','https://www.sncf-connect.com/'],['Trainline','https://www.thetrainline.com/fr'],['FlixBus','https://www.flixbus.fr/'],['Omio','https://www.omio.fr/'])}
- const tr=transit[e.id];
- if(tr){for(const r of tr.rows){const d=el('div','fare');d.append(el('b',null,r.mode+', '+r.time),el('span','cost',r.price));if(r.detail)d.append(el('span','meta',r.detail));box.append(d)}
-  if(tr.note)box.append(el('p','meta',tr.note));
-  box.append(el('p','meta','Prix relevés le '+tr.on+' (Trainline, Kiwi, FlixBus), 1 adulte, sans carte de réduction ni abonnement. Ils changent : vérifier avant d’acheter.'));
-  if(tr.link)box.append(links([tr.link]))}
- else if(!t||t.km>15)box.append(el('p','meta','Prix pas encore relevés pour ce battle.'));
- box.append(links(l));
- if(!t||t.km>15)box.append(el('p','meta','Prix du jour sur ces sites. Aéroports proches : Strasbourg, Bâle-Mulhouse, Karlsruhe.'));
+// « Augst (Bâle), Suisse » devient « Augst, Bâle, Suisse » : les sites de voyage ne lisent pas les parenthèses
+const place=e=>String(e.city).replace(/\s*\(à confirmer\)/,'').replace(/\s*\(([^)]+)\)/,', $1');
+const away=(e,lat,lon)=>d3.geoDistance([e.lon,e.lat],[lon,lat])*6371;
+function nearest(e,list,max){let best=null,d=max;for(const s of list){const k=away(e,s[1],s[2]);if(k<d){d=k;best=s}}return best}
+const station=e=>{const paris=gares.find(g=>g[0]==='Paris');return paris&&away(e,paris[1],paris[2])<45?paris:nearest(e,gares,45)};
+const AIRPORTS=[['Nantes',47.15,-1.61,'NTE'],['Bordeaux',44.83,-.72,'BOD'],['Toulouse',43.63,1.36,'TLS'],['Montpellier',43.58,3.96,'MPL'],['Marseille',43.44,5.22,'MRS'],['Nice',43.66,7.21,'NCE'],['Barcelone',41.3,2.08,'BCN'],['Bilbao',43.3,-2.91,'BIO'],['Madrid',40.47,-3.56,'MAD'],['Porto',41.24,-8.68,'OPO'],['Lisbonne',38.77,-9.13,'LIS'],['Londres',51.47,-.45,'LON'],['Amsterdam',52.31,4.76,'AMS'],['Berlin',52.36,13.5,'BER'],['Hambourg',53.63,9.99,'HAM'],['Copenhague',55.62,12.65,'CPH'],['Vienne',48.11,16.57,'VIE'],['Prague',50.1,14.26,'PRG'],['Gdańsk',54.38,18.47,'GDN'],['Kaunas',54.96,24.08,'KUN'],['Helsinki',60.32,24.96,'HEL'],['Thessalonique',40.52,22.97,'SKG'],['Bologne',44.53,11.29,'BLQ'],['Pise',43.68,10.4,'PSA'],['Rome',41.8,12.25,'FCO'],['Venise',45.5,12.35,'VCE'],['Trieste',45.83,13.47,'TRS'],['Tokyo',35.55,139.78,'TYO'],['Montréal',45.47,-73.74,'YMQ']];
+function tripLinks(e,t){const x=info(e),dest=encodeURIComponent(x.venue||place(e)),to=encodeURIComponent(place(e)),when=e.date&&e.date>=today?e.date:'',l=[];
+ const gm=mode=>'https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(addr())+'&destination='+dest+'&travelmode='+mode;
+ if(t){l.push(['Itinéraire voiture',gm('driving')]);
+  if(t.toll!==0&&t.km>15)l.push(['Voiture sans péage',gm('driving')+'&avoid=tolls']);
+  l.push(['Transports en commun',gm('transit')])}
+ if(t&&t.km<=15)return links(l);
+ const g=t&&t.km>40&&station(e);
+ if(g)l.push(['Train vers '+g[0],when?'https://www.thetrainline.com/book/results?journeySearchType=single&origin=urn%3Atrainline%3Ageneric%3Aloc%3A153&destination=urn%3Atrainline%3Ageneric%3Aloc%3A'+g[3]+'&outwardDate='+when+'T05%3A00%3A00&outwardDateType=departAfter&passengers%5B%5D=1990-01-01':'']);
+ if(t){l.push(['Tout comparer (Rome2Rio)','https://www.rome2rio.com/map/Strasbourg/'+to]);
+  if(t.km<1200)l.push(['Covoiturage BlaBlaCar','https://www.blablacar.fr/search?fn=Strasbourg&tn='+to+(when?'&db='+when:'')])}
+ if(!t||t.km>500){const a=nearest(e,AIRPORTS,120);
+  if(a)l.push(['Vols vers '+a[0],'https://www.google.com/travel/flights?hl=fr&curr=EUR&q='+encodeURIComponent('Flights from '+(away(e,48.58,7.75)>3000?'PAR':'SXB')+' to '+a[3]+(when?' on '+when:''))])}
+ return links(l.filter(i=>i[1]))}
+function routeCost(t,free){const r=free?t.nt:t,vig=t.vig?t.vig.eur:0,fuel=2*r.km*num('conso',7)/100*num('fuel',1.89),toll=free?0:2*(t.toll||0);return{fuel,toll,vig,total:fuel+toll+vig}}
+function tripBlock(e){const box=el('div','trip'),t=tripOf(e),tr=transit[e.id],near=t&&t.km<=15;
+ const row=(mode,time,price,none)=>{const d=el('div','way');d.append(el('b',null,mode),el('span','time',time),el('span','cost'+(none?' none':''),price.replace(/ €/g,'\u00a0€')));box.append(d)};
+ if(t){const c=routeCost(t),free=t.nt&&t.toll!==0&&!near;
+  row(near?'Voiture':free?'Voiture, péage':'Voiture',(t.rough?'environ ':'')+dur(t.min),near?'':'≈ '+eur(c.total)+' A/R'+(t.toll==null?', hors péages':t.extra?', hors traversée':''));
+  if(free)row('Sans péage',dur(t.nt.min),'≈ '+eur(routeCost(t,true).total)+' A/R')}
+ if(tr)tr.rows.forEach(r=>row(r.mode,r.time,r.price,/pas relevé/.test(r.price)));
+ else if(!near)row(!t?'Avion':t.km>500?'Train, bus, avion':'Train, bus','','prix pas encore relevés',true);
+ box.append(tripLinks(e,t));
+ if(tr&&tr.link)box.lastChild.append(...links([tr.link]).children);
+ if(near)return box;
+ const det=el('details'),fill=()=>{if(det.children.length<2)det.append(tripMore(e,t,tr))};
+ if(t||tr){det.append(el('summary',null,'Détail des prix'));if(openTrips.has(e.id)){det.open=true;fill()}
+  det.ontoggle=()=>{if(det.open){openTrips.add(e.id);fill()}else openTrips.delete(e.id)};box.append(det)}
  return box}
+function tripMore(e,t,tr){const box=el('div','box'),pax=Math.floor(num('pax',1));
+ if(t){for(const free of t.nt&&t.toll!==0?[false,true]:[false]){const c=routeCost(t,free),r=free?t.nt:t,tab=el('table','sum'),row=(a,b,k)=>{const l=el('tr',k);l.append(el('td',null,a),el('td',null,b));tab.append(l)};
+   box.append(el('h4',null,free?'Voiture, sans péage':'Voiture'),el('p','meta',(t.rough?'Estimation grossière : ':'')+r.km.toLocaleString('fr-FR')+' km et '+dur(r.min)+' l’aller, sans les bouchons.'));
+   row('Carburant A/R',eur(c.fuel));
+   row('Péages A/R',free||t.toll===0?'0 €':t.toll==null?'à vérifier':'≈ '+eur(c.toll));
+   if(t.vig)row(t.vig.label+(free&&/Suisse/.test(t.vig.label)?', si tu prends les autoroutes suisses':''),eur(t.vig.eur));
+   row('Total'+(t.extra||(!free&&t.toll==null)?', hors frais non comptés':''),'≈ '+eur(c.total),'total');
+   if(pax>1)row('Par personne, à '+pax,'≈ '+eur(c.total/pax));box.append(tab)}
+  if(t.note)box.append(el('p','meta',t.note))}
+ if(tr){for(const r of tr.rows)if(r.detail)box.append(el('h4',null,r.mode),el('p','meta',r.detail));
+  if(tr.note)box.append(el('p','meta',tr.note));
+  box.append(el('p','meta','Prix relevés le '+tr.on+', 1 adulte, sans carte ni abonnement.'))}
+ return box}
+function instaLink(e){const u=info(e).insta||(/^https:\/\/www\.instagram\.com\//.test(e.url||'')?e.url:'');if(!/^https:\/\/www\.instagram\.com\/[\w.\/-]+$/.test(u))return null;
+ const a=el('a','insta'),post=/\/(p|reel)\//.test(u);a.href=u;a.target='_blank';a.rel='noopener';
+ a.innerHTML='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg>';
+ a.append(post?'Post Instagram':'@'+u.split('/')[3]);a.setAttribute('aria-label','Instagram : '+(post?'post de l’événement':u.split('/')[3]));return a}
 function card(e,prefix='ev-'){const c=el('article','ev'+(e.type!=='battle'?' '+e.type:'')),d=el('div','date');c.id=prefix+e.id;
  if(e.date){const x=day(e.date);d.append(el('b',null,x.getDate()),el('span',null,x.toLocaleDateString('fr-FR',{month:'short'})))}else d.append(el('b',null,'?'),el('span',null,'à venir'));
  const b=el('div');b.append(el('h3',null,e.name));
- const road=tripOf(e),bits=[e.city,road&&road.km>15&&!road.rough?road.km.toLocaleString('fr-FR')+' km et '+dur(road.min)+' en voiture':far(e)].filter(Boolean);if(e.date)bits.push(day(e.date).toLocaleDateString('fr-FR',{weekday:'long'}));
+ const road=tripOf(e),bits=[e.city,road&&road.km>15&&!road.rough?road.km.toLocaleString('fr-FR')+' km':far(e)].filter(Boolean);if(e.date)bits.push(day(e.date).toLocaleDateString('fr-FR',{weekday:'long'}));
  if(e.end)bits.push('jusqu’au '+day(e.end).toLocaleDateString('fr-FR',{day:'numeric',month:'long'}));
  b.append(el('div','meta',bits.join(', ')),el('p',null,e.info));
  const x=info(e),p=prio(e);
@@ -319,16 +330,15 @@ function card(e,prefix='ev-'){const c=el('article','ev'+(e.type!=='battle'?' '+e
  if(x.dj)b.append(el('p','meta','DJ : '+x.dj));
  const chk=[];if(!e.date)chk.push('la date');if(!x.venue||x.venueNote)chk.push('la salle');if(e.type==='battle'&&!x.jury)chk.push('le jury');if(e.popping==='À vérifier')chk.push('la catégorie popping');chk.push(e.type==='battle'?'l’inscription et les horaires':'les horaires et la réservation');
  const vb=el('div','verify');vb.append(el('strong',null,'⚠ À vérifier auprès de l’organisateur'));const ul=el('ul');chk.forEach(t=>ul.append(el('li',null,t.charAt(0).toUpperCase()+t.slice(1))));vb.append(ul);b.append(vb);
- const links=el('div','links');
- if(/^https:\/\//.test(e.url||'')){const a=el('a',null,'Voir la source');a.href=e.url;a.target='_blank';a.rel='noopener';links.append(a)}
+ const links=el('div','links'),ig=instaLink(e);if(ig)links.append(ig);
+ if(/^https:\/\//.test(e.url||'')&&!(ig&&/instagram\.com/.test(e.url))){const a=el('a',null,'Voir la source');a.href=e.url;a.target='_blank';a.rel='noopener';links.append(a)}
  if(e.date){const a=el('a',null,'Ajouter à mon agenda');a.href=gcal(e);a.target='_blank';a.rel='noopener';links.append(a)}
  if(has(e)){const m=el('button',null,'Voir sur la carte');m.onclick=()=>onMap(e);links.append(m)}b.append(links);
  const s=el('button','star',favs.has(e.id)?'★':'☆');s.setAttribute('aria-pressed',favs.has(e.id));s.setAttribute('aria-label','Garder '+e.name);
  s.onclick=()=>{favs.has(e.id)?favs.delete(e.id):favs.add(e.id);try{localStorage.setItem('radar-favs',JSON.stringify([...favs]))}catch(_){}render()};
  if(e.date){const g=el('button','go',going.has(e.id)?'✓ J’y vais':'J’y vais');g.setAttribute('aria-pressed',going.has(e.id));g.onclick=()=>{toggleGo(e);render()};b.append(g)}
  c.append(d,b,s);
- if(has(e)){const det=el('details','trip');det.append(el('summary',null,'Trajet et prix'));const fill=()=>{if(det.children.length<2)det.append(tripBox(e))};
-  if(openTrips.has(e.id)){det.open=true;fill()}det.ontoggle=()=>{if(det.open){openTrips.add(e.id);fill()}else openTrips.delete(e.id)};c.append(det)}
+ if(has(e))c.append(tripBlock(e));
  return c}
 try{const v=JSON.parse(localStorage.getItem('radar-clio')||'{}');for(const id of['conso','fuel','pax','start'])if(v[id])$(id).value=v[id]}catch(_){}
 ['conso','fuel','pax','start'].forEach(id=>$(id).addEventListener('change',()=>{try{localStorage.setItem('radar-clio',JSON.stringify({conso:$('conso').value,fuel:$('fuel').value,pax:$('pax').value,start:$('start').value}))}catch(_){}render()}));
@@ -356,9 +366,10 @@ function drawDeck(){const q=queue(),deck=$('deck');deck.textContent='';
  let month='';
  for(const e of q.slice(0,shownN)){const m=e.date.slice(0,7);if(m!==month){month=m;deck.append(el('h2',null,cap(day(m+'-01').toLocaleDateString('fr-FR',{month:'long',year:'numeric'}))))}
   const x=info(e),road=tripOf(e),c=el('article','row2 r'+prio(e));
-  c.append(el('div','when',longDay(e.date)+', '+inDays(e.date)),el('h3',null,e.name),el('p',null,(x.venue||e.city)+(road&&road.km>15&&!road.rough?', '+dur(road.min)+' en voiture':'')),el('p',null,'Priorité '+prio(e)+', '+FMT[fmtOf(e)]+'.'));
+  c.append(el('div','when',longDay(e.date)+', '+inDays(e.date)),el('h3',null,e.name),el('p',null,(x.venue||e.city)+(road&&road.km>15&&!road.rough?', '+dur(road.min)+' en voiture, ≈ '+eur(carCost(e).eur)+' A/R':'')),el('p',null,'Priorité '+prio(e)+', '+FMT[fmtOf(e)]+'.'));
   if(x.guests)c.append(el('p','star-line','Têtes d’affiche : '+x.guests));
   c.append(el('p',null,'Jury : '+(x.jury||'pas trouvé pour l’instant.')));
+  const ig=instaLink(e);if(ig)c.append(ig);
   const ch=el('div','choice');for(const[w,t,k]of[['yes','J’y vais','main'],['keep','Ça m’intéresse',''],['no','Pas pour moi','']]){const b=el('button',k,t);b.onclick=()=>decide(e,w);ch.append(b)}c.append(ch);deck.append(c)}
  if(q.length>shownN){const b=el('button',null,'Voir la suite ('+(q.length-shownN)+')');b.onclick=()=>{shownN+=8;drawDeck()};deck.append(b)}}
 function decide(e,what){history_.push(e.id);if(what==='no')skipped.add(e.id);else favs.add(e.id);if(what==='yes'){going.add(e.id);calAdd(e)}save();drawDeck();render()}
@@ -431,12 +442,12 @@ showTab(location.hash.slice(1),true);
 fetch('data/base.json').then(r=>r.json()).then(b=>{base={land:toPath(b.land,true),lakes:toPath(b.lakes,true),rivers:toPath(b.rivers),towns:[]};
  return fetch('data/roads.json').then(r=>r.json()).then(o=>{base.towns=o.towns;roads=o.roads.map(l=>toPath(l));if(tab==='carte')drawMap()})}).catch(()=>{});
 // Données : relues au lancement, puis au retour dans l'appli.
-const DATA=['transit','trips','meta','events','sync'],seen={};let lastLoad=0,updated='';
+const DATA=['gares','transit','trips','meta','events','sync'],seen={};let lastLoad=0,updated='';
 function drawStatus(){$('status').textContent='Battles, shows et jams à venir.'+(updated?' Mis à jour le '+updated+'.':'')+(navigator.onLine?'':' Hors connexion.')}
 async function loadData(){lastLoad=Date.now();
  const got=await Promise.all(DATA.map(n=>fetch('data/'+n+'.json').then(r=>r.ok?r.text():null).catch(()=>null)));
  const fresh={};DATA.forEach((n,i)=>{if(got[i]==null||got[i]===seen[n])return;try{fresh[n]=JSON.parse(got[i]);seen[n]=got[i]}catch(_){}});
- if(fresh.transit)transit=fresh.transit;if(fresh.trips)trips=fresh.trips;if(fresh.meta)meta=fresh.meta;if(fresh.sync)updated=fresh.sync.updated||'';
+ if(fresh.gares)gares=fresh.gares;if(fresh.transit)transit=fresh.transit;if(fresh.trips)trips=fresh.trips;if(fresh.meta)meta=fresh.meta;if(fresh.sync)updated=fresh.sync.updated||'';
  if(fresh.events)setEvents(fresh.events);else if(fresh.meta||fresh.trips||fresh.transit){render();if(tab==='trier')drawDeck()}
  drawStatus()}
 loadData();
