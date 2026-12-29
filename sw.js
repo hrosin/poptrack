@@ -1,6 +1,6 @@
 // Change VERSION seulement si un fichier de FIXES change.
-const VERSION='poptrack-2';
-const FIXES=['fonts/fonts.css','fonts/shrikhand-latin-400-normal.woff2','fonts/figtree-latin-400-normal.woff2','fonts/figtree-latin-600-normal.woff2','fonts/figtree-latin-800-normal.woff2','lib/d3.min.js','data/base.json','data/roads.json','icons/icon-funk-192.png'];
+const VERSION='poptrack-3';
+const FIXES=['fonts/fonts.css','fonts/shrikhand-latin-400-normal.woff2','fonts/figtree-latin-400-normal.woff2','fonts/figtree-latin-600-normal.woff2','fonts/figtree-latin-800-normal.woff2','lib/d3.min.js','data/base.json','data/roads.json','icons/icon-192.png'];
 const FRAIS=['./','manifest.webmanifest','data/events.json','data/meta.json','data/trips.json','data/transit.json','data/sync.json'];
 const fixes=new Set(FIXES.map(f=>new URL(f,self.registration.scope).href));
 
