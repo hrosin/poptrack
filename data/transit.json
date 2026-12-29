@@ -1,0 +1,184 @@
+{
+ "kp-goppingen": {
+  "on": "29 décembre 2026",
+  "rows": [
+   {
+    "mode": "Train",
+    "time": "2 h 30 à 5 h 25",
+    "price": "aller 36,18 € (5 h 23) ou 43,19 € (2 h 56), retour 27,19 €",
+    "detail": "Aller et retour le ven. 1er janv. Retour 18 h 13, arrivée 21 h 34."
+   },
+   {
+    "mode": "Bus FlixBus",
+    "time": "≈ 5 h 25",
+    "price": "prix pas relevé",
+    "detail": ""
+   }
+  ]
+ },
+ "h-quality": {
+  "on": "29 décembre 2026",
+  "rows": [
+   {
+    "mode": "Train + RER A",
+    "time": "≈ 2 h 15",
+    "price": "dès 16 € aller, 29 € retour, + RER",
+    "detail": "Strasbourg–Paris sam. 16 janv., retour dim. 17."
+   },
+   {
+    "mode": "Bus FlixBus",
+    "time": "≈ 5 h 50 jusqu’à Paris",
+    "price": "dès 22,48 € aller, 24,48 € retour",
+    "detail": "Prix d’appel du site, pas pour cette date."
+   }
+  ]
+ },
+ "kp-odori": {
+  "on": "29 décembre 2026",
+  "rows": [
+   {
+    "mode": "Avion Volotea, direct",
+    "time": "1 h 35",
+    "price": "dès 99 € A/R",
+    "detail": "Strasbourg–Nantes ven. 19 févr. 6 h 45, retour lun. 22 à 18 h 15. Petit sac seulement. Trajets vers les aéroports en plus."
+   },
+   {
+    "mode": "Train",
+    "time": "≈ 5 h 50",
+    "price": "aller 141 € (sam. 20), retour 142 € (dim. 21)",
+    "detail": "Moins cher en décalant : ven. 19 à 102 €, lun. 22 à 81 €."
+   },
+   {
+    "mode": "Bus FlixBus",
+    "time": "11 à 13 h",
+    "price": "dès 56,98 € aller, 55,98 € retour",
+    "detail": "Prix d’appel du site, pas pour cette date."
+   }
+  ],
+  "link": [
+   "Voir ce vol sur Kiwi",
+   "https://kiwi.com/u/yr7jzd7vgr"
+  ]
+ },
+ "kartel": {
+  "on": "29 décembre 2026",
+  "rows": [
+   {
+    "mode": "Train",
+    "time": "4 h 45 à 5 h 10",
+    "price": "aller 83,67 €, retour 85,04 €",
+    "detail": "Dim. 28 févr. : départ 10 h 51, arrivée 15 h 35. Retour 17 h 28, arrivée 22 h 39. Vérifier l’heure du battle : partir la veille peut être nécessaire."
+   },
+   {
+    "mode": "Bus FlixBus",
+    "time": "≈ 5 h 50 au plus rapide",
+    "price": "dès 34,47 € au retour ; aller vu dès 23,98 € sur Kombo",
+    "detail": "Prix d’appel, pas pour cette date."
+   }
+  ]
+ },
+ "gnm": {
+  "on": "29 décembre 2026",
+  "rows": [
+   {
+    "mode": "Train",
+    "time": "4 h 45 à 6 h 40",
+    "price": "aller 84,81 € (61,81 € en partant à 4 h 55), retour 95,95 €",
+    "detail": "Dim. 14 mars : départ 7 h 51, arrivée 12 h 35. Retour 17 h 28, arrivée 22 h 39."
+   },
+   {
+    "mode": "Bus FlixBus",
+    "time": "≈ 5 h 50 au plus rapide",
+    "price": "dès 34,47 € au retour ; aller vu dès 23,98 € sur Kombo",
+    "detail": "Prix d’appel, pas pour cette date."
+   }
+  ]
+ },
+ "kotf": {
+  "on": "29 décembre 2026",
+  "rows": [
+   {
+    "mode": "Train",
+    "time": "5 à 7 h",
+    "price": "aller 47,50 €, retour pas encore en vente",
+    "detail": "Dim. 21 mars : départ 9 h 49, arrivée 16 h 54. Des trajets plus rapides n’ont pas encore de prix."
+   },
+   {
+    "mode": "Bus FlixBus",
+    "time": "≈ 7 h 40",
+    "price": "dès 22,47 € aller, 32,98 € retour",
+    "detail": "Prix d’appel du site, pas pour cette date."
+   }
+  ]
+ },
+ "kp-vibz": {
+  "on": "29 décembre 2026",
+  "rows": [
+   {
+    "mode": "Train jusqu’à Valenciennes",
+    "time": "≈ 4 h 10",
+    "price": "aller 100,10 €, retour 56 €",
+    "detail": "Sam. 27 mars 10 h 01, retour dim. 28 à 8 h 16. Marly est juste à côté."
+   },
+   {
+    "mode": "Bus FlixBus",
+    "time": "≈ 10 à 11 h",
+    "price": "dès 59,97 € aller, 70,87 € retour",
+    "detail": "Prix d’appel du site, pas pour cette date."
+   }
+  ]
+ },
+ "unbound": {
+  "on": "29 décembre 2026",
+  "rows": [
+   {
+    "mode": "Train",
+    "time": "≈ 1 h 40",
+    "price": "prix à relever quand la date sera connue",
+    "detail": ""
+   },
+   {
+    "mode": "Bus FlixBus",
+    "time": "≈ 3 h 35",
+    "price": "prix à relever quand la date sera connue",
+    "detail": ""
+   }
+  ]
+ },
+ "jd-tokyo": {
+  "on": "29 décembre 2026",
+  "rows": [
+   {
+    "mode": "Avion Paris–Tokyo",
+    "time": "≈ 13 h",
+    "price": "dès 1 104 € A/R",
+    "detail": "Air France direct, aller dim. 3 janv. (arrivée le 4), retour mar. 12 janv. Sans bagage en soute."
+   },
+   {
+    "mode": "Train Strasbourg–Paris",
+    "time": "≈ 1 h 50, puis RER",
+    "price": "dès 59 € à 78 € aller, 25 € retour",
+    "detail": "À ajouter au prix de l’avion. Aller le 2 ou le 3 janv., retour vers le 12."
+   }
+  ],
+  "note": "Recherche Kiwi faite pour 9 jours sur place, autour des dates du battle."
+ },
+ "poppers-college": {
+  "on": "29 décembre 2026",
+  "rows": [
+   {
+    "mode": "Avion Paris–Tokyo",
+    "time": "≈ 13 h",
+    "price": "dès 1 104 € A/R",
+    "detail": "Air France direct, aller dim. 3 janv. (arrivée le 4), retour mar. 12 janv. Sans bagage en soute."
+   },
+   {
+    "mode": "Train Strasbourg–Paris",
+    "time": "≈ 1 h 50, puis RER",
+    "price": "dès 59 € à 78 € aller, 25 € retour",
+    "detail": "À ajouter au prix de l’avion. Aller le 2 ou le 3 janv., retour vers le 12."
+   }
+  ],
+  "note": "Recherche Kiwi faite pour 9 jours sur place, autour des dates du battle."
+ }
+}
