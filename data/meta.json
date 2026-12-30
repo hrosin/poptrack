@@ -3,7 +3,7 @@
   "fmt": "solo",
   "ren": 1,
   "jury": "Jeff et Franqey (popping).",
-  "prize": "1 000 € en popping",
+  "prize": "1 000 € en popping (500 € selon Cyphly)",
   "venue": "Salle des fêtes, 11 avenue Foch, 93360 Neuilly-Plaisance",
   "guests": "Jikay et Short-E, qualifiés d’office en top 16.",
   "dj": "DJ Bade et DJ Arabic Flavor. Speaker : Youval.",
@@ -51,29 +51,31 @@
   "prize": "300 €",
   "dj": "Funky Elegant.",
   "venueNote": "adresse pas encore publiée",
-  "insta": "https://www.instagram.com/lighttheyear_battles/"
+  "insta": "https://www.instagram.com/p/DfxKRr-jSHZ/"
  },
  "kartel": {
   "fmt": "solo",
   "ren": 2,
   "venue": "B Club, rue de la Servette 6, 1201 Genève",
-  "jury": "Noms pas trouvés (page jury à part sur le site de l’organisateur).",
-  "guests": "Aux stages : Poppin’ Pete, GreenTeck, Hoan, Darren et Willis, Larry Bourgeois."
+  "jury": "Poppin’ Pete et Hoan (popping).",
+  "guests": "Chams (popping) et Evion (hip-hop). Aux stages : Poppin’ Pete, GreenTeck, Hoan, Darren et Willis, Larry Bourgeois.",
+  "dj": "DJ Combat (popping)."
  },
  "gnm": {
   "fmt": "solo",
   "ren": 2,
   "venue": "Concorde espace culture, avenue de l’Ain 60, 1219 Châtelaine, Suisse",
-  "jury": "Robozee. Autres noms à confirmer.",
-  "insta": "https://www.instagram.com/p/Dg-a7AvIY5L/"
+  "jury": "Richard Pop, Paris et Robozee.",
+  "insta": "https://www.instagram.com/p/Dg-a7AvIY5L/",
+  "dj": "Bougito et MadD3E. MC : Dandyguel.",
+  "prize": "1 500 € au vainqueur, 500 € au finaliste"
  },
  "kotf": {
   "fmt": "solo",
   "ren": 1,
   "prize": "800 € annoncés",
-  "venue": "Centre culturel de Couillet, Charleroi",
-  "venueNote": "lieu de l’édition 2025, à confirmer",
-  "jury": "pas encore annoncé pour 2027 (en 2025 : Ykay, Frankey et Baloo).",
+  "venue": "Centre culturel de Couillet, rue Émile Vandervelde 2, 6010 Couillet, Belgique",
+  "jury": "Pepito et Spider annoncés, juge popping pas précisé.",
   "insta": "https://www.instagram.com/p/DcY8WRxtLqQ/"
  },
  "unbound": {
@@ -87,7 +89,7 @@
   "jury": "nuriabf, Tweetson et bougito.",
   "venue": "Cooltura, Okopowa 7, 80-748 Gdańsk, Pologne",
   "dj": "Kriss Boogie.",
-  "insta": "https://www.instagram.com/i.am.popping/"
+  "insta": "https://www.instagram.com/p/DfkEFcnOBSv/"
  },
  "kp-allinadam": {
   "fmt": "popx",
@@ -99,7 +101,8 @@
   "fmt": "duo",
   "ren": 0,
   "jury": "parisrhiannecrossley",
-  "insta": "https://www.instagram.com/vianabattle/"
+  "insta": "https://www.instagram.com/p/DhIZNDBoTBq/",
+  "venue": "Centro Cultural de Viana do Castelo, Portugal"
  },
  "kp-funkexp": {
   "fmt": "duo",
@@ -123,7 +126,8 @@
   "fmt": "duo",
   "ren": 1,
   "venue": "Shibuya Stream Hall, Tokyo, Japon",
-  "insta": "https://www.instagram.com/p/DgItx5aRrSG/"
+  "insta": "https://www.instagram.com/p/DgItx5aRrSG/",
+  "jury": "Ness (popping)."
  },
  "jd-it": {
   "fmt": "duo",
@@ -176,8 +180,9 @@
  "jdee": {
   "fmt": "popx",
   "ren": 0,
-  "venue": "Bahnhofstraße 21, Thannhausen, Allemagne",
-  "insta": "https://www.instagram.com/p/DhCzVSMNEgG/"
+  "venue": "Bahnhofstraße 21, 86470 Thannhausen, Allemagne",
+  "insta": "https://www.instagram.com/p/DhCzVSMNEgG/",
+  "prize": "100 € en popping"
  },
  "ascension": {
   "fmt": "popx",
@@ -190,16 +195,17 @@
   "insta": "https://www.instagram.com/loopthebreak/"
  },
  "btts": {
-  "fmt": "popx",
+  "fmt": "solo",
   "ren": 1,
   "insta": "https://www.instagram.com/p/DhDExywCPBP/",
-  "venue": "Piazza del Collegio 13, Lucques, Italie",
-  "venueNote": "Adresse générale du festival, salle du battle à confirmer."
+  "venue": "Real Collegio, Piazza del Collegio 13, Lucques, Italie",
+  "jury": "Dalil Wave (popping)."
  },
  "ugb": {
-  "fmt": "popx",
+  "fmt": "solo",
   "ren": 1,
-  "insta": "https://www.instagram.com/ugbcontest/"
+  "insta": "https://www.instagram.com/ugbcontest/",
+  "jury": "10 juges, noms pas encore annoncés."
  },
  "sous-pression": {
   "fmt": "popx",
@@ -223,7 +229,11 @@
  "kp-ubattle": {
   "fmt": "unk",
   "ren": 0,
-  "insta": "https://www.instagram.com/u.n.i.t.y_proiektua/"
+  "insta": "https://www.instagram.com/p/DhTe5v1muhz/",
+  "venue": "Gazteszena, Jaialai kalea 22, Saint-Sébastien, Espagne",
+  "jury": "Sara Kromatik, Likid et Sifer (illusionary) ; Sifer et Ruth (all styles).",
+  "dj": "A. Funkestein.",
+  "prize": "150 € et une place directe en top 16 à l’Animation Weekend 2027 de Paris (illusionary)"
  },
  "kp-jazzy": {
   "fmt": "unk",
@@ -266,7 +276,9 @@
  "cdance": {
   "fmt": "none",
   "ren": 0,
-  "insta": "https://www.instagram.com/cdance_school_/"
+  "insta": "https://www.instagram.com/cdance_school_/",
+  "venue": "Konferenzzentrum Schluefweg, Schluefweg 10, Kloten, Suisse",
+  "jury": "Delanoche, Choupi et Lindsay, à reconfirmer."
  },
  "nlcontest": {
   "fmt": "none",
@@ -277,7 +289,9 @@
  "allstyle-smh": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/p/DgX33c-xtx7/"
+  "insta": "https://www.instagram.com/p/DgX33c-xtx7/",
+  "venue": "Gymnase Voltaire, 23 avenue de la Mogne, 38400 Saint-Martin-d’Hères",
+  "prize": "200 €"
  },
  "frap": {
   "fmt": "all",
@@ -287,7 +301,11 @@
  },
  "origins": {
   "fmt": "all",
-  "ren": 0
+  "ren": 0,
+  "venue": "CCN d’Orléans, 37 rue du Bourdon Blanc, 45000 Orléans",
+  "jury": "Di Killah, Hamilton et Prince.",
+  "dj": "Frankwa.",
+  "prize": "400 € par catégorie"
  },
  "express": {
   "fmt": "all",
@@ -301,9 +319,14 @@
   "insta": "https://www.instagram.com/breakinschool/"
  },
  "kas-02": {
-  "fmt": "all",
-  "ren": 0,
-  "insta": "https://www.instagram.com/mchiphopcontest/"
+  "fmt": "solo",
+  "ren": 1,
+  "insta": "https://www.instagram.com/p/DhQiyt6BM2x/",
+  "venue": "Palazzo dei Congressi, viale Virgilio 17, Riccione, Italie",
+  "venueNote": "Finales au PlayHall, viale Carpi 24.",
+  "jury": "Storm, Kris et Junior (popping).",
+  "dj": "Akethereal, Simalberti et Miss Grace.",
+  "prize": "300 € par catégorie"
  },
  "kas-03": {
   "fmt": "all",
@@ -342,12 +365,14 @@
  "kas-09": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/supremelegacycrew/"
+  "insta": "https://www.instagram.com/p/DhOJabMR0xG/",
+  "venue": "Le PIC, rue du Clos Four, 63100 Clermont-Ferrand"
  },
  "kas-10": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/collectif_ultimatum/"
+  "insta": "https://www.instagram.com/p/DhKT2yGRQUy/",
+  "venue": "Espace Bernard Giraudeau, La Rochelle"
  },
  "kas-11": {
   "fmt": "all",
@@ -362,8 +387,11 @@
  "kas-13": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/the_underground_asso/",
-  "venue": "Salle Doussineau, 10 rue Maurice Halle, 28000 Chartres"
+  "insta": "https://www.instagram.com/p/DgIbnbRDq-J/",
+  "venue": "Salle Doussineau, 10 rue Maurice Halle, 28000 Chartres",
+  "jury": "Anissa, Creesto et Damani.",
+  "dj": "Jude2k.",
+  "prize": "400 €"
  },
  "kas-14": {
   "fmt": "all",
@@ -379,23 +407,31 @@
  "kas-16": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/tellastoryswitzerland/",
-  "venue": "BZZ, Strengelbacherstrasse 27, 4800 Zofingen"
+  "insta": "https://www.instagram.com/p/DhI5JqpiKn9/",
+  "venue": "BZZ, Strengelbacherstrasse 27, 4800 Zofingen",
+  "jury": "Zoé De Reynier, Chloé Wanner et Issue (all styles).",
+  "dj": "DJ Catch et DJ Danji.",
+  "prize": "1 200 CHF au total"
  },
  "kas-17": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/ragnarok.arena/",
+  "insta": "https://www.instagram.com/p/DhD0QPDTc9z/",
   "venue": "La Place, 10 passage de la Canopée, 75001 Paris"
  },
  "kas-18": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/one__soc/"
+  "insta": "https://www.instagram.com/p/Dfhl-RCCI6y/",
+  "guests": "Willer et Laura.",
+  "dj": "La Fontay et Yooo. MC : Konelia."
  },
  "kas-19": {
   "fmt": "all",
-  "ren": 0
+  "ren": 0,
+  "venue": "Espace Prévert, Savigny-le-Temple",
+  "prize": "2 000 € annoncés",
+  "insta": "https://www.instagram.com/p/DfuypARN53y/"
  },
  "kas-20": {
   "fmt": "all",
@@ -410,9 +446,11 @@
  "kas-22": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/churchbattle/",
+  "insta": "https://www.instagram.com/p/DfzM49KNKHy/",
   "venue": "Alter Karlstorbahnhof, Heidelberg",
-  "prize": "500 € par équipe gagnante"
+  "prize": "500 € par équipe gagnante",
+  "jury": "Lulia, Kadir « Amigo » Memiş et Toschkin.",
+  "dj": "CJ. MC : Amino."
  },
  "kas-23": {
   "fmt": "all",
@@ -457,12 +495,16 @@
  "kas-31": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/breakingborabattle/"
+  "insta": "https://www.instagram.com/breakingborabattle/",
+  "venue": "Montedoro Shopping Center, Muggia, Italie",
+  "venueNote": "Lieu à reconfirmer.",
+  "prize": "500 €"
  },
  "kas-32": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/makeyourmove.urbanfestival/"
+  "insta": "https://www.instagram.com/makeyourmove.urbanfestival/",
+  "venue": "Palazzo dei Congressi, Piazza Indipendenza 4, Lugano, Suisse"
  },
  "kas-33": {
   "fmt": "all",
@@ -472,7 +514,8 @@
  "kas-34": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/creart.battle/"
+  "insta": "https://www.instagram.com/p/Dgs8F3jonMc/",
+  "venue": "Théâtre Sévelin 36, Lausanne, Suisse"
  },
  "kas-35": {
   "fmt": "all",
@@ -596,5 +639,169 @@
   "venue": "Annexe du Palais des Sports, Besançon",
   "prize": "600 € en 3vs3 all styles",
   "insta": "https://www.instagram.com/p/DhQiitZiBNO/"
+ },
+ "4d-hiphop-battle-2": {
+  "fmt": "none",
+  "ren": 0,
+  "venue": "4D Groove, 34 rue Victor Hugo, Esch-sur-Alzette",
+  "jury": "Instinct Prime.",
+  "dj": "Zeny. MC : Blacki.",
+  "insta": "https://www.instagram.com/p/Dgmu5M1jVFV/"
+ },
+ "azn-movez-berne": {
+  "fmt": "none",
+  "ren": 0,
+  "venue": "Le Portier Club, Aarbergergasse 35, Berne",
+  "prize": "500, 200 et 100 CHF",
+  "insta": "https://www.instagram.com/p/DgnpHjtoKCd/"
+ },
+ "battle-ajt-2027": {
+  "fmt": "unk",
+  "ren": 0,
+  "jury": "Jimmy Soul annoncé pour le locking, à reconfirmer.",
+  "insta": "https://www.instagram.com/p/DgagJAniO9w/"
+ },
+ "bring-back-the-funk-4": {
+  "fmt": "solo",
+  "ren": 0,
+  "venue": "Goldsmiths Students’ Union, 10 Dixon Road, Londres SE14 6NW",
+  "jury": "Mechanikool (popping).",
+  "dj": "Optimus Funk et Player 2.",
+  "insta": "https://www.instagram.com/p/DgLIqzoMM5g/"
+ },
+ "clubbing-challenge-strasbourg": {
+  "fmt": "none",
+  "ren": 0,
+  "venue": "Les Ateliers Éclairés, 4 rue de la Coopérative, Strasbourg",
+  "jury": "Kazane, Kosi et Mavinga (house).",
+  "dj": "Karlainthemix et Leroy Rey."
+ },
+ "flame-vicence-2027": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/p/DfC5tU0sXdj/"
+ },
+ "four-elements-forli": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/p/DfWvd7jRiEw/"
+ },
+ "free-stylaz-jam-2": {
+  "fmt": "none",
+  "ren": 0,
+  "insta": "https://www.instagram.com/freestylaz_crew/"
+ },
+ "hhf-italy-2027": {
+  "fmt": "all",
+  "ren": 0,
+  "insta": "https://www.instagram.com/hhf_hiphopevents/"
+ },
+ "into-the-wave-2027": {
+  "fmt": "solo",
+  "ren": 0,
+  "jury": "Kalli Tarasidou.",
+  "insta": "https://www.instagram.com/p/DfPfgXVBl5H/"
+ },
+ "kill-the-beat-naples": {
+  "fmt": "solo",
+  "ren": 0
+ },
+ "mia-battle-liestal": {
+  "fmt": "none",
+  "ren": 0,
+  "venue": "Wäberei, Eichenweg 1, Liestal",
+  "jury": "Squaker, Sleepy Hat et Honesty (hip-hop).",
+  "dj": "Feel The Future.",
+  "prize": "500 CHF",
+  "insta": "https://www.instagram.com/p/DfEx3vwDL8o/"
+ },
+ "new-year-jam-mannheim": {
+  "venue": "Kaisergarten, Zehntstraße 28, Mannheim",
+  "dj": "Sleepy.",
+  "insta": "https://www.instagram.com/roadto_jam/"
+ },
+ "og-woodz-kirchheim": {
+  "fmt": "none",
+  "ren": 0,
+  "venue": "Mehrgenerationenhaus Linde, Alleenstraße 90, Kirchheim unter Teck",
+  "jury": "Sihäm et Juan.",
+  "prize": "500 €",
+  "insta": "https://www.instagram.com/p/DgsNOk4OZvV/"
+ },
+ "one4all-lyon": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "Boomrang, 5 rue de l’Épée, 69003 Lyon",
+  "jury": "aucun, c’est le public qui vote.",
+  "insta": "https://www.instagram.com/p/Dg0CJtitVrc/"
+ },
+ "only-dance-2027": {
+  "fmt": "popx",
+  "ren": 1,
+  "venue": "L’Escale Arena, 2726 route de Longsard, 69400 Arnas",
+  "insta": "https://www.instagram.com/onlydance2027/"
+ },
+ "process-dat-sound-2027": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "Théâtre Silvia Monfort, 106 rue Brancion, 75015 Paris",
+  "guests": "Darren, DY et Junior."
+ },
+ "red-bull-combo-2027": {
+  "fmt": "all",
+  "ren": 1,
+  "venue": "Maison des Métallos, 94 rue Jean-Pierre Timbaud, 75011 Paris",
+  "insta": "https://www.instagram.com/p/Dgr3uLFIf7r/"
+ },
+ "roll-of-the-dice-4": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "Kampnagel, Jarrestraße 20, Hambourg",
+  "insta": "https://www.instagram.com/p/DgP_9-nsNcB/"
+ },
+ "rytm-ulicy-2027": {
+  "fmt": "solo",
+  "ren": 0,
+  "insta": "https://www.instagram.com/p/DgSe-JAMKyG/"
+ },
+ "show-cest-la-vida": {
+  "venue": "L’Illiade, Illkirch-Graffenstaden"
+ },
+ "show-guelma": {
+  "venue": "L’Illiade, Illkirch-Graffenstaden"
+ },
+ "south-control-2027": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "Centro Sportivo Angiulli, Bari",
+  "insta": "https://www.instagram.com/south_control_/"
+ },
+ "steam-room-jam": {
+  "venue": "Steam, Pfingstweidstraße 7, Francfort",
+  "dj": "Sleepy.",
+  "insta": "https://www.instagram.com/steam.ffm/"
+ },
+ "suresnes-danse-battle-2027": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "Salle des fêtes de Suresnes"
+ },
+ "the-jammm-3": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "tanzhaus nrw, Erkrather Str. 30, Düsseldorf",
+  "insta": "https://www.instagram.com/thejammmfestival/"
+ },
+ "washngo-issy": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "35 rue Gabriel Péri, Issy-les-Moulineaux"
+ },
+ "winter-battle-caen": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "MJC Chemin Vert, Le Sillon, rue d’Isigny, Caen",
+  "dj": "PowerPaul.",
+  "insta": "https://www.instagram.com/p/DgS6mTZjetw/"
  }
 }
