@@ -9,11 +9,11 @@ Tout est dans ce dossier ; aucune autre modification n'est nécessaire.
 | Fichier | Contenu |
 |---|---|
 | `events.json` | les événements |
-| `meta.json` | salle, jury, têtes d'affiche, format, renommée et lien Instagram (`insta`, compte ou post vérifié), par identifiant |
+| `meta.json` | salle, jury, têtes d'affiche, format, renommée et lien Instagram (`insta`, publication de l'événement, sinon compte), par identifiant |
 | `trips.json` | trajets en voiture, par coordonnées |
 | `transit.json` | prix relevés en train, bus et avion, par identifiant |
 | `sync.json` | date de la dernière mise à jour, affichée en haut du site |
-| `gares.json` | grandes gares et leur numéro Trainline ; s'il change, augmenter `VERSION` dans `sw.js` |
+| `gares.json` | grandes gares et leurs numéros Trainline, SNCF, FlixBus et Omio ; s'il change, augmenter `VERSION` dans `sw.js` |
 | `base.json`, `roads.json` | fond de carte ; s'ils changent, augmenter `VERSION` dans `sw.js` |
 
 Le dépôt est public : ni adresse, ni information personnelle.
