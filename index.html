@@ -54,6 +54,7 @@ button{cursor:pointer}button[aria-pressed="true"]{background:var(--gold);color:#
 @media (hover:hover){button:not(:disabled):hover,select:hover,input:hover,.chips a:hover{box-shadow:inset 0 0 0 100px #ffc53d38;border-color:var(--gold)}button[aria-pressed="true"]:hover,button[aria-current="page"]:hover,#menu.on:hover{box-shadow:inset 0 0 0 100px #fff5}.links button:hover{box-shadow:none;color:var(--ink)}}
 button,select,input,.chips a{transition:box-shadow .15s,border-color .15s}
 .prio{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;font-weight:800;margin:4px 6px 0 0;border:1px solid var(--line)}
+.new{display:inline-block;vertical-align:2px;border-radius:999px;padding:1px 8px;background:#b0306a;color:#fff;font:800 11px/1.5 Figtree,system-ui,sans-serif;white-space:nowrap}
 .p1{background:var(--gold);color:#1f0f2b;border-color:var(--gold)}.p2{border-color:var(--gold);color:var(--gold)}.p3{color:var(--mute)}
 .calhead{display:flex;align-items:center;justify-content:space-between;gap:8px}.calhead h2{margin:4px 0;text-align:center}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:6px}.cal span{font-size:12px;color:var(--mute);text-align:center}
@@ -251,12 +252,15 @@ function showSheet(c){open=c.id;const s=$('sheet');s.hidden=false;s.textContent=
  const x=el('button','close','✕');x.setAttribute('aria-label','Fermer');x.onclick=()=>{closeSheet();drawMap()};
  s.append(x,el('h2',null,c.cities.map(n=>n.split(',')[0]).join(', ')),el('div',null,far(c.v[0])+(km(c.v[0])>=15?' à vol d’oiseau':'')));
  c.v.forEach(e=>{const b=el('button','row');const when=e.date?day(e.date).toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'}):'Date à venir';
-  b.append(el('strong',null,(e.type==='session'?'◆ ':e.type==='show'?'■ ':'● ')+e.name),el('div',null,when));
+  b.append(named(el('strong',null,(e.type==='session'?'◆ ':e.type==='show'?'■ ':'● ')+e.name),e),el('div',null,when));
   b.onclick=()=>{showTab('agenda');const n=document.getElementById('ev-'+e.id);if(!n)return;n.scrollIntoView({behavior:'smooth',block:'center'});n.classList.add('flash');setTimeout(()=>n.classList.remove('flash'),1800)};s.append(b)});drawMap()}
 function onMap(e){showTab('carte');closeSheet();const[px,py]=proj([e.lon,e.lat]),k=Math.min(Math.max(T.k,120),350);
  svg.call(zoom.transform,d3.zoomIdentity.translate(W/2,H*.35).scale(k).translate(-px,-py));
  const c=clusters().find(c=>c.v.some(v=>v.id===e.id));if(c)showSheet(c)}
-let trips={},transit={},gares=[],openTrips=new Set();
+let ajouts={},trips={},transit={},gares=[],openTrips=new Set();
+// « New » pendant 7 jours à partir de la date d'ajout (data/ajouts.json)
+const isNew=e=>{const d=ajouts[e.id];if(!d)return false;const n=Math.round((day(today)-day(d))/864e5);return n>=0&&n<7};
+const named=(n,e)=>{if(isNew(e))n.append(' ',el('span','new','New'));return n};
 const eur=n=>Math.round(n).toLocaleString('fr-FR')+' €';
 const dur=m=>m<60?m+' min':Math.floor(m/60)+' h '+String(m%60).padStart(2,'0');
 const num=(id,d)=>{const v=parseFloat($(id).value);return v>0?v:d};
@@ -322,7 +326,7 @@ function instaLink(e){const u=info(e).insta||(/^https:\/\/www\.instagram\.com\//
  a.append(post?'Voir la publication':'@'+u.split('/')[3]);a.setAttribute('aria-label','Instagram : '+(post?'post de l’événement':u.split('/')[3]));return a}
 function card(e,prefix='ev-'){const c=el('article','ev'+(e.type!=='battle'?' '+e.type:'')),d=el('div','date');c.id=prefix+e.id;
  if(e.date){const x=day(e.date);d.append(el('b',null,x.getDate()),el('span',null,x.toLocaleDateString('fr-FR',{month:'short'})))}else d.append(el('b',null,'?'),el('span',null,'à venir'));
- const b=el('div');b.append(el('h3',null,e.name));
+ const b=el('div');b.append(named(el('h3',null,e.name),e));
  const road=tripOf(e),bits=[e.city,road&&road.km>15&&!road.rough?road.km.toLocaleString('fr-FR')+' km':far(e)].filter(Boolean);if(e.date)bits.push(day(e.date).toLocaleDateString('fr-FR',{weekday:'long'}));
  if(e.end)bits.push('jusqu’au '+day(e.end).toLocaleDateString('fr-FR',{day:'numeric',month:'long'}));
  b.append(el('div','meta',bits.join(', ')),el('p',null,e.info));
@@ -372,7 +376,7 @@ function drawDeck(){const q=queue(),deck=$('deck');deck.textContent='';
  let month='';
  for(const e of q.slice(0,shownN)){const m=e.date.slice(0,7);if(m!==month){month=m;deck.append(el('h2',null,cap(day(m+'-01').toLocaleDateString('fr-FR',{month:'long',year:'numeric'}))))}
   const x=info(e),road=tripOf(e),c=el('article','row2 r'+prio(e));
-  c.append(el('div','when',longDay(e.date)+', '+inDays(e.date)),el('h3',null,e.name),el('p',null,(x.venue||e.city)+(road&&road.km>15&&!road.rough?', '+dur(road.min)+' en voiture, ≈ '+eur(carCost(e).eur)+' A/R':'')),el('p',null,'Priorité '+prio(e)+', '+FMT[fmtOf(e)]+'.'));
+  c.append(el('div','when',longDay(e.date)+', '+inDays(e.date)),named(el('h3',null,e.name),e),el('p',null,(x.venue||e.city)+(road&&road.km>15&&!road.rough?', '+dur(road.min)+' en voiture, ≈ '+eur(carCost(e).eur)+' A/R':'')),el('p',null,'Priorité '+prio(e)+', '+FMT[fmtOf(e)]+'.'));
   if(x.guests)c.append(el('p','star-line','Têtes d’affiche : '+x.guests));
   c.append(el('p',null,'Jury : '+(x.jury||'pas trouvé pour l’instant.')));
   const ig=instaLink(e);if(ig)c.append(ig);
@@ -400,7 +404,7 @@ function render(){const list=filtered();if(tab==='carte')drawMap();drawNext();if
   group(box,'Shows',[...dated,...later].filter(e=>e.type==='show'));
   group(box,'Sessions et jams',[...dated,...later].filter(e=>e.type==='session'));
   const rest=[...dated,...later].filter(e=>prio(e)===3);
-  if(rest.length){const det=el('details');det.append(el('summary',null,'Priorité 3 ('+rest.length+')'));det.ontoggle=()=>{if(det.open&&det.children.length<2)rest.forEach(e=>det.append(card(e)))};box.append(det)}
+  if(rest.length){const det=el('details'),sum=el('summary',null,'Priorité 3 ('+rest.length+')'),fresh=rest.filter(isNew).length;if(fresh)sum.append(' ',el('span','new',fresh+' New'));det.append(sum);det.ontoggle=()=>{if(det.open&&det.children.length<2)rest.forEach(e=>det.append(card(e)))};box.append(det)}
  }else{
   [...new Set(dated.map(e=>e.date.slice(0,7)))].forEach(m=>group(box,cap(day(m+'-01').toLocaleDateString('fr-FR',{month:'long',year:'numeric'})),dated.filter(e=>e.date.startsWith(m))));
   group(box,'Dates à guetter',later)}
@@ -448,13 +452,13 @@ showTab(location.hash.slice(1),true);
 fetch('data/base.json').then(r=>r.json()).then(b=>{base={land:toPath(b.land,true),lakes:toPath(b.lakes,true),rivers:toPath(b.rivers),towns:[]};
  return fetch('data/roads.json').then(r=>r.json()).then(o=>{base.towns=o.towns;roads=o.roads.map(l=>toPath(l));if(tab==='carte')drawMap()})}).catch(()=>{});
 // Données : relues au lancement, puis au retour dans l'appli.
-const DATA=['gares','transit','trips','meta','events','sync'],seen={};let lastLoad=0,updated='';
+const DATA=['ajouts','gares','transit','trips','meta','events','sync'],seen={};let lastLoad=0,updated='';
 function drawStatus(){$('status').textContent='Battles, shows et jams à venir.'+(updated?' Mis à jour le '+updated+'.':'')+(navigator.onLine?'':' Hors connexion.')}
 async function loadData(){lastLoad=Date.now();
  const got=await Promise.all(DATA.map(n=>fetch('data/'+n+'.json').then(r=>r.ok?r.text():null).catch(()=>null)));
  const fresh={};DATA.forEach((n,i)=>{if(got[i]==null||got[i]===seen[n])return;try{fresh[n]=JSON.parse(got[i]);seen[n]=got[i]}catch(_){}});
- if(fresh.gares)gares=fresh.gares;if(fresh.transit)transit=fresh.transit;if(fresh.trips)trips=fresh.trips;if(fresh.meta)meta=fresh.meta;if(fresh.sync)updated=fresh.sync.updated||'';
- if(fresh.events)setEvents(fresh.events);else if(fresh.meta||fresh.trips||fresh.transit){render();if(tab==='trier')drawDeck()}
+ if(fresh.ajouts)ajouts=fresh.ajouts;if(fresh.gares)gares=fresh.gares;if(fresh.transit)transit=fresh.transit;if(fresh.trips)trips=fresh.trips;if(fresh.meta)meta=fresh.meta;if(fresh.sync)updated=fresh.sync.updated||'';
+ if(fresh.events)setEvents(fresh.events);else if(fresh.ajouts||fresh.meta||fresh.trips||fresh.transit){render();if(tab==='trier')drawDeck()}
  drawStatus()}
 loadData();
 document.addEventListener('visibilitychange',()=>{if(document.hidden)return;if(new Date().toLocaleDateString('sv-SE')!==today)location.reload();else if(Date.now()-lastLoad>6e5)loadData()});
