@@ -10,6 +10,7 @@ Tout est dans ce dossier ; aucune autre modification n'est nécessaire.
 |---|---|
 | `events.json` | les événements |
 | `meta.json` | salle, jury, têtes d'affiche, format, renommée et lien Instagram (`insta`, publication de l'événement, sinon compte), par identifiant |
+| `ajouts.json` | date d'ajout (AAAA-MM-JJ) par identifiant ; le site affiche « New » pendant 7 jours. À compléter pour chaque nouvel événement |
 | `trips.json` | trajets en voiture, par coordonnées |
 | `transit.json` | prix relevés en train, bus et avion, par identifiant |
 | `sync.json` | date de la dernière mise à jour, affichée en haut du site |
