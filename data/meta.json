@@ -192,7 +192,9 @@
  "btts": {
   "fmt": "popx",
   "ren": 1,
-  "insta": "https://www.instagram.com/p/DhDExywCPBP/"
+  "insta": "https://www.instagram.com/p/DhDExywCPBP/",
+  "venue": "Piazza del Collegio 13, Lucques, Italie",
+  "venueNote": "Adresse générale du festival, salle du battle à confirmer."
  },
  "ugb": {
   "fmt": "popx",
@@ -290,7 +292,8 @@
  "express": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/express_yourself_battle/"
+  "insta": "https://www.instagram.com/express_yourself_battle/",
+  "venue": "Impressive Expression Dance School, Spitzenbergstr. 4, 73084 Salach"
  },
  "kas-01": {
   "fmt": "all",
@@ -309,22 +312,28 @@
  "kas-04": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/battle_sensation/"
+  "insta": "https://www.instagram.com/p/Dfz8XFOKxtl/",
+  "venue": "Ciné Malraux, 25 cours de la République, 93140 Bondy",
+  "prize": "200 € par catégorie"
  },
  "kas-05": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/stricthiphop/"
+  "insta": "https://www.instagram.com/p/DgxggtXI25A/",
+  "venue": "Théâtre de la Merise, Trappes"
  },
  "kas-06": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/lmxevent/"
+  "insta": "https://www.instagram.com/p/DfiGaYBO-pX/",
+  "venue": "COSEC, Les Mureaux",
+  "prize": "1 000 € en 2vs2"
  },
  "kas-07": {
-  "fmt": "all",
+  "fmt": "none",
   "ren": 0,
-  "insta": "https://www.instagram.com/salontattoo43/"
+  "insta": "https://www.instagram.com/p/DgUrFBmDZws/",
+  "venue": "Centre socio-culturel, 8 place Félix Tempère, 43700 Blavozy"
  },
  "kas-08": {
   "fmt": "all",
@@ -347,32 +356,37 @@
  },
  "kas-12": {
   "fmt": "all",
-  "ren": 0
+  "ren": 0,
+  "venue": "La Palestre, 36 rue Antoine Fratacci, 92170 Vanves"
  },
  "kas-13": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/the_underground_asso/"
+  "insta": "https://www.instagram.com/the_underground_asso/",
+  "venue": "Salle Doussineau, 10 rue Maurice Halle, 28000 Chartres"
  },
  "kas-14": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/battle_whoyouwant/"
+  "insta": "https://www.instagram.com/p/Dgfb_WsIuP5/"
  },
  "kas-15": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/alabonheur_asso/"
+  "insta": "https://www.instagram.com/p/Df4_4zlR2Pd/",
+  "venue": "Le Trèfle, 85 av. du Général Leclerc, 95230 Soisy-sous-Montmorency"
  },
  "kas-16": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/tellastoryswitzerland/"
+  "insta": "https://www.instagram.com/tellastoryswitzerland/",
+  "venue": "BZZ, Strengelbacherstrasse 27, 4800 Zofingen"
  },
  "kas-17": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/ragnarok.arena/"
+  "insta": "https://www.instagram.com/ragnarok.arena/",
+  "venue": "La Place, 10 passage de la Canopée, 75001 Paris"
  },
  "kas-18": {
   "fmt": "all",
@@ -396,7 +410,9 @@
  "kas-22": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/churchbattle/"
+  "insta": "https://www.instagram.com/churchbattle/",
+  "venue": "Alter Karlstorbahnhof, Heidelberg",
+  "prize": "500 € par équipe gagnante"
  },
  "kas-23": {
   "fmt": "all",
@@ -554,5 +570,31 @@
  },
  "dance-is-beautiful-basel": {
   "insta": "https://www.instagram.com/idancebeautiful/"
+ },
+ "dancealive-final-2027": {
+  "fmt": "unk",
+  "ren": 2,
+  "venue": "Finale : Ryogoku Kokugikan, Tokyo",
+  "insta": "https://www.instagram.com/dancealivejapan/"
+ },
+ "funky-chicken-2027": {
+  "fmt": "solo",
+  "ren": 1,
+  "venue": "WARP Shinjuku, Tokyo",
+  "venueNote": "Adresse précise à confirmer.",
+  "jury": "Toshi et RYUFO (popping).",
+  "dj": "Ajirofunk (popping).",
+  "prize": "100 000 ¥ au total, toutes catégories"
+ },
+ "lbc-summertime-2027": {
+  "fmt": "unk",
+  "ren": 1,
+  "insta": "https://www.instagram.com/lbcsummertime/"
+ },
+ "wos": {
+  "fmt": "all",
+  "venue": "Annexe du Palais des Sports, Besançon",
+  "prize": "600 € en 3vs3 all styles",
+  "insta": "https://www.instagram.com/p/DhQiitZiBNO/"
  }
 }
