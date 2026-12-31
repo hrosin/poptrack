@@ -182,7 +182,8 @@
   "ren": 0,
   "venue": "Bahnhofstraße 21, 86470 Thannhausen, Allemagne",
   "insta": "https://www.instagram.com/p/DhCzVSMNEgG/",
-  "prize": "100 € en popping"
+  "prize": "100 € en popping",
+  "jury": "Doriana et Stivipop (juges annoncés, catégorie de chacun à vérifier)."
  },
  "ascension": {
   "fmt": "popx",
@@ -228,7 +229,10 @@
   "fmt": "all",
   "ren": 0,
   "venue": "Proviedanse Sud, 12 rue Meyrueis, 34000 Montpellier",
-  "insta": "https://www.instagram.com/proviedansesud/"
+  "insta": "https://www.instagram.com/p/DhBaosBl52v/",
+  "jury": "@peresmarine, @maamarpvd et @virgule.virgile.",
+  "dj": "Tajsoulmaker.",
+  "prize": "300 €, 150 € et 50 € aux trois premiers"
  },
  "kp-ubattle": {
   "fmt": "unk",
@@ -242,8 +246,10 @@
  "kp-jazzy": {
   "fmt": "popx",
   "ren": 0,
-  "insta": "https://www.instagram.com/jazzy_battle/",
-  "venue": "UBBO, avenida Henrique Pousão, 2650-435 Amadora, Portugal"
+  "insta": "https://www.instagram.com/p/DhDOsJ8BiJt/",
+  "venue": "UBBO, avenida Henrique Pousão, 2650-435 Amadora, Portugal",
+  "jury": "Matthew « Omni » Eudu (popping).",
+  "prize": "200 ou 500 € selon la catégorie"
  },
  "sdk": {
   "fmt": "unk",
@@ -337,7 +343,10 @@
   "fmt": "all",
   "ren": 0,
   "venue": "Centro Benedetto Acquarone, Via Pio X 26, 16043 Chiavari, Italie",
-  "insta": "https://www.instagram.com/gate_8_workshop/"
+  "insta": "https://www.instagram.com/p/DfzKhM2tbPg/",
+  "jury": "Madalin Autry, Patricia Apergi, Mr. Kriss, Marianna Basso et Lorenzo Di Rocco.",
+  "guests": "Mea, chanteuse invitée.",
+  "dj": "Imgausty."
  },
  "kas-04": {
   "fmt": "all",
@@ -369,7 +378,9 @@
   "fmt": "all",
   "ren": 0,
   "venue": "Salle Victor Jara, rue Jean Lesire, 69120 Vaulx-en-Velin",
-  "insta": "https://www.instagram.com/fedevo_officiel/"
+  "insta": "https://www.instagram.com/reel/DhiT3qiv0kA/",
+  "dj": "DJ Jack. Speaker : Willy Style.",
+  "prize": "100 € au vainqueur"
  },
  "kas-09": {
   "fmt": "all",
@@ -467,8 +478,10 @@
  "kas-23": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/shadowinthecircle.milano/",
-  "venue": "Court MLN, Via Risorgimento 77, 20017 Rho, Italie"
+  "insta": "https://www.instagram.com/p/DhnDlqPB61b/",
+  "venue": "Court MLN, Via Risorgimento 77, 20017 Rho, Italie",
+  "jury": "Oz, Mister Byron et Mario Blackrootz.",
+  "dj": "Stellalami. Host : Thamark."
  },
  "kas-24": {
   "fmt": "all",
@@ -479,7 +492,7 @@
  "kas-25": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/dancebattle.fl/",
+  "insta": "https://www.instagram.com/p/DgddsjrkYXH/",
   "venue": "Jugendtreff Camäleon, Fabrikweg 3, 9490 Vaduz, Liechtenstein"
  },
  "kas-26": {
@@ -741,7 +754,7 @@
  "new-year-jam-mannheim": {
   "venue": "Kaisergarten, Zehntstraße 28, Mannheim",
   "dj": "Sleepy.",
-  "insta": "https://www.instagram.com/roadto_jam/"
+  "insta": "https://www.instagram.com/p/DhdCJ0cu2HB/"
  },
  "og-woodz-kirchheim": {
   "fmt": "none",
@@ -802,7 +815,7 @@
  "steam-room-jam": {
   "venue": "Steam, Pfingstweidstraße 7, Francfort",
   "dj": "Sleepy.",
-  "insta": "https://www.instagram.com/steam.ffm/"
+  "insta": "https://www.instagram.com/p/DgvPUPQRdNr/"
  },
  "suresnes-danse-battle-2027": {
   "fmt": "all",
@@ -836,7 +849,9 @@
   "fmt": "all",
   "ren": 0,
   "venue": "The Shed at SW19, 267 The Broadway, Londres SW19 1SD",
-  "insta": "https://www.instagram.com/alwa.events/"
+  "insta": "https://www.instagram.com/p/Dgp8_mfOD8d/",
+  "jury": "Laqz, deuxième juge annoncé.",
+  "prize": "300 £ au vainqueur du 1vs1"
  },
  "audela-prejuges-2027": {
   "fmt": "all",
@@ -849,7 +864,7 @@
   "ren": 0,
   "venue": "La Bellevilloise, 19-21 rue Boyer, 75020 Paris",
   "guests": "Jimmy Soul, organisateur et hôte.",
-  "insta": "https://www.instagram.com/bring_your_soul_/"
+  "insta": "https://www.instagram.com/p/DhiOCaVOVIx/"
  },
  "dna-festival-hambourg": {
   "fmt": "all",
@@ -860,13 +875,16 @@
   "fmt": "all",
   "ren": 0,
   "venue": "Ldanse, 18 impasse Saint-Roch, 31400 Toulouse",
-  "insta": "https://www.instagram.com/eclectik_vision/"
+  "insta": "https://www.instagram.com/p/Dg7_KLviLgl/"
  },
  "gvlaxy-milan-2": {
   "fmt": "all",
   "ren": 0,
   "venue": "The Hemp Club, Nolo 7, Via Roggia Scagna 7, 20127 Milan",
-  "insta": "https://www.instagram.com/gvlaxy_training/"
+  "insta": "https://www.instagram.com/p/DfzR-jRiPP6/",
+  "jury": "Samoo (The Fonzarellis).",
+  "dj": "DJ Risotto.",
+  "prize": "400 € au vainqueur"
  },
  "notorious-ibe-2027": {
   "fmt": "unk",
