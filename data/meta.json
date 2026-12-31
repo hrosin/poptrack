@@ -454,12 +454,6 @@
   "prize": "2 000 € annoncés",
   "insta": "https://www.instagram.com/p/DfuypARN53y/"
  },
- "kas-20": {
-  "fmt": "none",
-  "ren": 0,
-  "insta": "https://www.instagram.com/boiscoland/",
-  "venue": "Gymnase Smirlian, 11 avenue Renée, 92270 Bois-Colombes"
- },
  "kas-21": {
   "fmt": "all",
   "ren": 0,
@@ -500,18 +494,6 @@
   "ren": 0,
   "insta": "https://www.instagram.com/housemusicanddancefestival/",
   "venue": "Espace Edmond Michelet, 1 rue Pierre Bérégovoy, 91200 Athis-Mons"
- },
- "kas-27": {
-  "fmt": "none",
-  "ren": 0,
-  "insta": "https://www.instagram.com/p/DgiUDCWl5mV/",
-  "venue": "Le Plus Petit Cirque du Monde, 1 impasse de la Renardière, 92220 Bagneux"
- },
- "kas-28": {
-  "fmt": "none",
-  "ren": 0,
-  "insta": "https://www.instagram.com/skillzoo_danceschool/",
-  "venue": "Salle du Levant, 50 chemin de Collex, 01210 Ferney-Voltaire"
  },
  "kas-29": {
   "fmt": "all",
