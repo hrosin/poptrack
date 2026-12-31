@@ -101,11 +101,15 @@ h2{font:400 23px Shrikhand,cursive;margin:20px 0 8px;color:var(--gold)}#list h2:
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}.stats div{background:var(--panel);border-radius:14px;padding:10px 6px;text-align:center}.stats b{display:block;font:400 20px Shrikhand,cursive}
 .warn{border:1px solid var(--battle);border-radius:14px;padding:8px 12px;margin:8px 0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+#bell{position:absolute;right:14px;top:calc(10px + env(safe-area-inset-top));width:38px;height:38px;padding:0;display:grid;place-items:center}#bell[hidden]{display:none}#bell.on{color:var(--gold);border-color:var(--gold)}main{position:relative}
+#notif{border:1px solid var(--line);border-radius:20px;background:var(--panel);color:var(--ink);padding:16px;width:min(400px,calc(100vw - 28px))}#notif::backdrop{background:#0009}#notif p{margin:0 0 14px}#notif .bar{margin:0}#notif .main{background:var(--gold);color:#1f0f2b;border-color:var(--gold);font-weight:800}#notif textarea{width:100%;height:84px;margin:0 0 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.3 ui-monospace,monospace;padding:8px}
 </style>
 </head>
 <body>
 <main>
 <h1>Pop'Track</h1>
+<button type="button" id="bell" aria-label="Notifications" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9"/><path d="M10 20.5a2.3 2.3 0 0 0 4 0"/></svg></button>
+<dialog id="notif" aria-labelledby="ntitle"><div class="dhead"><h2 id="ntitle">Notifications</h2><button type="button" class="close" aria-label="Fermer">✕</button></div><div id="nbody"></div></dialog>
 <p class="sub" id="status">Battles, shows et jams à venir.</p>
 <nav class="tabs" aria-label="Vues"><button data-tab="agenda">Agenda</button><button data-tab="carte">Carte</button><button data-tab="calendrier">Calendrier</button><button data-tab="trier">Sélection</button><button data-tab="saison">Ma saison</button></nav>
 <div id="filters">
@@ -434,10 +438,13 @@ function showTab(name,fromHash){document.getElementById('calnote').hidden=true;t
  if(tab==='carte'){sizeMap();drawMap()}if(tab==='trier')drawDeck();if(tab==='saison')drawSeason()}
 function sizeMap(){const r=$('mapbox').getBoundingClientRect();if(!r.width)return;const changed=Math.abs(r.width-W)>=2||Math.abs(r.height-H)>=2||!sized;W=r.width;H=r.height;svg.attr('viewBox',`0 0 ${W} ${H}`);if(changed){sized=true;go(view)}}
 document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{showTab(b.dataset.tab);scrollTo(0,0)});
-addEventListener('hashchange',()=>showTab(location.hash.slice(1),true));
+addEventListener('hashchange',()=>{showTab(location.hash.slice(1),true);toEvent()});
+// Lien d'une notification : #ev-identifiant ouvre l'agenda sur cet événement.
+function toEvent(){const id=location.hash.slice(1);if(!id.startsWith('ev-'))return;const n=document.getElementById(id);if(!n)return;n.style.scrollMarginTop='calc(12px + env(safe-area-inset-top))';n.scrollIntoView();n.classList.add('flash');setTimeout(()=>n.classList.remove('flash'),1800)}
 document.querySelectorAll('[data-sort]').forEach(b=>b.onclick=()=>{sortBy=b.dataset.sort;document.querySelectorAll('[data-sort]').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+let lastEv=false;
 function setEvents(list){events=list;if(tab==='trier')setTimeout(drawDeck);const sel=$('month'),cur=sel.value;sel.length=1;
- [...new Set(events.filter(e=>e.date&&(e.end||e.date)>=today).map(e=>e.date.slice(0,7)))].sort().forEach(m=>{const o=el('option',null,day(m+'-01').toLocaleDateString('fr-FR',{month:'long',year:'numeric'}));o.value=m;sel.append(o)});sel.value=cur;render()}
+ [...new Set(events.filter(e=>e.date&&(e.end||e.date)>=today).map(e=>e.date.slice(0,7)))].sort().forEach(m=>{const o=el('option',null,day(m+'-01').toLocaleDateString('fr-FR',{month:'long',year:'numeric'}));o.value=m;sel.append(o)});sel.value=cur;render();if(!lastEv){lastEv=true;toEvent()}}
 ['q','zone','month'].forEach(id=>$(id).addEventListener('input',()=>{closeSheet();if(id==='month'&&$(id).value){calMonth=$(id).value;calDay=null}render();const v=$(id).value;if(id==='zone'){if(v==='Japon')go('jp',true);else if(v==='200')go('stg',true);else if(v==='Monde')go('world',true);else if(v)go('eu',true)}}));
 $('menu').onclick=()=>$('drawer').showModal();$('dclose').onclick=()=>$('drawer').close();
 $('drawer').addEventListener('click',e=>{if(e.target===$('drawer')){const r=$('drawer').getBoundingClientRect();if(e.clientX>r.right)$('drawer').close()}});
@@ -464,6 +471,33 @@ loadData();
 document.addEventListener('visibilitychange',()=>{if(document.hidden)return;if(new Date().toLocaleDateString('sv-SE')!==today)location.reload();else if(Date.now()-lastLoad>6e5)loadData()});
 addEventListener('online',loadData);addEventListener('offline',drawStatus);
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+// Notifications : la clé d'envoi est créée sur le téléphone ; le code contient l'abonnement et cette clé.
+const PUSH='poptrack-push',iphone=/iPhone|iPad/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const pushOk='serviceWorker'in navigator&&'PushManager'in window&&'Notification'in window;
+const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const saved=()=>{try{return localStorage.getItem(PUSH)||''}catch(_){return ''}};
+const subNow=async()=>{const r=pushOk&&await navigator.serviceWorker.getRegistration();return r?r.pushManager.getSubscription():null};
+async function bell(){$('bell').hidden=!(pushOk||iphone);$('bell').classList.toggle('on',!!(saved()&&pushOk&&Notification.permission==='granted'&&await subNow().catch(()=>null)))}
+async function pushOn(){if(await Notification.requestPermission()!=='granted')return notif();
+ const r=await navigator.serviceWorker.ready,old=await r.pushManager.getSubscription();if(old)await old.unsubscribe();
+ const k=await crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign','verify']),pub=await crypto.subtle.exportKey('raw',k.publicKey),{d}=await crypto.subtle.exportKey('jwk',k.privateKey);
+ const s=await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:new Uint8Array(pub)});
+ localStorage.setItem(PUSH,'PT1.'+btoa(JSON.stringify([s.endpoint,b64(s.getKey('p256dh')),b64(s.getKey('auth')),b64(pub),d])).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''));
+ return notif()}
+async function pushOff(){const s=await subNow();if(s)await s.unsubscribe();localStorage.removeItem(PUSH);return notif()}
+async function notif(err){const b=$('nbody'),row=el('div','bar'),btn=(t,f,main)=>{const x=el('button',main?'main':null,t);x.type='button';x.onclick=async()=>{x.disabled=true;try{await f(x)}catch(e){if(e.name!=='AbortError')notif('Ça n’a pas marché. Vérifie la connexion et réessaie.')}x.disabled=false};row.append(x)};
+ const sub=await subNow().catch(()=>null);b.textContent='';if(err)b.append(el('p','warn',err));
+ if(!pushOk)b.append(el('p',null,'Ouvre Pop’Track dans Safari, touche Partager puis « Sur l’écran d’accueil ». Ouvre-le ensuite depuis son icône et reviens ici.'));
+ else if(Notification.permission==='denied')b.append(el('p',null,'Les notifications sont bloquées. Réactive-les dans les réglages du téléphone, rubrique Notifications, Pop’Track.'));
+ else if(sub&&saved()){const code=saved(),t=el('textarea');t.readOnly=true;t.value=code;t.setAttribute('aria-label','Code');t.onfocus=()=>t.select();
+  b.append(el('p',null,'Envoie ce code en privé à la personne qui gère Pop’Track. C’est elle qui lance les notifications.'),t);
+  if(navigator.share)btn('Envoyer le code',()=>navigator.share({text:code}),true);
+  btn('Copier',async x=>{await navigator.clipboard.writeText(code);x.textContent='Copié'},!navigator.share);btn('Désactiver',pushOff)}
+ else{b.append(el('p',null,'Un message par jour au maximum : nouveaux battles, changements importants et fins d’inscription.'));btn('Activer les notifications',pushOn,true)}
+ b.append(row);bell()}
+$('bell').onclick=async()=>{await notif();$('notif').showModal()};$('notif').querySelector('.close').onclick=()=>$('notif').close();
+$('notif').addEventListener('click',e=>{if(e.target===$('notif'))$('notif').close()});
+bell();
 </script>
 </body>
 </html>

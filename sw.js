@@ -26,3 +26,9 @@ self.addEventListener('fetch',e=>{
   const page=e.request.mode==='navigate'&&(url.pathname===new URL(scope).pathname||url.pathname.endsWith('/index.html'));
   e.respondWith(reseau(e,page?scope:url.origin+url.pathname));
 });
+
+// Notifications. iOS 18.4 et plus affiche le message sans passer par ici.
+self.addEventListener('push',e=>{let n={};try{n=e.data.json().notification}catch(_){}
+  e.waitUntil(self.registration.showNotification(n.title||"Pop'Track",{body:n.body||'',lang:'fr',icon:'icons/logo-512.png',data:n.navigate}))});
+self.addEventListener('notificationclick',e=>{e.notification.close();const scope=self.registration.scope,to=String(e.notification.data||'').startsWith(scope)?e.notification.data:scope;
+  e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(async l=>{const w=l.find(c=>c.url.startsWith(scope));if(!w)return self.clients.openWindow(to);await w.focus();return w.navigate(to).catch(()=>{})}))});

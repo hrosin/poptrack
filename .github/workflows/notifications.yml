@@ -1,0 +1,26 @@
+name: Notifications
+on:
+  schedule:
+    - cron: '7 18 * * *'
+      timezone: "Europe/Paris"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: Send a test notification only
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency: notifications
+jobs:
+  envoi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - run: node .github/scripts/notifications.mjs
+        env:
+          PUSH_CODES: ${{ secrets.PUSH_CODES }}
+          TEST: ${{ inputs.test }}
