@@ -48,8 +48,8 @@
   "fmt": "solo",
   "ren": 0,
   "jury": "Temps (popping).",
-  "prize": "300 €",
-  "dj": "Funky Elegant.",
+  "prize": "300 € en popping",
+  "dj": "Funky Elegant (popping).",
   "venueNote": "adresse pas encore publiée",
   "insta": "https://www.instagram.com/p/DfxKRr-jSHZ/"
  },
@@ -190,9 +190,10 @@
   "insta": "https://www.instagram.com/p/DhC4UFoPOLr/"
  },
  "kp-loop": {
-  "fmt": "popx",
+  "fmt": "solo",
   "ren": 0,
-  "insta": "https://www.instagram.com/loopthebreak/"
+  "insta": "https://www.instagram.com/loopthebreak/",
+  "venue": "Korjaamo, Töölönkatu 51, 00250 Helsinki"
  },
  "btts": {
   "fmt": "solo",
@@ -215,7 +216,8 @@
  "sdf-winter": {
   "fmt": "unk",
   "ren": 2,
-  "insta": "https://www.instagram.com/p/Dg9qDDuhmNm/"
+  "insta": "https://www.instagram.com/p/Dg9qDDuhmNm/",
+  "venue": "Paradiso, Weteringschans 6-8, Amsterdam"
  },
  "sdf-summer": {
   "fmt": "unk",
@@ -223,8 +225,10 @@
   "insta": "https://www.instagram.com/summerdanceforever/"
  },
  "kymia": {
-  "fmt": "unk",
-  "ren": 0
+  "fmt": "all",
+  "ren": 0,
+  "venue": "Proviedanse Sud, 12 rue Meyrueis, 34000 Montpellier",
+  "insta": "https://www.instagram.com/proviedansesud/"
  },
  "kp-ubattle": {
   "fmt": "unk",
@@ -236,9 +240,10 @@
   "prize": "150 € et une place directe en top 16 à l’Animation Weekend 2027 de Paris (illusionary)"
  },
  "kp-jazzy": {
-  "fmt": "unk",
+  "fmt": "popx",
   "ren": 0,
-  "insta": "https://www.instagram.com/jazzy_battle/"
+  "insta": "https://www.instagram.com/jazzy_battle/",
+  "venue": "UBBO, avenida Henrique Pousão, 2650-435 Amadora, Portugal"
  },
  "sdk": {
   "fmt": "unk",
@@ -330,7 +335,9 @@
  },
  "kas-03": {
   "fmt": "all",
-  "ren": 0
+  "ren": 0,
+  "venue": "Centro Benedetto Acquarone, Via Pio X 26, 16043 Chiavari, Italie",
+  "insta": "https://www.instagram.com/gate_8_workshop/"
  },
  "kas-04": {
   "fmt": "all",
@@ -360,7 +367,9 @@
  },
  "kas-08": {
   "fmt": "all",
-  "ren": 0
+  "ren": 0,
+  "venue": "Salle Victor Jara, rue Jean Lesire, 69120 Vaulx-en-Velin",
+  "insta": "https://www.instagram.com/fedevo_officiel/"
  },
  "kas-09": {
   "fmt": "all",
@@ -377,7 +386,8 @@
  "kas-11": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/p/DgaYUUHDB0P/"
+  "insta": "https://www.instagram.com/p/DgaYUUHDB0P/",
+  "venue": "Le Flow, 1 rue de Fontenoy, 59000 Lille"
  },
  "kas-12": {
   "fmt": "all",
@@ -434,14 +444,16 @@
   "insta": "https://www.instagram.com/p/DfuypARN53y/"
  },
  "kas-20": {
-  "fmt": "all",
+  "fmt": "none",
   "ren": 0,
-  "insta": "https://www.instagram.com/boiscoland/"
+  "insta": "https://www.instagram.com/boiscoland/",
+  "venue": "Gymnase Smirlian, 11 avenue Renée, 92270 Bois-Colombes"
  },
  "kas-21": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/cie.tsn/"
+  "insta": "https://www.instagram.com/cie.tsn/",
+  "venue": "LaPéniche, 52 quai Saint-Cosme, 71100 Chalon-sur-Saône"
  },
  "kas-22": {
   "fmt": "all",
@@ -455,47 +467,55 @@
  "kas-23": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/shadowinthecircle.milano/"
+  "insta": "https://www.instagram.com/shadowinthecircle.milano/",
+  "venue": "Court MLN, Via Risorgimento 77, 20017 Rho, Italie"
  },
  "kas-24": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/hhday_urbandancefestival/"
+  "insta": "https://www.instagram.com/hhday_urbandancefestival/",
+  "venue": "Area Olimpica, Viale Grande Torino, 10064 Pinerolo, Italie"
  },
  "kas-25": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/dancebattle.fl/"
+  "insta": "https://www.instagram.com/dancebattle.fl/",
+  "venue": "Jugendtreff Camäleon, Fabrikweg 3, 9490 Vaduz, Liechtenstein"
  },
  "kas-26": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/housemusicanddancefestival/"
+  "insta": "https://www.instagram.com/housemusicanddancefestival/",
+  "venue": "Espace Edmond Michelet, 1 rue Pierre Bérégovoy, 91200 Athis-Mons"
  },
  "kas-27": {
-  "fmt": "all",
+  "fmt": "none",
   "ren": 0,
-  "insta": "https://www.instagram.com/b_in_the_game/"
+  "insta": "https://www.instagram.com/p/DgiUDCWl5mV/",
+  "venue": "Le Plus Petit Cirque du Monde, 1 impasse de la Renardière, 92220 Bagneux"
  },
  "kas-28": {
-  "fmt": "all",
+  "fmt": "none",
   "ren": 0,
-  "insta": "https://www.instagram.com/skillzoo_danceschool/"
+  "insta": "https://www.instagram.com/skillzoo_danceschool/",
+  "venue": "Salle du Levant, 50 chemin de Collex, 01210 Ferney-Voltaire"
  },
  "kas-29": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/udo.france/"
+  "insta": "https://www.instagram.com/udo.france/",
+  "venue": "COSEC Pesquier, 210 rue Charles Pauriol, 13120 Gardanne"
  },
  "kas-30": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/josebeatsurfer/"
+  "insta": "https://www.instagram.com/p/DgvDZ_XxRAU/",
+  "venue": "ALL Club (Mellowpark), An der Wuhlheide 256, 12555 Berlin"
  },
  "kas-31": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/breakingborabattle/",
+  "insta": "https://www.instagram.com/p/Dcf3MBgOpSl/",
   "venue": "Montedoro Shopping Center, Muggia, Italie",
   "venueNote": "Lieu à reconfirmer.",
   "prize": "500 €"
@@ -509,7 +529,8 @@
  "kas-33": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/madclash.thebattle/"
+  "insta": "https://www.instagram.com/p/DfzZXCYRLHu/",
+  "venue": "Scuola di danza MAD, Via Carriona 448, 54033 Carrare, Italie"
  },
  "kas-34": {
   "fmt": "all",
@@ -518,17 +539,18 @@
   "venue": "Théâtre Sévelin 36, Lausanne, Suisse"
  },
  "kas-35": {
-  "fmt": "all",
+  "fmt": "none",
   "ren": 0,
-  "insta": "https://www.instagram.com/xfera__battle/"
+  "insta": "https://www.instagram.com/xfera__battle/",
+  "venue": "MJC Boris Vian, 78 avenue du Général de Gaulle, 77340 Pontault-Combault"
  },
  "kas-36": {
-  "fmt": "all",
+  "fmt": "popx",
   "ren": 0,
   "insta": "https://www.instagram.com/bolo1move/"
  },
  "kas-37": {
-  "fmt": "all",
+  "fmt": "none",
   "ren": 0,
   "insta": "https://www.instagram.com/rhythm_revolution/"
  },
@@ -606,7 +628,8 @@
   "insta": "https://www.instagram.com/popthatfonk/"
  },
  "movement-arena-augst-2027": {
-  "insta": "https://www.instagram.com/themovementarena/"
+  "insta": "https://www.instagram.com/themovementarena/",
+  "venue": "Augusta Raurica, Giebenacherstrasse 17, 4302 Augst, Suisse"
  },
  "soul-cypher-swiss-2027": {
   "insta": "https://www.instagram.com/soulcypherswiss/"
@@ -803,5 +826,64 @@
   "venue": "MJC Chemin Vert, Le Sillon, rue d’Isigny, Caen",
   "dj": "PowerPaul.",
   "insta": "https://www.instagram.com/p/DgS6mTZjetw/"
+ },
+ "all-skills-elbeuf": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "Cirque-Théâtre d’Elbeuf, 2 rue Augustin Henry, 76500 Elbeuf"
+ },
+ "always-limitless-2027": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "The Shed at SW19, 267 The Broadway, Londres SW19 1SD",
+  "insta": "https://www.instagram.com/alwa.events/"
+ },
+ "audela-prejuges-2027": {
+  "fmt": "all",
+  "ren": 1,
+  "venue": "Salle des Fêtes, Casino de Montbenon, allée Ernest-Ansermet 3, 1003 Lausanne",
+  "jury": "Neguin et Steph (3vs3 all style)."
+ },
+ "bring-your-soul-6": {
+  "fmt": "unk",
+  "ren": 0,
+  "venue": "La Bellevilloise, 19-21 rue Boyer, 75020 Paris",
+  "guests": "Jimmy Soul, organisateur et hôte.",
+  "insta": "https://www.instagram.com/bring_your_soul_/"
+ },
+ "dna-festival-hambourg": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "Bahnhof Pauli le vendredi, Große Freiheit 36, 22767 Hambourg le dimanche"
+ },
+ "eclectik-toulouse-3": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "Ldanse, 18 impasse Saint-Roch, 31400 Toulouse",
+  "insta": "https://www.instagram.com/eclectik_vision/"
+ },
+ "gvlaxy-milan-2": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "The Hemp Club, Nolo 7, Via Roggia Scagna 7, 20127 Milan",
+  "insta": "https://www.instagram.com/gvlaxy_training/"
+ },
+ "notorious-ibe-2027": {
+  "fmt": "unk",
+  "ren": 2,
+  "venue": "Centre-ville de Heerlen, Bongerd 18, 6411 Heerlen",
+  "insta": "https://www.instagram.com/thenotoriousibe/"
+ },
+ "rb-dys-londres-2027": {
+  "fmt": "all",
+  "ren": 2,
+  "venue": "Copper Box Arena, Londres",
+  "jury": "aucun, c’est le public qui vote."
+ },
+ "time2win-anzio": {
+  "fmt": "all",
+  "ren": 0,
+  "venue": "CST Danza, Anzio, Italie",
+  "insta": "https://www.instagram.com/p/Dddwof6jfsQ/"
  }
 }
