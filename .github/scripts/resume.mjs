@@ -1,4 +1,5 @@
 // Compare deux états de data/ et rédige la notification du jour (null s'il n'y a rien à dire).
+// Seuls les battles en priorité 1 sont annoncés.
 const APP='https://hrosin.github.io/poptrack/';
 const norm=s=>String(s||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const jour=d=>new Date(d+'T12:00:00Z').toLocaleDateString('fr-FR',{day:'numeric',month:'short',timeZone:'UTC'});
@@ -23,19 +24,19 @@ function changements(a,b){
   if(ville(a)&&norm(ville(a))!==norm(ville(b)))c.push('nouvelle ville, '+ville(b));
   else if(salle(a)&&salle(b)&&!salle(a).includes(salle(b))&&!salle(b).includes(salle(a)))c.push('nouvelle salle, '+b.venue.split(',')[0]);
   const avant=norm(a.jury);if(noms(b.jury).some(n=>!avant.includes(norm(n))))c.push(noms(a.jury).length?'jury mis à jour':'jury annoncé');
-  const annule=e=>/\bannulée?\b/i.test(e.name+' '+e.info);if(annule(b)&&!annule(a))return ['annulé'];
+  const annule=e=>/(?<!\p{L})annulée?(?!\p{L})/iu.test(e.name+' '+e.info);if(annule(b)&&!annule(a))return ['annulé'];
   return c;
 }
 export function resume(avant,apres,aujourdhui,dernier){
   const lire=s=>new Map(s.events.filter(e=>e.type==='battle').map(e=>[e.id,{...(s.meta[e.id]||{}),...e}]));
   const A=lire(avant),B=lire(apres),connus=new Set(avant.events.map(e=>e.id)),trips=apres.trips||{};
-  const liste=[...B.values()].filter(e=>e.fmt!=='none'&&(!e.date||(e.end||e.date)>=aujourdhui)).map(e=>({e,p:prio(e,trips)})).sort((x,y)=>x.p-y.p||String(x.e.date||'9999').localeCompare(String(y.e.date||'9999')));
+  const liste=[...B.values()].filter(e=>e.fmt!=='none'&&(!e.date||(e.end||e.date)>=aujourdhui)).filter(e=>prio(e,trips)===1||(A.has(e.id)&&prio(A.get(e.id),trips)===1)).sort((x,y)=>String(x.date||'9999').localeCompare(String(y.date||'9999')));
   const items=[];
-  for(const {e} of liste){const l=apres.inscriptions[e.id];if(!l||l<aujourdhui||l>plus(aujourdhui,3))continue;
+  for(const e of liste){const l=apres.inscriptions[e.id];if(!l||l<aujourdhui||l>plus(aujourdhui,3))continue;
     if(avant.inscriptions[e.id]===l&&l<=plus(dernier,3))continue;
     items.push({k:'inscription',e,t:`${e.name} : inscription avant le ${jour(l)}`})}
-  for(const {e} of liste)if(!connus.has(e.id))items.push({k:'nouveau',e,t:[e.name,ville(e),e.date?jour(e.date):'date à venir'].join(', ')});
-  for(const {e,p} of liste){if(p>2||!A.has(e.id))continue;const c=changements(A.get(e.id),e);if(c.length)items.push({k:'changement',e,t:e.name+' : '+c.join(', ')})}
+  for(const e of liste)if(!connus.has(e.id))items.push({k:'nouveau',e,t:[e.name,ville(e),e.date?jour(e.date):'date à venir'].join(', ')});
+  for(const e of liste){if(!A.has(e.id))continue;const c=changements(A.get(e.id),e);if(prio(A.get(e.id),trips)!==1&&c[0]!=='annulé')c.unshift('passe en priorité 1');if(c.length)items.push({k:'changement',e,t:e.name+' : '+c.join(', ')})}
   if(!items.length)return null;
   const n=items.length,ks=new Set(items.map(i=>i.k)),k=items[0].k,un=n===1;
   const title=ks.size>1?'Du nouveau côté battles':k==='nouveau'?(un?'Nouveau battle':n+' nouveaux battles'):k==='inscription'?(un?'Fin des inscriptions':n+' inscriptions se terminent'):un?'Changement':n+' changements';

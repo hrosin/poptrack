@@ -493,7 +493,7 @@ async function notif(err){const b=$('nbody'),row=el('div','bar'),btn=(t,f,main)=
   b.append(el('p',null,'Envoie ce code en privé à la personne qui gère Pop’Track. C’est elle qui lance les notifications.'),t);
   if(navigator.share)btn('Envoyer le code',()=>navigator.share({text:code}),true);
   btn('Copier',async x=>{await navigator.clipboard.writeText(code);x.textContent='Copié'},!navigator.share);btn('Désactiver',pushOff)}
- else{b.append(el('p',null,'Un message par jour au maximum : nouveaux battles, changements importants et fins d’inscription.'));btn('Activer les notifications',pushOn,true)}
+ else{b.append(el('p',null,'Un message par jour au maximum, pour les battles en priorité 1 : nouveautés, changements et fins d’inscription.'));btn('Activer les notifications',pushOn,true)}
  b.append(row);bell()}
 $('bell').onclick=async()=>{await notif();$('notif').showModal()};$('notif').querySelector('.close').onclick=()=>$('notif').close();
 $('notif').addEventListener('click',e=>{if(e.target===$('notif'))$('notif').close()});
