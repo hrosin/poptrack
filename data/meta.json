@@ -59,7 +59,8 @@
   "venue": "B Club, rue de la Servette 6, 1201 Genève",
   "jury": "Poppin’ Pete et Hoan (popping).",
   "guests": "Chams (popping) et Evion (hip-hop). Aux stages : Poppin’ Pete, GreenTeck, Hoan, Darren et Willis, Larry Bourgeois.",
-  "dj": "DJ Combat (popping)."
+  "dj": "DJ Combat (popping).",
+  "insta": "https://www.instagram.com/reel/DhpZm5cAuwj/"
  },
  "gnm": {
   "fmt": "solo",
@@ -86,10 +87,10 @@
   "insta": "https://www.instagram.com/unbound.battle/"
  },
  "kp-iampop": {
-  "fmt": "popx",
+  "fmt": "solo",
   "ren": 1,
   "jury": "nuriabf, Tweetson et bougito.",
-  "venue": "Cooltura, Okopowa 7, 80-748 Gdańsk, Pologne",
+  "venue": "Cooltura, Okopowa 7, 80-748 Gdańsk",
   "dj": "Kriss Boogie.",
   "insta": "https://www.instagram.com/p/DfkEFcnOBSv/"
  },
@@ -110,7 +111,10 @@
  "kp-funkexp": {
   "fmt": "duo",
   "ren": 0,
-  "insta": "https://www.instagram.com/p/Dddyy3osiOV/"
+  "insta": "https://www.instagram.com/p/Dddyy3osiOV/",
+  "jury": "Popping Danys.",
+  "dj": "Maff.",
+  "prize": "4 000 CZK au duo gagnant"
  },
  "roc": {
   "fmt": "duo",
@@ -192,7 +196,11 @@
  "ascension": {
   "fmt": "popx",
   "ren": 0,
-  "insta": "https://www.instagram.com/p/DhC4UFoPOLr/"
+  "insta": "https://www.instagram.com/p/DhC4UFoPOLr/",
+  "venue": "Salle Aimable Cuvelier, rue Raymond Spas, 62218 Loison-sous-Lens",
+  "jury": "Baloo et Asiz.",
+  "guests": "Redwan (funky styles).",
+  "prize": "500 € en funky styles"
  },
  "kp-loop": {
   "fmt": "solo",
@@ -242,10 +250,10 @@
   "fmt": "unk",
   "ren": 0,
   "insta": "https://www.instagram.com/p/DhTe5v1muhz/",
-  "venue": "Gazteszena, Jaialai kalea 22, Saint-Sébastien, Espagne",
+  "venue": "Gastezena, Jaialai Kalea 22, Saint-Sébastien",
   "jury": "Sara Kromatik, Likid et Sifer (illusionary) ; Sifer et Ruth (all styles).",
   "dj": "A. Funkestein.",
-  "prize": "150 € et une place directe en top 16 à l’Animation Weekend 2027 de Paris (illusionary)"
+  "prize": "En illusionary : 150 € et une place en top 16 à l’Animation Weekend 2027 à Paris, voyage et logement payés"
  },
  "kp-jazzy": {
   "fmt": "popx",
@@ -286,14 +294,18 @@
  "nolimit": {
   "fmt": "none",
   "ren": 0,
-  "insta": "https://www.instagram.com/p/Dgm1dDgCZP3/"
+  "insta": "https://www.instagram.com/p/Dgm1dDgCZP3/",
+  "venue": "Club Vaudeville, Von-Behring-Straße 6, 88131 Lindau",
+  "jury": "Tricky, Lockalita et Kady (all styles).",
+  "dj": "Dan Cornelius et Koaar."
  },
  "cdance": {
-  "fmt": "none",
+  "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/cdance_school_/",
+  "insta": "https://www.instagram.com/p/DhnvbH-ghIW/",
   "venue": "Konferenzzentrum Schluefweg, Schluefweg 10, Kloten, Suisse",
-  "jury": "Delanoche, Choupi et Lindsay, à reconfirmer."
+  "jury": "Delanotché, Choupi et Lindsay.",
+  "guests": "Cartoon (hip-hop)."
  },
  "nlcontest": {
   "fmt": "none",
@@ -364,7 +376,7 @@
   "fmt": "all",
   "ren": 0,
   "insta": "https://www.instagram.com/p/DgxggtXI25A/",
-  "venue": "Théâtre de la Merise, Trappes"
+  "venue": "Théâtre de La Merise, Trappes"
  },
  "kas-06": {
   "fmt": "all",
@@ -382,7 +394,7 @@
  "kas-08": {
   "fmt": "all",
   "ren": 0,
-  "venue": "Salle Victor Jara, rue Jean Lesire, 69120 Vaulx-en-Velin",
+  "venue": "Salle Victor Jara, Vaulx-en-Velin",
   "insta": "https://www.instagram.com/reel/DhiT3qiv0kA/",
   "dj": "DJ Jack. Speaker : Willy Style.",
   "prize": "100 € au vainqueur"
@@ -391,7 +403,10 @@
   "fmt": "all",
   "ren": 0,
   "insta": "https://www.instagram.com/p/DhOJabMR0xG/",
-  "venue": "Le PIC, rue du Clos Four, 63100 Clermont-Ferrand"
+  "venue": "Le PIC, rue du Clos Four, 63100 Clermont-Ferrand",
+  "jury": "Blune, Lucky, et le public en troisième voix.",
+  "dj": "Nasty Slim.",
+  "prize": "La somme des entrées au vainqueur"
  },
  "kas-10": {
   "fmt": "all",
@@ -422,7 +437,9 @@
  "kas-14": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/p/Dgfb_WsIuP5/"
+  "insta": "https://www.instagram.com/p/Dgfb_WsIuP5/",
+  "venue": "Espace Jean Racine, Saint-Rémy-lès-Chevreuse",
+  "venueNote": "Salle indiquée par le lieu de la publication Instagram, à confirmer."
  },
  "kas-15": {
   "fmt": "all",
@@ -434,7 +451,7 @@
   "fmt": "all",
   "ren": 0,
   "insta": "https://www.instagram.com/p/DhI5JqpiKn9/",
-  "venue": "BZZ, Strengelbacherstrasse 27, 4800 Zofingen",
+  "venue": "BZZ Zofingen, salle ZU25, Zofingen, Suisse",
   "jury": "Zoé De Reynier, Chloé Wanner et Issue (all styles).",
   "dj": "DJ Catch et DJ Danji.",
   "prize": "1 200 CHF au total"
@@ -455,7 +472,7 @@
  "kas-19": {
   "fmt": "all",
   "ren": 0,
-  "venue": "Espace Prévert, Savigny-le-Temple",
+  "venue": "Espace Prévert, 9 place du Miroir d’Eau, 77176 Savigny-le-Temple",
   "prize": "2 000 € annoncés",
   "insta": "https://www.instagram.com/p/DfuypARN53y/"
  },
@@ -485,8 +502,10 @@
  "kas-24": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/hhday_urbandancefestival/",
-  "venue": "Area Olimpica, Viale Grande Torino, 10064 Pinerolo, Italie"
+  "insta": "https://www.instagram.com/p/DhneQysjnfn/",
+  "venue": "Area Olimpica, Viale Grande Torino, 10064 Pinerolo, Italie",
+  "jury": "Missy NRC, Rabah Mahfoufi, B-Boy Gava et Gabrielle Rosa.",
+  "dj": "DJ Penna."
  },
  "kas-25": {
   "fmt": "all",
@@ -536,7 +555,7 @@
   "fmt": "all",
   "ren": 0,
   "insta": "https://www.instagram.com/p/Dgs8F3jonMc/",
-  "venue": "Théâtre Sévelin 36, Lausanne, Suisse"
+  "venue": "Sévelin 36, Lausanne"
  },
  "kas-35": {
   "fmt": "none",
@@ -547,7 +566,7 @@
  "kas-36": {
   "fmt": "popx",
   "ren": 0,
-  "insta": "https://www.instagram.com/bolo1move/"
+  "insta": "https://www.instagram.com/p/DfiNDWeoeTZ/"
  },
  "kas-37": {
   "fmt": "none",
@@ -628,11 +647,12 @@
   "insta": "https://www.instagram.com/popthatfonk/"
  },
  "movement-arena-augst-2027": {
-  "insta": "https://www.instagram.com/themovementarena/",
+  "insta": "https://www.instagram.com/p/DhLLOYkjSn1/",
   "venue": "Augusta Raurica, Giebenacherstrasse 17, 4302 Augst, Suisse"
  },
  "soul-cypher-swiss-2027": {
-  "insta": "https://www.instagram.com/soulcypherswiss/"
+  "insta": "https://www.instagram.com/p/Df7a7o5oh39/",
+  "fmt": "none"
  },
  "dance-is-beautiful-basel": {
   "insta": "https://www.instagram.com/idancebeautiful/"
@@ -705,9 +725,10 @@
   "insta": "https://www.instagram.com/p/DfC5tU0sXdj/"
  },
  "four-elements-forli": {
-  "fmt": "all",
+  "fmt": "none",
   "ren": 0,
-  "insta": "https://www.instagram.com/p/DfWvd7jRiEw/"
+  "insta": "https://www.instagram.com/p/Dhc30f5x_Q4/",
+  "venue": "Deep’N’Dance Academy, Via del Portonaccio 26, Forlì"
  },
  "free-stylaz-jam-2": {
   "fmt": "none",
@@ -903,5 +924,53 @@
   "ren": 0,
   "venue": "Hip Hop Arts, 18 impasse Saint-Roch, 31400 Toulouse",
   "insta": "https://www.instagram.com/pinkfunkyweekend/"
+ },
+ "shadow-in-the-circle-2027": {
+  "fmt": "unk",
+  "ren": 1,
+  "venue": "CDSHotels Città del Mare, Terrasini",
+  "guests": "Mr. Wiggles (popping), Candyman (locking).",
+  "insta": "https://www.instagram.com/p/Df-Tgt6AmkC/"
+ },
+ "soul-train-jam-osaka-2027": {
+  "fmt": "funk1",
+  "ren": 0,
+  "venue": "Minamisenba Cell, 1-16-2 Minamisenba B1F, Chuo-ku, Osaka",
+  "jury": "Gucchon, Boo et Satoci.",
+  "dj": "KEI aka K-City Locos.",
+  "prize": "30 000 ¥ en plus de 23 ans",
+  "insta": "https://www.instagram.com/p/DgedRqEmIy7/"
+ },
+ "sacred-dimension-3-osaka": {
+  "fmt": "unk",
+  "ren": 1,
+  "venue": "Umekita Roots, Osaka",
+  "jury": "Future, X, Shaype, Platon et Gravity (tutting).",
+  "insta": "https://www.instagram.com/reel/Dg7bQXix0c6/"
+ },
+ "prime-lucca-2027": {
+  "fmt": "unk",
+  "ren": 0,
+  "insta": "https://www.instagram.com/p/DgXWbz1Ola3/"
+ },
+ "take-the-lead-brno-14": {
+  "fmt": "popx",
+  "ren": 0,
+  "insta": "https://www.instagram.com/taketheleadbattle/"
+ },
+ "movement-arena-aarau-2027": {
+  "fmt": "unk",
+  "ren": 0,
+  "venue": "Alte Reithalle, Aarau",
+  "insta": "https://www.instagram.com/p/DhLLOYkjSn1/"
+ },
+ "animation-weekend-paris-2027": {
+  "fmt": "unk",
+  "ren": 1,
+  "insta": "https://www.instagram.com/bots.kingdom/"
+ },
+ "4d-groove-jam-janvier": {
+  "venue": "4D Groove, 34 rue Victor Hugo, 4140 Esch-sur-Alzette",
+  "insta": "https://www.instagram.com/p/Dhp15QbJFPz/"
  }
 }
