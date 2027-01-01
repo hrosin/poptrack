@@ -73,10 +73,12 @@
  "kotf": {
   "fmt": "solo",
   "ren": 1,
-  "prize": "800 € annoncés",
+  "prize": "800 € en popping",
   "venue": "Centre culturel de Couillet, rue Émile Vandervelde 2, 6010 Couillet, Belgique",
-  "jury": "Pepito et Spider annoncés, juge popping pas précisé.",
-  "insta": "https://www.instagram.com/p/DcY8WRxtLqQ/"
+  "jury": "Pepito, Jimmy Boom Clap, Jikay et Spider, catégorie de chacun pas précisée.",
+  "insta": "https://www.instagram.com/p/DcY8WRxtLqQ/",
+  "guests": "Samsam, Lemzo et Pure (popping).",
+  "dj": "Urkel Beat et Vertigo. Speaker : Ghiizmo."
  },
  "unbound": {
   "fmt": "solo",
@@ -95,7 +97,8 @@
   "fmt": "popx",
   "ren": 0,
   "jury": "Salah",
-  "insta": "https://www.instagram.com/academia.ana.monteiro/"
+  "insta": "https://www.instagram.com/p/DhTp5sOg2lv/",
+  "dj": "Godzi."
  },
  "kp-viana": {
   "fmt": "duo",
@@ -154,7 +157,7 @@
   "fmt": "duo",
   "ren": 2,
   "jury": "Ness (popping).",
-  "venueNote": "salle 2027 pas encore publiée par l’organisateur",
+  "venueNote": "Stade Pierre-de-Coubertin selon Dance Mogul, pas encore confirmé par l’organisateur",
   "insta": "https://www.instagram.com/p/DePph4BEey9/"
  },
  "lof-02": {
@@ -193,7 +196,7 @@
  "kp-loop": {
   "fmt": "solo",
   "ren": 0,
-  "insta": "https://www.instagram.com/loopthebreak/",
+  "insta": "https://www.instagram.com/p/Dcl0HqnRPfD/",
   "venue": "Korjaamo, Töölönkatu 51, 00250 Helsinki"
  },
  "btts": {
@@ -885,5 +888,16 @@
   "ren": 0,
   "venue": "CST Danza, Anzio, Italie",
   "insta": "https://www.instagram.com/p/Dddwof6jfsQ/"
+ },
+ "break-her-ambert": {
+  "venue": "Studio XilOo Danse, 22 bis rue du Montel, 63600 Ambert",
+  "dj": "K1000.",
+  "insta": "https://www.instagram.com/xiloo.danse/"
+ },
+ "pink-funky-weekend-2027": {
+  "fmt": "unk",
+  "ren": 0,
+  "venue": "Hip Hop Arts, 18 impasse Saint-Roch, 31400 Toulouse",
+  "insta": "https://www.instagram.com/pinkfunkyweekend/"
  }
 }

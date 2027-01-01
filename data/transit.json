@@ -17,24 +17,24 @@
   ]
  },
  "h-quality": {
-  "on": "29 décembre 2026",
+  "on": "1er janvier 2027",
   "rows": [
    {
     "mode": "Train + RER A",
     "time": "≈ 2 h 15",
     "price": "dès 16 € aller, 29 € retour, + RER",
-    "detail": "Strasbourg–Paris sam. 16 janv., retour dim. 17."
+    "detail": "Strasbourg–Paris sam. 16 janv., retour dim. 17. Prix relevé le 29 décembre 2026."
    },
    {
     "mode": "Bus FlixBus",
     "time": "≈ 5 h 50 jusqu’à Paris",
-    "price": "dès 22,48 € aller, 24,48 € retour",
+    "price": "dès 16,38 € aller, 17,38 € retour",
     "detail": "Prix d’appel du site, pas pour cette date."
    }
   ]
  },
  "kp-odori": {
-  "on": "29 décembre 2026",
+  "on": "1er janvier 2027",
   "rows": [
    {
     "mode": "Avion Volotea, direct",
@@ -46,84 +46,84 @@
     "mode": "Train",
     "time": "≈ 5 h 50",
     "price": "aller 141 € (sam. 20), retour 142 € (dim. 21)",
-    "detail": "Moins cher en décalant : ven. 19 à 102 €, lun. 22 à 81 €."
+    "detail": "Moins cher en décalant : ven. 19 à 102 €, lun. 22 à 81 €. Prix relevé le 29 décembre 2026."
    },
    {
     "mode": "Bus FlixBus",
     "time": "11 à 13 h",
     "price": "dès 56,98 € aller, 55,98 € retour",
-    "detail": "Prix d’appel du site, pas pour cette date."
+    "detail": "Prix d’appel du site, pas pour cette date. Prix relevé le 29 décembre 2026."
    }
   ],
   "link": [
    "Voir ce vol sur Kiwi",
-   "https://kiwi.com/u/yr7jzd7vgr"
+   "https://kiwi.com/u/6ht33dyx2v"
   ]
  },
  "kartel": {
-  "on": "29 décembre 2026",
+  "on": "1er janvier 2027",
   "rows": [
    {
     "mode": "Train",
     "time": "4 h 45 à 5 h 10",
     "price": "aller 83,67 €, retour 85,04 €",
-    "detail": "Dim. 28 févr. : départ 10 h 51, arrivée 15 h 35. Retour 17 h 28, arrivée 22 h 39. Vérifier l’heure du battle : partir la veille peut être nécessaire."
+    "detail": "Dim. 28 févr. : départ 10 h 51, arrivée 15 h 35. Retour 17 h 28, arrivée 22 h 39. Vérifier l’heure du battle : partir la veille peut être nécessaire. Prix relevé le 29 décembre 2026."
    },
    {
     "mode": "Bus FlixBus",
-    "time": "≈ 5 h 50 au plus rapide",
-    "price": "dès 34,47 € au retour ; aller vu dès 23,98 € sur Kombo",
-    "detail": "Prix d’appel, pas pour cette date."
+    "time": "≈ 5 h 35 au plus rapide",
+    "price": "dès 29,37 € aller, 24,87 € retour",
+    "detail": "Prix d’appel du site, pas pour cette date."
    }
   ]
  },
  "gnm": {
-  "on": "29 décembre 2026",
+  "on": "1er janvier 2027",
   "rows": [
    {
     "mode": "Train",
     "time": "4 h 45 à 6 h 40",
     "price": "aller 84,81 € (61,81 € en partant à 4 h 55), retour 95,95 €",
-    "detail": "Dim. 14 mars : départ 7 h 51, arrivée 12 h 35. Retour 17 h 28, arrivée 22 h 39."
+    "detail": "Dim. 14 mars : départ 7 h 51, arrivée 12 h 35. Retour 17 h 28, arrivée 22 h 39. Prix relevé le 29 décembre 2026."
    },
    {
     "mode": "Bus FlixBus",
-    "time": "≈ 5 h 50 au plus rapide",
-    "price": "dès 34,47 € au retour ; aller vu dès 23,98 € sur Kombo",
-    "detail": "Prix d’appel, pas pour cette date."
+    "time": "≈ 5 h 35 au plus rapide",
+    "price": "dès 29,37 € aller, 24,87 € retour",
+    "detail": "Prix d’appel du site, pas pour cette date."
    }
   ]
  },
  "kotf": {
-  "on": "29 décembre 2026",
+  "on": "1er janvier 2027",
   "rows": [
    {
     "mode": "Train",
     "time": "5 à 7 h",
     "price": "aller 47,50 €, retour pas encore en vente",
-    "detail": "Dim. 21 mars : départ 9 h 49, arrivée 16 h 54. Des trajets plus rapides n’ont pas encore de prix."
+    "detail": "Dim. 21 mars : départ 9 h 49, arrivée 16 h 54. Des trajets plus rapides n’ont pas encore de prix. Prix relevé le 29 décembre 2026."
    },
    {
     "mode": "Bus FlixBus",
-    "time": "≈ 7 h 40",
-    "price": "dès 22,47 € aller, 32,98 € retour",
+    "time": "≈ 7 h 10 à 7 h 40",
+    "price": "dès 25,87 € aller, 29,87 € retour",
     "detail": "Prix d’appel du site, pas pour cette date."
    }
   ]
  },
  "kp-vibz": {
-  "on": "29 décembre 2026",
+  "on": "1er janvier 2027",
   "rows": [
    {
     "mode": "Train jusqu’à Valenciennes",
     "time": "≈ 4 h 10",
     "price": "aller 100,10 €, retour 56 €",
-    "detail": "Sam. 27 mars 10 h 01, retour dim. 28 à 8 h 16. Marly est juste à côté."
+    "detail": "Sam. 27 mars 10 h 01, retour dim. 28 à 8 h 16. Marly est juste à côté. Prix relevé le 29 décembre 2026."
    },
    {
     "mode": "Bus FlixBus",
-    "time": "≈ 10 à 11 h",
-    "price": "dès 59,97 € aller, 70,87 € retour",
+    "time": "≈ 10 h",
+    "price": "dès 44,37 € aller, 57,87 € retour",
     "detail": "Prix d’appel du site, pas pour cette date."
    }
   ]
@@ -180,5 +180,65 @@
    }
   ],
   "note": "Recherche Kiwi faite pour 9 jours sur place, autour des dates du battle."
+ },
+ "btts": {
+  "on": "1er janvier 2027",
+  "rows": [
+   {
+    "mode": "Avion Volotea jusqu’à Pise",
+    "time": "12 h 25 aller, 1 escale",
+    "price": "dès 141 € A/R",
+    "detail": "Strasbourg–Pise ven. 12 mars 8 h 55, arrivée 21 h 20. Retour lun. 15 à 21 h 50 avec une nuit à Toulouse, arrivée mar. 16 à 17 h 40. Petit sac seulement, trajet Pise–Lucques en plus."
+   },
+   {
+    "mode": "Train",
+    "time": "≈ 11 h 30",
+    "price": "prix pas relevé",
+    "detail": "Par la Suisse et Florence."
+   },
+   {
+    "mode": "Bus FlixBus",
+    "time": "≈ 14 h 40",
+    "price": "dès 108,37 € aller",
+    "detail": "Prix d’appel du site, pas pour cette date. Retour depuis Pise dès 51,36 €."
+   }
+  ],
+  "link": [
+   "Voir ce vol sur Kiwi",
+   "https://kiwi.com/u/rtuw39s8zd"
+  ]
+ },
+ "ugb": {
+  "on": "1er janvier 2027",
+  "rows": [
+   {
+    "mode": "Avion Volotea jusqu’à Pise",
+    "time": "15 h 45 aller, 1 escale",
+    "price": "dès 149 € A/R",
+    "detail": "Strasbourg–Pise ven. 16 avril 6 h 45, arrivée 22 h 30. Retour lun. 19 à 22 h 30 avec une longue escale à Toulouse, arrivée mar. 20 à 23 h 15. Petit sac seulement, trajet jusqu’à Torre del Lago en plus."
+   },
+   {
+    "mode": "Avion Volotea direct jusqu’à Florence",
+    "time": "1 h 25",
+    "price": "127 € A/R",
+    "detail": "Aller jeu. 15 avril 16 h, retour jeu. 22 à 14 h, donc une semaine sur place. Train Florence–Torre del Lago en plus."
+   },
+   {
+    "mode": "Train",
+    "time": "≈ 11 h 50",
+    "price": "prix pas relevé",
+    "detail": "Par la Suisse et Florence."
+   },
+   {
+    "mode": "Bus FlixBus jusqu’à Pise",
+    "time": "≈ 13 h 15 à 14 h 50",
+    "price": "dès 61,37 € aller, 51,36 € retour",
+    "detail": "Prix d’appel du site, pas pour cette date."
+   }
+  ],
+  "link": [
+   "Voir le vol pour Pise sur Kiwi",
+   "https://kiwi.com/u/kvgtjuqg3w"
+  ]
  }
 }
