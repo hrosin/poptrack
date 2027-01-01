@@ -103,6 +103,9 @@ h2{font:400 23px Shrikhand,cursive;margin:20px 0 8px;color:var(--gold)}#list h2:
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 #bell{position:absolute;right:14px;top:calc(10px + env(safe-area-inset-top));width:38px;height:38px;padding:0;display:grid;place-items:center}#bell[hidden]{display:none}#bell.on{color:var(--gold);border-color:var(--gold)}main{position:relative}
 #notif{border:1px solid var(--line);border-radius:20px;background:var(--panel);color:var(--ink);padding:16px;width:min(400px,calc(100vw - 28px))}#notif::backdrop{background:#0009}#notif p{margin:0 0 14px}#notif .bar{margin:0}#notif .main{background:var(--gold);color:#1f0f2b;border-color:var(--gold);font-weight:800}#notif textarea{width:100%;height:84px;margin:0 0 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.3 ui-monospace,monospace;padding:8px}
+#news{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:0 0 10px}#news[hidden]{display:none}#news h2{margin:0 0 4px;display:flex;justify-content:space-between;align-items:baseline}#news h2 .meta{font:400 13px Figtree,system-ui,sans-serif}
+#news details{border-top:1px solid var(--line)}#news summary{cursor:pointer;padding:10px 0;display:flex;justify-content:space-between;gap:10px;list-style:none}#news summary::-webkit-details-marker{display:none}#news summary::after{content:'›';color:var(--mute);font-size:20px;line-height:1.1;align-self:flex-start;width:20px;text-align:center}#news details[open]>summary::after{transform:rotate(90deg)}#news .what{color:var(--gold);font-size:14px}#news .ev{border:0;padding-top:0}#news .trip{background:var(--bg)}#news>button{margin-top:4px}
+.new.mod{background:var(--gold);color:#1f0f2b}
 </style>
 </head>
 <body>
@@ -119,6 +122,7 @@ h2{font:400 23px Shrikhand,cursive;margin:20px 0 8px;color:var(--gold)}#list h2:
 </dialog>
 </div>
 <section class="view" id="v-agenda">
+<section id="news" aria-label="News" hidden></section>
 <button id="nextup" hidden></button>
 <div class="bar" role="group" aria-label="Classement"><button data-sort="prio" aria-pressed="true">Par priorité</button><button data-sort="date" aria-pressed="false">Par date</button></div>
 <p class="meta">Priorité 1 : 1vs1 popping confirmé à 900 km de route ou moins. Priorité 2 : 1vs1 popping plus loin, popping au format à confirmer, 1vs1 funk styles ou grand 2vs2. Priorité 3 : le reste, et tous les battles sans jury.</p>
@@ -219,6 +223,9 @@ const FMT={solo:'1vs1 popping',popx:'popping, format à confirmer',duo:'popping 
 function roadKm(e){if(!has(e)||e.zone==='Japon'||e.zone==='Monde')return null;const t=trips[e.lat+','+e.lon];return t?t.km:Math.round(km(e)*1.3)}
 function prio(e){if(e.type!=='battle')return 0;if(/^\s*(aucun|pas de jury|sans jury)/i.test(info(e).jury||''))return 3;const f=fmtOf(e),ren=info(e).ren||0,d=roadKm(e),near=d!=null&&d<=900;
  if(f==='solo')return near?1:2;if(f==='funk1'||(f==='popx'&&(near||ren))||(f==='duo'&&ren>1))return 2;return 3}
+const iphone=/iPhone|iPad/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+// iPhone : un vrai fichier .ics hors du périmètre de l'appli (sinon page blanche). Branche « auto », écrite par GitHub.
+const calUrl=e=>iphone?`https://cdn.jsdelivr.net/gh/hrosin/poptrack@auto/cal/${e.id}-${e.date.replace(/-/g,'')}.ics`:gcal(e);
 const gcal=e=>{const f=d=>d.replace(/-/g,''),end=new Date((e.end||e.date)+'T12:00:00Z');end.setUTCDate(end.getUTCDate()+1);
  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(e.name)+'&dates='+f(e.date)+'/'+f(end.toISOString().slice(0,10))+'&location='+encodeURIComponent(info(e).venue||e.city||'')+'&details='+encodeURIComponent((e.info||'')+' '+(e.url||''))};
 const byDate=(a,b)=>String(a.date||'9999').localeCompare(String(b.date||'9999'));
@@ -264,7 +271,20 @@ function onMap(e){showTab('carte');closeSheet();const[px,py]=proj([e.lon,e.lat])
 let ajouts={},trips={},transit={},gares=[],openTrips=new Set();
 // « New » pendant 7 jours à partir de la date d'ajout (data/ajouts.json)
 const isNew=e=>{const d=ajouts[e.id];if(!d)return false;const n=Math.round((day(today)-day(d))/864e5);return n>=0&&n<7};
-const named=(n,e)=>{if(isNew(e))n.append(' ',el('span','new','New'));return n};
+const named=(n,e)=>{if(isNew(e))n.append(' ',el('span','new','New'));else if(changed[e.id])n.append(' ',el('span','new mod','Modifié'));return n};
+// Changements repérés par GitHub à chaque mise à jour (branche « auto »), gardés 7 jours.
+let changed={};try{changed=JSON.parse(localStorage.getItem('poptrack-news')||'{}')}catch(_){}
+async function loadNews(){try{const r=await fetch('https://raw.githubusercontent.com/hrosin/poptrack/auto/news.json?t='+Date.now());if(!r.ok)return;const t=JSON.stringify((await r.json()).changements||{});if(t===JSON.stringify(changed))return;changed=JSON.parse(t);try{localStorage.setItem('poptrack-news',t)}catch(_){}if(events.length)render()}catch(_){}}
+// News : nouveaux battles et changements du dernier jour où il s'est passé quelque chose
+let newsAll=false;const newsOpen=new Set();
+function drawNews(){const box=$('news'),b=events.filter(e=>e.type==='battle'&&(!e.date||(e.end||e.date)>=today)),at=e=>[isNew(e)&&ajouts[e.id],changed[e.id]&&changed[e.id].date].filter(d=>d&&d<=today).sort().pop()||'';
+ const last=b.map(at).sort().pop();box.textContent='';box.hidden=!last;if(!last)return;
+ const mine=e=>favs.has(e.id)||going.has(e.id),l=b.filter(e=>at(e)===last).sort((x,y)=>mine(y)-mine(x)||prio(x)-prio(y)||byDate(x,y)),n=daysTo(last)||Math.round((day(today)-day(last))/864e5);
+ const h=el('h2',null,'News');h.append(el('span','meta',n===0?'Aujourd’hui':n===1?'Hier':longDay(last)));box.append(h);
+ (newsAll?l:l.slice(0,5)).forEach(e=>{const det=el('details'),sum=el('summary'),c=changed[e.id],mod=c&&c.date===last&&ajouts[e.id]!==last,t=el('div');
+  t.append(el('strong',null,(mine(e)?'★ ':'')+e.name),' ',el('span','new'+(mod?' mod':''),mod?'Modifié':'New'),el('div','meta',[e.city.split(',')[0],e.date?day(e.date).toLocaleDateString('fr-FR',{day:'numeric',month:'short'}):'date à venir',prio(e)<3?'priorité '+prio(e):''].filter(Boolean).join(', ')));
+  if(mod)t.append(el('div','what',cap(c.textes.join(', '))));sum.append(t);const full=()=>{if(det.children.length<2)det.append(card(e,'nw-'))};det.append(sum);if(newsOpen.has(e.id)){det.open=true;full()}det.ontoggle=()=>{det.open?(newsOpen.add(e.id),full()):newsOpen.delete(e.id)};box.append(det)});
+ if(l.length>5){const m=el('button',null,newsAll?'Réduire':'Voir les '+(l.length-5)+' autres');m.onclick=()=>{newsAll=!newsAll;drawNews()};box.append(m)}}
 const eur=n=>Math.round(n).toLocaleString('fr-FR')+' €';
 const dur=m=>m<60?m+' min':Math.floor(m/60)+' h '+String(m%60).padStart(2,'0');
 const num=(id,d)=>{const v=parseFloat($(id).value);return v>0?v:d};
@@ -346,7 +366,7 @@ function card(e,prefix='ev-'){const c=el('article','ev'+(e.type!=='battle'?' '+e
  const vb=el('div','verify');vb.append(el('strong',null,'⚠ À vérifier auprès de l’organisateur'));const ul=el('ul');chk.forEach(t=>ul.append(el('li',null,t.charAt(0).toUpperCase()+t.slice(1))));vb.append(ul);b.append(vb);
  const links=el('div','links'),ig=instaLink(e);if(ig)links.append(ig);
  if(/^https:\/\//.test(e.url||'')&&!(ig&&/instagram\.com/.test(e.url))){const a=el('a',null,'Voir la source');a.href=e.url;a.target='_blank';a.rel='noopener';links.append(a)}
- if(e.date){const a=el('a',null,'Ajouter à mon agenda');a.href=gcal(e);a.target='_blank';a.rel='noopener';links.append(a)}
+ if(e.date){const a=el('a',null,iphone?'Ajouter au calendrier':'Ajouter à mon agenda');a.href=calUrl(e);a.target='_blank';a.rel='noopener';links.append(a)}
  if(has(e)){const m=el('button',null,'Voir sur la carte');m.onclick=()=>onMap(e);links.append(m)}b.append(links);
  const s=el('button','star',favs.has(e.id)?'★':'☆');s.setAttribute('aria-pressed',favs.has(e.id));s.setAttribute('aria-label','Garder '+e.name);
  s.onclick=()=>{favs.has(e.id)?favs.delete(e.id):favs.add(e.id);try{localStorage.setItem('radar-favs',JSON.stringify([...favs]))}catch(_){}render()};
@@ -361,7 +381,7 @@ const cap=s=>s[0].toUpperCase()+s.slice(1);
 const load=k=>{try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'))}catch(_){return new Set()}};
 let going=load('radar-going'),skipped=load('radar-skipped'),history_=[];
 const save=()=>{try{localStorage.setItem('radar-favs',JSON.stringify([...favs]));localStorage.setItem('radar-going',JSON.stringify([...going]));localStorage.setItem('radar-skipped',JSON.stringify([...skipped]))}catch(_){}};
-function calAdd(e){if(!e.date)return;const n=$('calnote'),url=gcal(e);$('calname').textContent='Tu vas à '+e.name+'. Il reste à l’enregistrer dans ton calendrier.';$('callink').href=url;n.hidden=false;
+function calAdd(e){if(!e.date)return;const n=$('calnote'),url=calUrl(e);$('calname').textContent='Tu vas à '+e.name+'. Il reste à l’enregistrer dans ton calendrier.';$('callink').textContent=iphone?'Ajouter au calendrier':'Ouvrir Google Agenda';$('callink').href=url;n.hidden=false;
  try{window.open(url,'_blank','noopener')}catch(_){}}
 function toggleGo(e){if(going.has(e.id)){going.delete(e.id);$('calnote').hidden=true}else{going.add(e.id);favs.add(e.id);skipped.delete(e.id);calAdd(e)}save()}
 const upcoming=()=>events.filter(e=>e.date&&(e.end||e.date)>=today).sort(byDate);
@@ -400,7 +420,7 @@ function drawSeason(){const box=$('season');box.textContent='';const l=upcoming(
  const span=e=>[e.date,e.end||e.date];
  mine.forEach((a,i)=>mine.slice(i+1).forEach(b=>{const[s1,f1]=span(a),[s2,f2]=span(b);if(s1<=f2&&s2<=f1)box.append(el('p','warn','Conflit le '+day(s2).toLocaleDateString('fr-FR',{day:'numeric',month:'long'})+' : '+a.name+' et '+b.name+'.'))}));
  group(box,'J’y vais',mine,'go-');group(box,'Gardés, à décider',kept,'kp-fav-')}
-function render(){const list=filtered();if(tab==='carte')drawMap();drawNext();if(tab==='saison')drawSeason();
+function render(){const list=filtered();if(tab==='carte')drawMap();drawNext();drawNews();if(tab==='saison')drawSeason();
  const box=$('list');box.textContent='';
  const dated=list.filter(e=>e.date).sort(byDate),later=list.filter(e=>!e.date);
  if(sortBy==='prio'){
@@ -440,7 +460,7 @@ function sizeMap(){const r=$('mapbox').getBoundingClientRect();if(!r.width)retur
 document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{showTab(b.dataset.tab);scrollTo(0,0)});
 addEventListener('hashchange',()=>{showTab(location.hash.slice(1),true);toEvent()});
 // Lien d'une notification : #ev-identifiant ouvre l'agenda sur cet événement.
-function toEvent(){const id=location.hash.slice(1);if(!id.startsWith('ev-'))return;const n=document.getElementById(id);if(!n)return;n.style.scrollMarginTop='calc(12px + env(safe-area-inset-top))';n.scrollIntoView();n.classList.add('flash');setTimeout(()=>n.classList.remove('flash'),1800)}
+function toEvent(){const id=location.hash.slice(1);if(id==='news'){scrollTo(0,0);if(Date.now()-lastLoad>5000)loadData();return}if(!id.startsWith('ev-'))return;const n=document.getElementById(id);if(!n)return;n.style.scrollMarginTop='calc(12px + env(safe-area-inset-top))';n.scrollIntoView();n.classList.add('flash');setTimeout(()=>n.classList.remove('flash'),1800)}
 document.querySelectorAll('[data-sort]').forEach(b=>b.onclick=()=>{sortBy=b.dataset.sort;document.querySelectorAll('[data-sort]').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
 let lastEv=false;
 function setEvents(list){events=list;if(tab==='trier')setTimeout(drawDeck);const sel=$('month'),cur=sel.value;sel.length=1;
@@ -461,7 +481,7 @@ fetch('data/base.json').then(r=>r.json()).then(b=>{base={land:toPath(b.land,true
 // Données : relues au lancement, puis au retour dans l'appli.
 const DATA=['ajouts','gares','transit','trips','meta','events','sync'],seen={};let lastLoad=0,updated='';
 function drawStatus(){$('status').textContent='Battles, shows et jams à venir.'+(updated?' Mis à jour le '+updated+'.':'')+(navigator.onLine?'':' Hors connexion.')}
-async function loadData(){lastLoad=Date.now();
+async function loadData(){lastLoad=Date.now();loadNews();
  const got=await Promise.all(DATA.map(n=>fetch('data/'+n+'.json').then(r=>r.ok?r.text():null).catch(()=>null)));
  const fresh={};DATA.forEach((n,i)=>{if(got[i]==null||got[i]===seen[n])return;try{fresh[n]=JSON.parse(got[i]);seen[n]=got[i]}catch(_){}});
  if(fresh.ajouts)ajouts=fresh.ajouts;if(fresh.gares)gares=fresh.gares;if(fresh.transit)transit=fresh.transit;if(fresh.trips)trips=fresh.trips;if(fresh.meta)meta=fresh.meta;if(fresh.sync)updated=fresh.sync.updated||'';
@@ -472,7 +492,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)return;if(n
 addEventListener('online',loadData);addEventListener('offline',drawStatus);
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 // Notifications : la clé d'envoi est créée sur le téléphone ; le code contient l'abonnement et cette clé.
-const PUSH='poptrack-push',iphone=/iPhone|iPad/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const PUSH='poptrack-push';
 const pushOk='serviceWorker'in navigator&&'PushManager'in window&&'Notification'in window;
 const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 const saved=()=>{try{return localStorage.getItem(PUSH)||''}catch(_){return ''}};

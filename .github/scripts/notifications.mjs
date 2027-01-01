@@ -21,6 +21,8 @@ const msg=test?message("Pop'Track",'Les notifications fonctionnent.')
   :resume(etat(TAG),etat('HEAD'),paris(),passage);
 if(!msg){console.log('Rien de nouveau.');marquer(envoi);process.exit(0)}
 console.log(msg.notification.title+'\n'+msg.notification.body);
+// L'appli doit déjà afficher ce que la notification annonce : on attend la mise en ligne, 4 minutes au plus.
+if(!test&&!process.env.HEURE)for(let i=0;i<24;i++){try{const r=await fetch('https://hrosin.github.io/poptrack/data/events.json?t='+Date.now());if((await r.text()).trim()===git('show','HEAD:data/events.json'))break}catch{}await new Promise(r=>setTimeout(r,10000))}
 // Ne jamais afficher un code ni une adresse d'envoi : les journaux sont publics.
 let ok=0;
 for(const [i,c] of codes.entries()){let s;try{s=await envoyer(lireCode(c),msg)}catch(e){s=e instanceof SyntaxError||/format|contenu/.test(e.message)?'code illisible':'erreur réseau'}
