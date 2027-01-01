@@ -25,8 +25,8 @@
   "fmt": "solo",
   "ren": 0,
   "venue": "AERoFAB Taproom, 21 quai des Antilles, 44200 Nantes",
-  "jury": "Pas encore annoncé.",
-  "insta": "https://www.instagram.com/p/Dfh5PqTCaEM/"
+  "jury": "Annoncé comme international, noms pas encore donnés.",
+  "insta": "https://www.instagram.com/p/DhTHT6VBFqS/"
  },
  "kp-serres": {
   "fmt": "solo",
@@ -40,9 +40,9 @@
   "ren": 0,
   "prize": "300 €",
   "venue": "VA School, 8 Coron Croix, 59770 Marly, France",
-  "jury": "Redwan, annoncé pour le locking. Juge popping pas indiqué.",
+  "jury": "Sofiane Chalal (popping), Redwan (locking) et Sushi.",
   "dj": "DJ T-Bull. MC : Funky No.",
-  "insta": "https://www.instagram.com/p/DgfuCSFB5Pf/"
+  "insta": "https://www.instagram.com/p/DhGUTTFIH4x/"
  },
  "kp-lty": {
   "fmt": "solo",
@@ -77,7 +77,7 @@
   "venue": "Centre culturel de Couillet, rue Émile Vandervelde 2, 6010 Couillet, Belgique",
   "jury": "Pepito, Jimmy Boom Clap, Jikay et Spider, catégorie de chacun pas précisée.",
   "insta": "https://www.instagram.com/p/DcY8WRxtLqQ/",
-  "guests": "Samsam, Lemzo et Pure (popping).",
+  "guests": "Franqey, Samsam, Lemzo et Pure (popping).",
   "dj": "Urkel Beat et Vertigo. Speaker : Ghiizmo."
  },
  "unbound": {
@@ -157,8 +157,9 @@
   "fmt": "duo",
   "ren": 2,
   "jury": "Ness (popping).",
-  "venueNote": "Stade Pierre-de-Coubertin selon Dance Mogul, pas encore confirmé par l’organisateur",
-  "insta": "https://www.instagram.com/p/DePph4BEey9/"
+  "venueNote": "Salle confirmée par l’organisateur.",
+  "insta": "https://www.instagram.com/p/DePph4BEey9/",
+  "venue": "Stade Pierre-de-Coubertin, Paris 16e"
  },
  "lof-02": {
   "fmt": "popx",
@@ -209,7 +210,7 @@
  "ugb": {
   "fmt": "solo",
   "ren": 1,
-  "insta": "https://www.instagram.com/ugbcontest/",
+  "insta": "https://www.instagram.com/p/Df7CXM4iCuy/",
   "jury": "10 juges, noms pas encore annoncés."
  },
  "sous-pression": {
@@ -324,8 +325,9 @@
  "express": {
   "fmt": "all",
   "ren": 0,
-  "insta": "https://www.instagram.com/express_yourself_battle/",
-  "venue": "Impressive Expression Dance School, Spitzenbergstr. 4, 73084 Salach"
+  "insta": "https://www.instagram.com/p/DhqFjuSuWBJ/",
+  "venue": "Impressive Expression Dance School, Spitzenbergstr. 4, 73084 Salach",
+  "prize": "200 € et 200 € de cadeaux au vainqueur"
  },
  "kas-01": {
   "fmt": "all",
@@ -651,7 +653,7 @@
   "prize": "100 000 ¥ au total, toutes catégories"
  },
  "lbc-summertime-2027": {
-  "fmt": "unk",
+  "fmt": "solo",
   "ren": 1,
   "insta": "https://www.instagram.com/lbcsummertime/"
  },
@@ -720,8 +722,10 @@
  "into-the-wave-2027": {
   "fmt": "solo",
   "ren": 0,
-  "jury": "Kalli Tarasidou.",
-  "insta": "https://www.instagram.com/p/DfPfgXVBl5H/"
+  "jury": "Kalli Tarasidou, Inox et Robozee.",
+  "insta": "https://www.instagram.com/p/DfrVhveIuKf/",
+  "venue": "La Strada, Via Francesco Passino 24, 00154 Rome",
+  "dj": "MadD3E."
  },
  "kill-the-beat-naples": {
   "fmt": "solo",
