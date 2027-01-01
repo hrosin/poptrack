@@ -32,8 +32,9 @@ export function resume(avant,apres,aujourdhui,dernier){
   const A=lire(avant),B=lire(apres),connus=new Set(avant.events.map(e=>e.id)),trips=apres.trips||{};
   const liste=[...B.values()].filter(e=>e.fmt!=='none'&&(!e.date||(e.end||e.date)>=aujourdhui)).filter(e=>prio(e,trips)===1||(A.has(e.id)&&prio(A.get(e.id),trips)===1)).sort((x,y)=>String(x.date||'9999').localeCompare(String(y.date||'9999')));
   const items=[];
-  for(const e of liste){const l=apres.inscriptions[e.id];if(!l||l<aujourdhui||l>plus(aujourdhui,3))continue;
-    if(avant.inscriptions[e.id]===l&&l<=plus(dernier,3))continue;
+  for(const e of liste){const l=apres.inscriptions[e.id];if(!l||l<aujourdhui)continue;
+    // Rappels à J-7 et J-3
+    if(![7,3].some(n=>l<=plus(aujourdhui,n)&&!(avant.inscriptions[e.id]===l&&l<=plus(dernier,n))))continue;
     items.push({k:'inscription',e,t:`${e.name} : inscription avant le ${jour(l)}`})}
   for(const e of liste)if(!connus.has(e.id))items.push({k:'nouveau',e,t:[e.name,ville(e),e.date?jour(e.date):'date à venir'].join(', ')});
   for(const e of liste){if(!A.has(e.id))continue;const c=changements(A.get(e.id),e);if(prio(A.get(e.id),trips)!==1&&c[0]!=='annulé')c.unshift('passe en priorité 1');if(c.length)items.push({k:'changement',e,t:e.name+' : '+c.join(', ')})}
