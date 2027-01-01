@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:show-baroque-20270126@poptrack
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Du baroque au hip-hop
+LOCATION:Conservatoire\, Cité de la musique et de la danse\, Strasbourg
+DESCRIPTION:À 20h30. Rencontre entre musique et hip-hop\, dès 8 ans.\nh
+ ttps://67.agendaculturel.fr/danse/strasbourg/du-baroque-au-hip-hop.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Du baroque au hip-hop dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-32-20270312@poptrack
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Make Your Move Festival
+LOCATION:Palazzo dei Congressi\, Piazza Indipendenza 4\, Lugano\, Suisse
+DESCRIPTION:1vs1 hip-hop\, 1vs1 house et 2vs2 mixstyle\, battles le diman
+ che 14. Inscriptions à partir du 11 janvier. Pas de catégorie popping v
+ ue\, et même jour que Groove’N’Move. À vérifier : si le mixstyle a
+ ccepte le popping.\nhttps://kepasa.fr/events/make-your-move-festival-2027
+ -2027-03-12
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Make Your Move Festival dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

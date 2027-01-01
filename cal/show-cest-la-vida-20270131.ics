@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:show-cest-la-vida-20270131@poptrack
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:C’est la Vida !\, Cie De Fakto
+LOCATION:L’Illiade\, Illkirch-Graffenstaden
+DESCRIPTION:À 17h\, 55 min. Hip-hop et mime. Même jour que The Pop Sess
+ ion.\nhttps://illiade.com/wp-content/uploads/sites/2/2026/07/26_27_Illiad
+ eBrochure-BDEF.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est la Vida !\, Cie De Fakto dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

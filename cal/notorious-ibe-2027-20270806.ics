@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:notorious-ibe-2027-20270806@poptrack
+DTSTAMP:20270806T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270809
+SUMMARY:The Notorious IBE
+LOCATION:Centre-ville de Heerlen\, Bongerd 18\, 6411 Heerlen
+DESCRIPTION:Très gros festival. Son site présente un battle popping « 
+ Enter the X »\, mais sans date ni jury. Même week-end que le LBC Summer
+ time de Stuttgart. À vérifier : que le battle popping a bien lieu en 20
+ 27\, le format et l’inscription.\nhttps://www.thenotoriousibe.com/progr
+ am/popping-battle-enter-the-x/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Notorious IBE dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jd-final-20270313@poptrack
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Juste Debout\, finale mondiale
+LOCATION:Stade Pierre-de-Coubertin\, Paris 16e
+DESCRIPTION:Finale à Paris les 13 et 14 mars au stade Pierre-de-Couberti
+ n\, présélections les 11 et 12. Le tableau popping commence le samedi 1
+ 3. Billetterie ouverte. Même week-end que Back to the Style\, et le 14 t
+ ombe Groove’N’Move. À vérifier : le prix des billets (40 € la jou
+ rnée\, 70 € les deux jours)\, donné par Dance Mogul seulement.\nhttps
+ ://www.juste-debout.com/en/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juste Debout\, finale mondiale dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

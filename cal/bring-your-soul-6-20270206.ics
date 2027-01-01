@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bring-your-soul-6-20270206@poptrack
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Bring Your Soul #6
+LOCATION:La Bellevilloise\, 19-21 rue Boyer\, 75020 Paris
+DESCRIPTION:Après-midi hip-hop et funk : jam\, Soul Train\, cyphers et b
+ attles freestyle sur de la funk\, de 13h à 18h30. Entrée 8 € en early
+  bird\, 12 € en prévente\, 15 € sur place. Le lendemain du Lack of F
+ unk du 5. À vérifier : le popping en battle (seul le locking est cité)
+ \, l’inscription et le jury.\nhttps://shotgun.live/en/events/bring-your
+ -soul-06-02-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring Your Soul #6 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

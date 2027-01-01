@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:prime-lucca-2027-20270417@poptrack
+DTSTAMP:20270417T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:Prime Lucca Street Dance Contest
+LOCATION:Lucques\, Italie
+DESCRIPTION:Battles\, stages et concours chorégraphique\, les 17 et 18. 
+ Même week-end que l’UGB. À vérifier : les catégories\, donc le popp
+ ing\, la salle et l’inscription.\nhttps://www.instagram.com/prime_lucca
+ streetdancecontest/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prime Lucca Street Dance Contest dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:show-promenade-ludwigshafen-20270407@poptrack
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Promenade obligatoire\, marche pour huit poppeurs
+LOCATION:Theater im Pfalzbau\, Ludwigshafen\, Allemagne
+DESCRIPTION:À 19h. Cie par Terre (Anne Nguyen).\nhttps://www.compagniepa
+ rterre.fr/agenda
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Promenade obligatoire\, marche pour huit poppeurs dans 7 jour
+ s
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

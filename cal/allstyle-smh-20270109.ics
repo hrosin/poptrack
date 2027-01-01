@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:allstyle-smh-20270109@poptrack
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Battle All Style 2ème édition
+LOCATION:Gymnase Voltaire\, 23 avenue de la Mogne\, 38400 Saint-Martin-d
+ ’Hères
+DESCRIPTION:Près de Grenoble. 2vs2 all styles : arrivée 11h\, préséle
+ ctions 12h\, battle 14h. 5 € danseur\, 8 € public\, inscription sur H
+ elloAsso ou sur place. À vérifier : le popping accepté et le jury.\nht
+ tps://indagame-events.github.io/#b-battle-all-style-saint-martin-dheres-2
+ 027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battle All Style 2ème édition dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

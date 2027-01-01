@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-35-20270424@poptrack
+DTSTAMP:20270424T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Xfera Battle #2
+LOCATION:MJC Boris Vian\, 78 avenue du Général de Gaulle\, 77340 Pontau
+ lt-Combault
+DESCRIPTION:1vs1 hip-hop\, 1vs1 waacking et 2vs2 avec partenaire tiré au
+  sort\, de 13h à 20h. Pas de catégorie popping. À vérifier : si le po
+ pping est accepté en 2vs2.\nhttps://kepasa.fr/events/xfera-battle-2-2027
+ -04-24
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Xfera Battle #2 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

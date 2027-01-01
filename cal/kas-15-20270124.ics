@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-15-20270124@poptrack
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Alabonheur Battle
+LOCATION:Le Trèfle\, 85 av. du Général Leclerc\, 95230 Soisy-sous-Mont
+ morency
+DESCRIPTION:1vs1 hip-hop et 3vs3 all styles. Inscription par HelloAsso. 
+ À vérifier : le popping accepté et les âges.\nhttps://kepasa.fr/event
+ s/alabonheur-battle-2027-01-24
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Alabonheur Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

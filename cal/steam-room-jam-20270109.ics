@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:steam-room-jam-20270109@poptrack
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Steam Room Hip Hop Open Jam
+LOCATION:Steam\, Pfingstweidstraße 7\, Francfort
+DESCRIPTION:Jam hip-hop ouverte\, de 17h à 20h\, don de 5 €. À vérif
+ ier : la part de funk dans le son.\nhttps://kepasa.fr/events/steam-room-h
+ ip-hop-open-jam-2027-01-09
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Steam Room Hip Hop Open Jam dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

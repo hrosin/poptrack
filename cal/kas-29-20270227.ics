@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-29-20270227@poptrack
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:UDO French Championships
+LOCATION:COSEC Pesquier\, 210 rue Charles Pauriol\, 13120 Gardanne
+DESCRIPTION:2vs2 all styles et 1vs1 hip-hop\, waacking et breaking le sam
+ edi 27. Même week-end que le Kartel. À vérifier : le popping accepté\
+ , les horaires\, le tarif et le jury.\nhttps://kepasa.fr/events/udo-frenc
+ h-championships-2027-2027-02-27
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UDO French Championships dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

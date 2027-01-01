@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-12-20270123@poptrack
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Cross Era Battle
+LOCATION:La Palestre\, 36 rue Antoine Fratacci\, 92170 Vanves
+DESCRIPTION:Présélections à 12h\, battles à 15h. 2vs2 et crew all sty
+ les (musique hip-hop). À vérifier : le popping et les âges.\nhttps://k
+ epasa.fr/events/cross-era-battle-2027-01-23
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cross Era Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

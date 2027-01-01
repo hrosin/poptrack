@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4d-groove-jam-janvier-20270123@poptrack
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Dance Jam Hip Hop\, 4D Groove
+LOCATION:4D Groove\, 34 rue Victor Hugo\, 4140 Esch-sur-Alzette
+DESCRIPTION:Jam de danse hip-hop. À vérifier : l’heure\, le prix et s
+ i le son te laisse de quoi popper.\nhttps://www.instagram.com/4d.groove/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dance Jam Hip Hop\, 4D Groove dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

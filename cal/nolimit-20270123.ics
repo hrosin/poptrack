@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nolimit-20270123@poptrack
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:NO LIMIT Vol. 5
+LOCATION:Club Vaudeville\, Von-Behring-Straße 6\, 88131 Lindau
+DESCRIPTION:Pas de catégorie popping. 3vs3 all styles dès 14 ans\, de 1
+ 7h à 20h\, 150 € à l’équipe gagnante. Portes à 13h\, inscription 
+ sur place en liquide : 8 €\, public 12 €.\nhttps://and8.dance/fr/e/57
+ 74
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NO LIMIT Vol. 5 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

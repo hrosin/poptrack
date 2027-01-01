@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kartel-20270228@poptrack
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:The Kartel Hip-Pop Battle (1vs1)
+LOCATION:B Club\, rue de la Servette 6\, 1201 Genève
+DESCRIPTION:Tu es inscrit. Présélections le dimanche 28 à 11h. Public 
+ à partir de 14h : 20 CHF en ligne\, 25 CHF sur place. Stages le 27 : le 
+ pass 5 cours est à 100 CHF jusqu’au 4 janvier\, puis 160 CHF \; les co
+ urs à l’unité sont complets. B Club\, rue de la Servette 6.\nhttps://
+ espritducercle.ch/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Kartel Hip-Pop Battle (1vs1) dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

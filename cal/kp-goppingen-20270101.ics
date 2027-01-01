@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kp-goppingen-20270101@poptrack
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:DaUnderground\, premier battle de l’année
+LOCATION:NFB\, Schulstraße 10\, 73033 Göppingen
+DESCRIPTION:1vs1 popping. Portes à 18h\, battles à 19h\, 5 €. NFB\, S
+ chulstraße 10.\nhttps://kepasa.fr/events/daunderground-dance-community-e
+ rster-battle-tag-des-jahres-2027-2027-01-01
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DaUnderground\, premier battle de l’année dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

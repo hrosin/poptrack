@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sdf-winter-20270205@poptrack
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:Summer Dance Forever Weekender
+LOCATION:Paradiso\, Weteringschans 6-8\, Amsterdam
+DESCRIPTION:Battles house et hip-hop annoncés\, au Paradiso. Pas de popp
+ ing cité pour le week-end d’hiver. À vérifier : la catégorie poppin
+ g et la billetterie\, pas encore ouverte.\nhttps://www.summerdanceforever
+ .com/festival
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Summer Dance Forever Weekender dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

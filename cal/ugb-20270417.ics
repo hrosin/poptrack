@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ugb-20270417@poptrack
+DTSTAMP:20270417T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:UGB 27\, UnderGround Battle
+LOCATION:Torre del Lago\, Italie
+DESCRIPTION:1vs1 popping\, battles le dimanche 18. Sélection par un show
+  puis un cypher de 40 minutes\, les 14 meilleurs passent\, et le vainqueu
+ r peut défier un juge. Certificat médical obligatoire. Aussi un 2vs2 mi
+ xstyle (un danseur hip-hop\, un danseur popping) et une nouvelle catégor
+ ie Call Out. À vérifier : tarifs et date limite\, pas encore publiés\,
+  les noms des 10 juges\, et le lieu\, car le compte Instagram affiche une
+  adresse à Massa.\nhttps://www.ugbevent.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UGB 27\, UnderGround Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

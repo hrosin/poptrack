@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gnm-20270314@poptrack
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Groove'N'Move Battle Popping (1vs1)
+LOCATION:Concorde espace culture\, avenue de l’Ain 60\, 1219 Châtelain
+ e\, Suisse
+DESCRIPTION:1vs1 popping. Présélections à 12h (sans public)\, finale 
+ à 17h\, 20 CHF. Inscription ouverte\, par le formulaire de la page. Mêm
+ e week-end que la finale Juste Debout. À vérifier : la date limite d’
+ inscription.\nhttps://groove-n-move.ch/event/battle-popping-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Groove'N'Move Battle Popping (1vs1) dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

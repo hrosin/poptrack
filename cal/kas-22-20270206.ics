@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-22-20270206@poptrack
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Church Battle\, 2vs2
+LOCATION:Alter Karlstorbahnhof\, Heidelberg
+DESCRIPTION:2vs2 all styles en duo senior + jeune\, 500 € pour l’équ
+ ipe gagnante. Tu peux venir seul : un partenaire t’est donné après la
+  présélection. Inscription gratuite\, en ligne ou sur place de 11h à 1
+ 2h\, début à 12h. À vérifier : le popping accepté et les âges.\nhtt
+ ps://kepasa.fr/events/church-battle-2027-2-vs-2-generation-battle-2027-02
+ -06
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Church Battle\, 2vs2 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

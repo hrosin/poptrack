@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:into-the-wave-2027-20270108@poptrack
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Into The Wave
+LOCATION:La Strada\, Via Francesco Passino 24\, 00154 Rome
+DESCRIPTION:1vs1 waving le samedi 9 janvier\, après les stages. Inscript
+ ion jusqu’au 6 janvier\, billets à l’unité par le lien du compte In
+ stagram. Le 8 : session waving. Le 10 : soirée au Teatro Garbatella. À 
+ vérifier : les tarifs et l’heure du battle.\nhttps://cyphly.com/id/eve
+ nts/43e9cf84-a867-4372-88e0-bee0be9facd5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Into The Wave dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

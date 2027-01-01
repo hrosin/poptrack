@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kp-odori-20270220@poptrack
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:Odori Funky Session
+LOCATION:AERoFAB Taproom\, 21 quai des Antilles\, 44200 Nantes
+DESCRIPTION:1vs1 popping\, top 16 à 21h\, puis jam funk\, G-Funk et RnB.
+  Soirée de 16h à 2h\, billetterie ouverte. Inscription au battle sur pl
+ ace dès 15h\, 5 €. Ateliers le 21.\nhttps://kepasa.fr/events/odori-fun
+ ky-session-2027-02-20
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Odori Funky Session dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

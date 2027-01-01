@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kp-jazzy-20270123@poptrack
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:Jazzy Battle
+LOCATION:UBBO\, avenida Henrique Pousão\, 2650-435 Amadora\, Portugal
+DESCRIPTION:Catégorie popping adultes (aussi locking\, hip-hop\, house
+ …)\, les 23 et 24\, avec Omni au jury popping. Inscription sur Ticketta
+ ilor. À vérifier : le jour du popping\, le format\, le tarif et le prix
+  en popping (500 € en main battle\, 200 € en side battle).\nhttps://k
+ epasa.fr/events/jazzy-battle-2027-2027-01-23
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jazzy Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

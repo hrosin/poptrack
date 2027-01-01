@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-07-20270109@poptrack
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Week-end Battle Tattoo43
+LOCATION:Centre socio-culturel\, 8 place Félix Tempère\, 43700 Blavozy
+DESCRIPTION:Pas de popping : l’organisateur n’annonce que du breaking
+ \, le dimanche 10 à 13h30 (1vs1 adultes\, 5 €).\nhttps://kepasa.fr/eve
+ nts/battle-tattoo-43-break-2027-01-10
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Week-end Battle Tattoo43 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

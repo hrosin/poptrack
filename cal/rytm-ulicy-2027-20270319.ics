@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rytm-ulicy-2027-20270319@poptrack
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Rytm Ulicy\, Gold Edition
+LOCATION:Piła\, Pologne
+DESCRIPTION:1vs1 popping\, à partir de 13 ans\, du 19 au 21. Inscription
+  ouverte par e-mail\, places limitées : 150 PLN jusqu’au 19/02\, 180 P
+ LN jusqu’au 10/03\, 200 PLN sur place. À vérifier : le jour du poppin
+ g\, la salle et le juge popping.\nhttps://cyphly.com/id/events/a583152b-2
+ 1ec-4e89-9994-a7f61422037a
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rytm Ulicy\, Gold Edition dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lbc-summertime-2027-20270807@poptrack
+DTSTAMP:20270807T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270810
+SUMMARY:LBC Summertime vol. VI
+LOCATION:Stuttgart\, Allemagne
+DESCRIPTION:1vs1 popping et 2vs2 hip-hop\, journée principale le samedi 
+ 7 août\, selon l’organisateur. À vérifier : les dates autour du 7\, 
+ la salle\, les prix et l’inscription\, pas encore annoncés.\nhttps://a
+ nd8.dance/fr/e/5381
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LBC Summertime vol. VI dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

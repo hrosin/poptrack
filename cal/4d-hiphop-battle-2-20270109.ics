@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4d-hiphop-battle-2-20270109@poptrack
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:4D HipHop Battle #2
+LOCATION:4D Groove\, 34 rue Victor Hugo\, Esch-sur-Alzette
+DESCRIPTION:1vs1 hip-hop. Inscription sur place à 13h\, présélections 
+ à 14h\, 8 €. Pas de catégorie popping. À vérifier : si le popping e
+ st accepté.\nhttps://kepasa.fr/events/4d-hiphop-battle-2027-01-09
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:4D HipHop Battle #2 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

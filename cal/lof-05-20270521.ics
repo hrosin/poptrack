@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lof-05-20270521@poptrack
+DTSTAMP:20270521T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Lack of Funk\, New Generation Battle
+LOCATION:Paris\, France
+DESCRIPTION:Locking / popping. Réservé aux danseurs qui ont moins de 5 
+ ans de battle dans leur style\, selon le règlement de décembre 2026. Ja
+ m de présélection puis 7 to smoke.\nhttps://www.instagram.com/p/DhTKyCi
+ KYzD/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lack of Funk\, New Generation Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

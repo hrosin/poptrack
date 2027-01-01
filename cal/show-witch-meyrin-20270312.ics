@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:show-witch-meyrin-20270312@poptrack
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Witch Hunting\, Cie par Terre (Anne Nguyen)
+LOCATION:Théâtre Forum Meyrin\, Suisse
+DESCRIPTION:À 20h30\, festival Groove’N’Move. Deux jours avant le ba
+ ttle popping.\nhttps://www.compagnieparterre.fr/agenda
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Witch Hunting\, Cie par Terre (Anne Nguyen) dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

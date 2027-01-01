@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:south-control-2027-20270225@poptrack
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:South Control
+LOCATION:Centro Sportivo Angiulli\, Bari
+DESCRIPTION:2vs2 mixed style ouvert à tous le vendredi 26\, de 10 à 20 
+ €. Même week-end que le Kartel. À vérifier : le popping accepté et 
+ le jury.\nhttps://www.southcontrol.it/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:South Control dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-21-20270130@poptrack
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:La Grande Tuerie #9
+LOCATION:LaPéniche\, 52 quai Saint-Cosme\, 71100 Chalon-sur-Saône
+DESCRIPTION:1vs1 all style et cypher king\, de 19h à 23h (aussi 2vs2 bre
+ aking). Inscription par téléphone ou sur la page Facebook de TSN. À v
+ érifier : le popping accepté\, le tarif et le jury.\nhttps://kepasa.fr/
+ events/le-battle-de-la-grande-tuerie-9-2027-01-30
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La Grande Tuerie #9 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

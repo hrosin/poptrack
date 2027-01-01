@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lof-02-20270205@poptrack
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Lack of Funk\, New Generation Battle
+LOCATION:Paris\, France
+DESCRIPTION:Locking / popping. Réservé aux danseurs qui ont moins de 5 
+ ans de battle dans leur style\, selon le règlement de décembre 2026. Ja
+ m de présélection puis 7 to smoke. À vérifier : la date\, Cyphly anno
+ nce encore cette édition le 16/01 alors que le calendrier plus récent d
+ e l’organisateur donne le 05/02.\nhttps://www.instagram.com/p/DhTKyCiKY
+ zD/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lack of Funk\, New Generation Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

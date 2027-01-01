@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-10-20270116@poptrack
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Battle hip-hop intercommunal
+LOCATION:Espace Bernard Giraudeau\, La Rochelle
+DESCRIPTION:Battle all styles : débutants de 10h à 13h\, intermédiaire
+ s et confirmés de 14h à 18h. À vérifier : le popping accepté\, les 
+ âges et le jury.\nhttps://kepasa.fr/events/battle-hip-hop-intercommunal-
+ 2027-01-16
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battle hip-hop intercommunal dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

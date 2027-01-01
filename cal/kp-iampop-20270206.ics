@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kp-iampop-20270206@poptrack
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:I Am Popping
+LOCATION:Cooltura\, Okopowa 7\, 80-748 Gdańsk
+DESCRIPTION:Battles popping en catégories Pro\, Beginners et Illusionary
+ \, les 6 et 7\, en 1vs1 selon le calendrier @whatbattlestoday. Aussi un P
+ ologne contre reste du monde\, des jams et des cyphers. Inscription ouver
+ te par le lien du compte Instagram. À vérifier : les horaires et le tar
+ if.\nhttps://kepasa.fr/events/i-am-popping-2027-02-06
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:I Am Popping dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

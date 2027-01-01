@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:clubbing-challenge-strasbourg-20270131@poptrack
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Battle Clubbing Challenge\, Club in Europe
+LOCATION:Les Ateliers Éclairés\, 4 rue de la Coopérative\, Strasbourg
+DESCRIPTION:Battle house\, pas de popping. Même jour que The Pop Session
+ . À vérifier : l’horaire\, 15h selon KEPASA et 20h selon Cyphly.\nhtt
+ ps://www.strasbourg.eu/evenement/-/entity/id/624363779/club-in-europe-202
+ 7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battle Clubbing Challenge\, Club in Europe dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:funky-chicken-2027-20270117@poptrack
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Funky Chicken 2027 (1vs1)
+LOCATION:WARP Shinjuku\, Tokyo
+DESCRIPTION:1vs1 popping (aussi locking\, waacking\, soul)\, sans limite 
+ d’âge. Ouverture 10h30\, début 11h15. Inscription en ligne avant le 1
+ 0/01 à 23h59 : 6 000 ¥ (7 000 ¥ sur place). 100 000 ¥ de prix au tota
+ l\, toutes catégories. À vérifier : la part du popping dans les prix.\
+ nhttps://www.feelintokyo.com/funkychicken
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Funky Chicken 2027 (1vs1) dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

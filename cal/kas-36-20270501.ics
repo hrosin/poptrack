@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-36-20270501@poptrack
+DTSTAMP:20270501T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+SUMMARY:Bolo One Move
+LOCATION:Bologne\, Italie
+DESCRIPTION:Battles hip-hop\, house\, funky style et mixstyle\, les 1er e
+ t 2 mai\, catégories confirmées par l’organisateur. À vérifier : le
+  popping dans la catégorie funky style\, la salle\, les horaires et le j
+ ury.\nhttps://kepasa.fr/events/bolo-one-move-2027-2027-05-01
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bolo One Move dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

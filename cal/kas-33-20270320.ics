@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-33-20270320@poptrack
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Mad Clash\, the Battle
+LOCATION:Scuola di danza MAD\, Via Carriona 448\, 54033 Carrare\, Italie
+DESCRIPTION:7 to smoke open all styles et 1vs1 débutants\, sur musique h
+ ip-hop. Inscription par formulaire. À vérifier : le popping accepté\, 
+ les horaires\, le tarif et le jury.\nhttps://kepasa.fr/events/mad-clash-t
+ he-battle-2027-03-20
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mad Clash\, the Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

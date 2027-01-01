@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kp-allinadam-20270313@poptrack
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:All In Adam Dance Championship
+LOCATION:Santa Maria da Feira\, Portugal
+DESCRIPTION:Battles le dimanche 14\, popping cité (aussi hip-hop\, locki
+ ng et house). Inscriptions à partir du 1er janvier. Même jour que Groov
+ e’N’Move. À vérifier : la salle\, le format\, les horaires et le ta
+ rif.\nhttps://kepasa.fr/events/all-in-adam-dance-championship-2027-2027-0
+ 3-13
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:All In Adam Dance Championship dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

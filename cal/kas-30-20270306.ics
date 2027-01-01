@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-30-20270306@poptrack
+DTSTAMP:20270306T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Double Trouble vol. 2
+LOCATION:ALL Club (Mellowpark)\, An der Wuhlheide 256\, 12555 Berlin
+DESCRIPTION:2vs2 all style adultes (aussi breaking)\, portes à 12h\, dé
+ but à 13h\, entrée 5 €. À vérifier : le popping accepté\, l’insc
+ ription et le jury.\nhttps://kepasa.fr/events/double-trouble-vol-2-2027-0
+ 3-06
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Double Trouble vol. 2 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

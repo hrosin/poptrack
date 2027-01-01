@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-19-20270130@poptrack
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Rootss Battle
+LOCATION:Espace Prévert\, 9 place du Miroir d’Eau\, 77176 Savigny-le-T
+ emple
+DESCRIPTION:2vs2 all styles\, duo du même département\, 2 000 € répa
+ rtis à partir du top 8. Présélections à 11h\, public à 14h\, entrée
+  contre un don alimentaire ou d’hygiène. À vérifier : le popping acc
+ epté et les âges.\nhttps://kepasa.fr/events/rootss-battle-2027-01-30
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rootss Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

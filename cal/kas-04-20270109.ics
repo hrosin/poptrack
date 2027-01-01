@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-04-20270109@poptrack
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Battle Sensation\, 3e édition
+LOCATION:Ciné Malraux\, 25 cours de la République\, 93140 Bondy
+DESCRIPTION:Deux 1vs1 all styles sur musique hip-hop (Bagarre et Universe
+ )\, 200 € par catégorie. Arrivée à 10h\, inscriptions closes à 11h3
+ 0\, début à 14h. 5 € pour les danseurs\, gratuit pour le public. À v
+ érifier : le popping accepté et les âges.\nhttps://kepasa.fr/events/ba
+ ttle-sensation-3rd-edition-2027-01-09
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battle Sensation\, 3e édition dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

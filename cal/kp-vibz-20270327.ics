@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kp-vibz-20270327@poptrack
+DTSTAMP:20270327T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Funky Vib’z\, battle funk styles
+LOCATION:VA School\, 8 Coron Croix\, 59770 Marly\, France
+DESCRIPTION:1vs1 popping\, 300 € au vainqueur. Inscription gratuite\, p
+ ar message Instagram ou e-mail : places limitées\, une seule catégorie 
+ par danseur. Arrivée 13h30\, présélections 14h30\, top 8 à 15h30. Pub
+ lic 5 €.\nhttps://kepasa.fr/events/funky-vib-z-battle-funk-styles-2027-
+ 03-27
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Funky Vib’z\, battle funk styles dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

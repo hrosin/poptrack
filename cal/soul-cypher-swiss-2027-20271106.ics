@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soul-cypher-swiss-2027-20271106@poptrack
+DTSTAMP:20271106T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Soul Cypher Swiss
+LOCATION:Zurich\, Suisse
+DESCRIPTION:Nouvelle date : samedi 6 novembre\, donnée par l’organisat
+ eur\, pour la dernière édition. Seul du breaking 2vs2 est annoncé à c
+ e jour. À vérifier : s’il y aura de l’all styles et la salle.\nhttp
+ s://indagame-events.github.io/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soul Cypher Swiss dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

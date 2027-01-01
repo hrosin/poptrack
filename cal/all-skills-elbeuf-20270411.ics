@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:all-skills-elbeuf-20270411@poptrack
+DTSTAMP:20270411T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Battle All Skills\, danse et cirque
+LOCATION:Cirque-Théâtre d’Elbeuf\, 2 rue Augustin Henry\, 76500 Elbeu
+ f
+DESCRIPTION:2vs2 qui associe un danseur et un artiste de cirque\, popping
+  accepté\, à 15h. Tu peux t’inscrire seul\, l’organisation forme le
+ s duos. 2 €. À vérifier : la date limite d’inscription.\nhttps://un
+ idivers.fr/event/battle-all-skills-association-impulsarte-cirque-theatre-
+ delbeuf-elbeuf-2027-04-11t1500000200/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battle All Skills\, danse et cirque dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

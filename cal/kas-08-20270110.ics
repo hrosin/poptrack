@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-08-20270110@poptrack
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Happy Battle Premium #1
+LOCATION:Salle Victor Jara\, Vaulx-en-Velin
+DESCRIPTION:1vs1 hip-hop all style (aussi breaking et krump)\, mixte dès
+  8 ans\, 100 € au vainqueur de chaque catégorie. Présélections à 13
+ h\, ouverture au public à 14h. Inscription gratuite pour les danseurs\, 
+ public 5 € en prévente\, 7 € sur place. À vérifier : le popping ac
+ cepté\, s’il y a une catégorie adulte à part et le jury all style.\n
+ https://kepasa.fr/events/happy-battle-premium-1-2027-01-10
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy Battle Premium #1 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

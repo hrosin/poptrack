@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kp-loop-20270619@poptrack
+DTSTAMP:20270619T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Loop the Break vol. 6
+LOCATION:Korjaamo\, Töölönkatu 51\, 00250 Helsinki
+DESCRIPTION:1vs1 popping (et 2vs2 breaking). À vérifier : les horaires\
+ , le jury\, le tarif et l’inscription.\nhttps://kepasa.fr/events/loop-t
+ he-break-vol-6-2027-06-19
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Loop the Break vol. 6 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

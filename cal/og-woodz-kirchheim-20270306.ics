@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:og-woodz-kirchheim-20270306@poptrack
+DTSTAMP:20270306T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:OG Woodz\, Woodland Qualifier
+LOCATION:Mehrgenerationenhaus Linde\, Alleenstraße 90\, Kirchheim unter 
+ Teck
+DESCRIPTION:1vs1 et 3vs3 hip-hop. Pas de catégorie popping. À vérifier
+  : si le popping est accepté\, l’horaire et le tarif.\nhttps://kepasa.
+ fr/events/og-woodz-the-woodland-qualifier-2027-03-06
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OG Woodz\, Woodland Qualifier dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:roll-of-the-dice-4-20270307@poptrack
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Roll of the Dice #4
+LOCATION:Kampnagel\, Jarrestraße 20\, Hambourg
+DESCRIPTION:Annoncé all styles par Cyphly\, mais les vidéos des éditio
+ ns passées montrent surtout du krump. À vérifier : le popping accepté
+ \, le format\, l’horaire et le jury.\nhttps://cyphly.com/id/events/8a69
+ d14d-77a2-4f54-8491-937ca1d7332d
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Roll of the Dice #4 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

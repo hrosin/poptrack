@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:azn-movez-berne-20270206@poptrack
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:AZN Movez Vol. 1
+LOCATION:Le Portier Club\, Aarbergergasse 35\, Berne
+DESCRIPTION:2vs2 hip-hop à 21h\, en club. Inscription par message Instag
+ ram. Pas de catégorie popping. À vérifier : si le popping est accepté
+  et le jury.\nhttps://kepasa.fr/events/azn-movez-vol-1-2027-02-06
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AZN Movez Vol. 1 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

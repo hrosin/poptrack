@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:h-quality-20270116@poptrack
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:H Quality\, battle 1vs1
+LOCATION:Salle des fêtes\, 11 avenue Foch\, 93360 Neuilly-Plaisance
+DESCRIPTION:1vs1 popping\, sélections à 10h30\, top 16 l’après-midi.
+  Préinscription en ligne obligatoire\, ouverte jusqu’au matin du battl
+ e\, 5 € sur place. À vérifier : le prix\, 1 000 € selon l’organis
+ ateur mais 500 € selon Cyphly.\nhttps://hquality.fr/battle-1vs1/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:H Quality\, battle 1vs1 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:btts-20270311@poptrack
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Back to the Style
+LOCATION:Real Collegio\, Piazza del Collegio 13\, Lucques\, Italie
+DESCRIPTION:1vs1 popping le samedi 13 mars : check-in de 9h à 13h30\, pr
+ ésélections 14h30\, finale 21h. Inscription en ligne seulement\, à 20 
+ € maintenant. Même week-end que la finale Juste Debout\, et Groove’N
+ ’Move tombe le 14. À vérifier : la clôture des inscriptions\, annonc
+ ée au 22/02 par Cyphly.\nhttps://www.backtothestyle.it/battle/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Back to the Style dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

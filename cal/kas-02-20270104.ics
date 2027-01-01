@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-02-20270104@poptrack
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Special One\, MC Hip Hop Contest (1vs1)
+LOCATION:Palazzo dei Congressi\, viale Virgilio 17\, Riccione\, Italie
+DESCRIPTION:1vs1 popping (plus de 16 ans)\, 300 € par catégorie. Séle
+ ctions vers 14h30\, finales à 21h30 au PlayHall. Les inscriptions sont c
+ loses depuis le 21/12 et rien ne se prend sur place : seulement pour rega
+ rder\, billet à la journée.\nhttps://www.mchiphopcontest.com/special-on
+ e-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Special One\, MC Hip Hop Contest (1vs1) dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

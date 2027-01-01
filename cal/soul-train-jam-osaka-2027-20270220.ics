@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soul-train-jam-osaka-2027-20270220@poptrack
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Soul Train Jam
+LOCATION:Minamisenba Cell\, 1-16-2 Minamisenba B1F\, Chuo-ku\, Osaka
+DESCRIPTION:1vs1 funk styles\, catégorie plus de 23 ans\, de 12h à 21h.
+  Check-in de 12h à 13h\, puis top 16. Inscription en ligne\, 4 000 ¥ et
+  une boisson. Stage de Gucchon et Boo la veille\, 5 000 ¥.\nhttps://form
+ s.gle/THy2PKnzSyoeAy3z8
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soul Train Jam dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

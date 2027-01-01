@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jdee-20270130@poptrack
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:J'dee Battle Vol. 1
+LOCATION:Bahnhofstraße 21\, 86470 Thannhausen\, Allemagne
+DESCRIPTION:Catégorie popping\, 100 € au vainqueur\, sans limite d’
+ âge. Entrée à 13h\, 15 € par catégorie\, 5 € pour le public. Insc
+ ription jusqu’au 16/01 par Instagram ou jdeebattle@gmx.de. Doriana et S
+ tivipop sont au jury. À vérifier : qui juge le popping et le rôle de R
+ eptaile.\nhttps://www.instagram.com/jdeebattle/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:J'dee Battle Vol. 1 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

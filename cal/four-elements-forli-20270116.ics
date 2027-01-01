@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:four-elements-forli-20270116@poptrack
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Four Elements Contest
+LOCATION:Deep’N’Dance Academy\, Via del Portonaccio 26\, Forlì
+DESCRIPTION:Battles adultes le samedi 16 : 1vs1 hip-hop\, 1vs1 house et c
+ rew vs crew\, inscriptions de 12h30 à 14h\, présélections à 14h30. Le
+  dimanche est surtout pour les moins de 18 ans. Pas de popping ni d’all
+  styles au programme. À vérifier : le jury.\nhttps://kepasa.fr/events/f
+ our-elements-contest-2027-2027-01-16
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Four Elements Contest dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

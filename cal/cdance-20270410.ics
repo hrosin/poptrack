@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdance-20270410@poptrack
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:CDance Battle Vol. 9
+LOCATION:Konferenzzentrum Schluefweg\, Schluefweg 10\, Kloten\, Suisse
+DESCRIPTION:2vs2 all styles et 1vs1 hip-hop\, samedi 10 avril. Inscriptio
+ n sur and8. À vérifier : le popping accepté en 2vs2\, les horaires et 
+ le tarif.\nhttps://and8.dance/fr/e/5786
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CDance Battle Vol. 9 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

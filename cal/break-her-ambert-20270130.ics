@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:break-her-ambert-20270130@poptrack
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Break’Her\, jam hip-hop / funk pour tous
+LOCATION:Studio XilOo Danse\, 22 bis rue du Montel\, 63600 Ambert
+DESCRIPTION:Petite jam hip-hop et funk ouverte à tous\, 3 €\, après u
+ n stage réservé aux filles. Même jour que J’dee. À vérifier : l’
+ heure\, 18h-20h selon KEPASA et 19h-21h selon la billetterie\, et la part
+  de funk.\nhttps://kepasa.fr/events/break-her-la-jam-hip-hop-funk-pour-to
+ us-2027-01-30
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break’Her\, jam hip-hop / funk pour tous dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

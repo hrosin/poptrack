@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:washngo-issy-20270226@poptrack
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Wash’N Go\, 1vs1 all styles
+LOCATION:35 rue Gabriel Péri\, Issy-les-Moulineaux
+DESCRIPTION:1vs1 all styles\, une autre date le 19 mars et la finale le 1
+ 1 juin. À vérifier : le popping accepté\, l’horaire et le jury.\nhtt
+ ps://cyphly.com/id/events/a16e4739-2016-40a0-b488-6b2102686bd2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wash’N Go\, 1vs1 all styles dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

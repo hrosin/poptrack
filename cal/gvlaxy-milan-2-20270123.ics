@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gvlaxy-milan-2-20270123@poptrack
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:GVLAXY Battle Vol. 2
+LOCATION:The Hemp Club\, Nolo 7\, Via Roggia Scagna 7\, 20127 Milan
+DESCRIPTION:1vs1 all styles sur musique hip-hop\, catégorie Open (l’au
+ tre est réservée aux moins de 21 ans). Une heure de cypher qualifie 6 d
+ anseurs en top 16\, les sélections les 10 autres. Inscription par formul
+ aire dans la bio Instagram. À vérifier : les horaires\, le tarif et le 
+ reste du jury.\nhttps://kepasa.fr/events/gvlaxy-battle-vol-2-2027-01-23
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GVLAXY Battle Vol. 2 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

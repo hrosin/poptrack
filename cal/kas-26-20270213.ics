@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-26-20270213@poptrack
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:The Cypher Experience
+LOCATION:Espace Edmond Michelet\, 1 rue Pierre Bérégovoy\, 91200 Athis-
+ Mons
+DESCRIPTION:Battle adultes (18 ans et plus) all club styles\, de 13h à 2
+ 0h : cypher\, 2vs2 puis finale en 1vs1. Festival plutôt house. À vérif
+ ier : le popping accepté\, le tarif et le jury.\nhttps://kepasa.fr/event
+ s/house-music-dance-festival-2027-the-cypher-experience-2027-02-13
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Cypher Experience dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

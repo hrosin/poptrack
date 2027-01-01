@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jd-tokyo-20270104@poptrack
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Juste Debout Tokyo (qualif 2vs2)
+LOCATION:Shibuya Stream Hall\, Tokyo\, Japon
+DESCRIPTION:Début à 12h\, Shibuya Stream Hall. Les gagnants vont à la 
+ finale de Paris. À vérifier : l’inscription\, pas encore ouverte sur 
+ la page vue.\nhttps://www.choomza.com/event/Juste-Debout-Tokyo-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juste Debout Tokyo (qualif 2vs2) dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

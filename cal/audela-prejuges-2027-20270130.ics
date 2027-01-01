@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:audela-prejuges-2027-20270130@poptrack
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Au-delà des Préjugés\, 25e édition
+LOCATION:Salle des Fêtes\, Casino de Montbenon\, allée Ernest-Ansermet 
+ 3\, 1003 Lausanne
+DESCRIPTION:3vs3 all style le samedi 30 à 20h\, 1vs1 hip-hop à 12h30. I
+ nscriptions à partir du 1er janvier sur addp.ch. Même week-end que J’
+ dee et The Pop Session. À vérifier : le popping accepté et les tarifs\
+ , pas encore annoncés.\nhttps://cyphly.com/id/events/799c88a1-025b-43f7-
+ 815e-46dfc794388b
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Au-delà des Préjugés\, 25e édition dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

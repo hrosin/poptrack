@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:express-20270410@poptrack
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Express Yourself Battle
+LOCATION:Impressive Expression Dance School\, Spitzenbergstr. 4\, 73084 S
+ alach
+DESCRIPTION:1vs1 all styles adultes (catégorie Masters)\, popping accept
+ é\, et tu passes sur ta musique en présélection : indique ton style en
+  t’inscrivant. Inscription ouverte sur and8 : 10 € jusqu’au 1er mar
+ s\, 15 € ensuite. Public 15 €. À vérifier : les horaires\, le jury 
+ et le DJ\, pas encore annoncés.\nhttps://and8.dance/fr/e/5765
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Express Yourself Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

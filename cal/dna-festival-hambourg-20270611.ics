@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dna-festival-hambourg-20270611@poptrack
+DTSTAMP:20270611T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:DNA Festival
+LOCATION:Bahnhof Pauli le vendredi\, Große Freiheit 36\, 22767 Hambourg 
+ le dimanche
+DESCRIPTION:2vs2 all style le vendredi 11 à 18h sur du R&B des années 9
+ 0\, 2vs2 hip-hop et breaking ensuite\, finales le dimanche. Inscription s
+ ur and8\, jusqu’à épuisement des places. À vérifier : le popping ac
+ cepté\, le tarif et le jury.\nhttps://and8.dance/fr/e/5626
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DNA Festival dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

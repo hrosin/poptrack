@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:popsession-0131-20270131@poptrack
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:The Pop Session (Nelson) au Premier Lieu
+LOCATION:Le Premier Lieu\, 19 route de Brumath\, Vendenheim
+DESCRIPTION:14h30-17h30\, 30 €. 19 route de Brumath. Inscription par me
+ ssage à @the_popsession.\nhttps://www.instagram.com/premierlieu/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Pop Session (Nelson) au Premier Lieu dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

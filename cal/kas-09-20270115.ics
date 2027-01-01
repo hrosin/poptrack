@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-09-20270115@poptrack
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Battle PIC
+LOCATION:Le PIC\, rue du Clos Four\, 63100 Clermont-Ferrand
+DESCRIPTION:1vs1 all styles\, popping cité par l’organisateur. Rendez-
+ vous danseurs à 18h30\, début à 19h30\, entrée 5 €. À vérifier : 
+ l’inscription et le tarif danseur.\nhttps://kepasa.fr/events/battle-pic
+ -2027-01-15
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battle PIC dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

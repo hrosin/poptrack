@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kp-viana-20270131@poptrack
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Viana Battle #4
+LOCATION:Centro Cultural de Viana do Castelo\, Portugal
+DESCRIPTION:Popping en 2vs2. Tarif réduit jusqu’au 10/01\, tarif norma
+ l du 11 au 27/01\, puis plein tarif payé sur place. Un seul des deux ins
+ crit et paie pour le duo. À vérifier : les montants et les horaires.\nh
+ ttps://kepasa.fr/events/viana-battle-4-2027-01-31
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Viana Battle #4 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

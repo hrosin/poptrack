@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:movement-arena-aarau-2027-20270523@poptrack
+DTSTAMP:20270523T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:The Movement Arena\, qualification Aarau
+LOCATION:Alte Reithalle\, Aarau
+DESCRIPTION:Qualification pour le battle d’Augst du 11 septembre\, pend
+ ant la Tanzfest d’Aarau. À vérifier : les catégories\, donc le poppi
+ ng\, les horaires et l’inscription.\nhttps://www.themovementarena.ch/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Movement Arena\, qualification Aarau dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

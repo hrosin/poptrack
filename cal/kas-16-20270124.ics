@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-16-20270124@poptrack
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Tell a Story\, the Battle
+LOCATION:BZZ Zofingen\, salle ZU25\, Zofingen\, Suisse
+DESCRIPTION:2vs2 all styles (et 1vs1 breaking) : check-in à 12h\, battle
+  de 13h à 20h. 1 200 CHF de prix au total. Inscription ouverte sur and8.
+  À vérifier : le popping accepté et les âges.\nhttps://kepasa.fr/even
+ ts/tell-a-story-the-battle-2027-01-24
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tell a Story\, the Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

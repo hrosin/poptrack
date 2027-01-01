@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:suresnes-danse-battle-2027-20270131@poptrack
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Battle Suresnes Danse
+LOCATION:Salle des fêtes de Suresnes
+DESCRIPTION:Battle de duos all styles à 15h\, places autour de 12 à 13\
+ ,50 €. À vérifier : comment participer et le jury.\nhttps://www.theat
+ re-suresnes.fr/spectacle/battle-suresnes-danse/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battle Suresnes Danse dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

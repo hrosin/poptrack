@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:new-year-jam-mannheim-20270106@poptrack
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Road to New Year Jam
+LOCATION:Kaisergarten\, Zehntstraße 28\, Mannheim
+DESCRIPTION:Session hip-hop freestyle pour tous les niveaux\, training et
+  cyphers\, de 17h à 21h. Apporte à manger et à boire. À vérifier : s
+ i le son te laisse de quoi popper.\nhttps://kepasa.fr/events/road-to-new-
+ year-jam-2027-01-06
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Road to New Year Jam dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

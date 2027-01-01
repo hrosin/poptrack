@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rb-dys-londres-2027-20271106@poptrack
+DTSTAMP:20271106T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Red Bull Dance Your Style\, finale mondiale
+LOCATION:Copper Box Arena\, Londres
+DESCRIPTION:Finale mondiale 1vs1 all styles\, popping compris\, avec 16 d
+ anseurs qualifiés ou invités : pour regarder. C’est le public qui vot
+ e. À vérifier : les billets\, la page indique complet avec une liste d
+ ’attente.\nhttps://www.redbull.com/int-en/events/red-bull-dance-your-st
+ yle-world-final-london-2027/event-guide
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Red Bull Dance Your Style\, finale mondiale dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

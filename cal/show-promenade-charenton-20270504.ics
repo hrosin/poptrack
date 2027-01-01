@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:show-promenade-charenton-20270504@poptrack
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Promenade obligatoire\, marche pour huit poppeurs
+LOCATION:Théâtre des 2 Rives\, Charenton-le-Pont
+DESCRIPTION:À 20h30. Cie par Terre (Anne Nguyen).\nhttps://openagenda.co
+ m/fr/calendrier-danse?lang=fr
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Promenade obligatoire\, marche pour huit poppeurs dans 7 jour
+ s
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hhf-italy-2027-20270410@poptrack
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:Hip Hop Festival Italy
+LOCATION:L’Aquila\, Italie
+DESCRIPTION:Battle freestyle all styles\, catégorie Open\, les 10 et 11.
+  Inscriptions à partir de janvier. À vérifier : le popping accepté\, 
+ la salle et le jury.\nhttps://kepasa.fr/events/hip-hop-festival-italy-202
+ 7-2027-04-10
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hip Hop Festival Italy dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

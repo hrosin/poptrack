@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-23-20270206@poptrack
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Shadow in the Circle\, qualif Milan
+LOCATION:Court MLN\, Via Risorgimento 77\, 20017 Rho\, Italie
+DESCRIPTION:2vs2 mix style et 1vs1 hip-hop\, de 15h à 21h\, métro Rho F
+ iera. Les gagnants vont à la finale en Sicile. À vérifier : le popping
+  accepté en mix style et l’inscription.\nhttps://kepasa.fr/events/shad
+ ow-in-the-circle-milano-qualifica-2027-02-06
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shadow in the Circle\, qualif Milan dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

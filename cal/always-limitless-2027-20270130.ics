@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:always-limitless-2027-20270130@poptrack
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ALWAYS: LIMITLESS
+LOCATION:The Shed at SW19\, 267 The Broadway\, Londres SW19 1SD
+DESCRIPTION:1vs1 all styles open\, avec de la musique popping\, hip-hop e
+ t krump\, de 13h à 20h30. Inscription sur Tickettailor. Même jour que J
+ ’dee. À vérifier : le tarif et le reste du jury.\nhttps://kepasa.fr/e
+ vents/always-limitless-2027-01-30
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ALWAYS: LIMITLESS dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

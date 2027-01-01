@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:only-dance-2027-20271028@poptrack
+DTSTAMP:20271028T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271101
+SUMMARY:Only Dance 2027\, coupe du monde popping IDO
+LOCATION:L’Escale Arena\, 2726 route de Longsard\, 69400 Arnas
+DESCRIPTION:Compétition de l’IDO avec une coupe du monde de popping\, 
+ du 28 au 31. À vérifier : les conditions pour s’inscrire et les caté
+ gories d’âge.\nhttps://kepasa.fr/events/only-dance-2027-street-dance-s
+ how-hip-hop-popping-2027-10-28
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Only Dance 2027\, coupe du monde popping IDO dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

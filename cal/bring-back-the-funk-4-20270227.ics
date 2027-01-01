@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bring-back-the-funk-4-20270227@poptrack
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Bring Back The Funk Vol. 4
+LOCATION:Goldsmiths Students’ Union\, 10 Dixon Road\, Londres SE14 6NW
+DESCRIPTION:1vs1 popping (aussi locking et waacking)\, de 13h à 18h30\, 
+ avec une fin en 7 to smoke. Inscription à 13h\, présélections à 13h30
+ \, 15 ou 20 £. C’est la veille du Kartel.\nhttps://kepasa.fr/events/br
+ ing-back-the-funk-vol-4-2027-02-27
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring Back The Funk Vol. 4 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

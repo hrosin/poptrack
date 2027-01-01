@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:show-guelma-20270205@poptrack
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Guelma\, Archive de corps qui dansent\, Cie Ardentes
+LOCATION:L’Illiade\, Illkirch-Graffenstaden
+DESCRIPTION:À 20h30. Danses hip-hop.\nhttps://illiade.com/wp-content/upl
+ oads/sites/2/2026/07/26_27_IlliadeBrochure-BDEF.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Guelma\, Archive de corps qui dansent\, Cie Ardentes dans 7 j
+ ours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

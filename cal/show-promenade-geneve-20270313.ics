@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:show-promenade-geneve-20270313@poptrack
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Promenade obligatoire\, marche pour huit poppeurs
+LOCATION:Comédie de Genève\, Suisse
+DESCRIPTION:À 20h\, festival Groove’N’Move. La veille du battle popp
+ ing du 14.\nhttps://www.compagnieparterre.fr/agenda
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Promenade obligatoire\, marche pour huit poppeurs dans 7 jour
+ s
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

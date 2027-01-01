@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-24-20270206@poptrack
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Urban Dance Festival\, HH Days
+LOCATION:Area Olimpica\, Viale Grande Torino\, 10064 Pinerolo\, Italie
+DESCRIPTION:Battles open le samedi 6 à partir de 16h : 2vs2 mixed style\
+ , 1vs1 expérimental\, hip-hop\, house et breaking. Le dimanche est pour 
+ les moins de 16 ans et les chorégraphies. À vérifier : le popping acce
+ pté et l’inscription.\nhttps://kepasa.fr/events/urban-dance-festival-t
+ he-hh-days-19e-edition-2027-02-06
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Urban Dance Festival\, HH Days dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

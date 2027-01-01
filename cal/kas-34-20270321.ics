@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-34-20270321@poptrack
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Créart Battle
+LOCATION:Sévelin 36\, Lausanne
+DESCRIPTION:1vs1 all styles\, portes à 13h (la catégorie hip-hop est r
+ éservée aux moins de 21 ans). Même jour que King on the Floor. À vér
+ ifier : le popping accepté et le jury.\nhttps://kepasa.fr/events/creart-
+ battle-2027-03-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Créart Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

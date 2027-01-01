@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-11-20270121@poptrack
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270208
+SUMMARY:Hip Open Dance
+LOCATION:Le Flow\, 1 rue de Fontenoy\, 59000 Lille
+DESCRIPTION:Festival du 21 janvier au 7 février au Flow et dans d’autr
+ es salles de Lille : battles\, ateliers (popping cité) et spectacles. Po
+ ur danser\, vois surtout le FRap Battle du 24. À vérifier : les autres 
+ battles du programme.\nhttps://kepasa.fr/events/hip-open-dance-2027-2027-
+ 01-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hip Open Dance dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

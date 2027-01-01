@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-13-20270123@poptrack
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Yautja Zone Battle
+LOCATION:Salle Doussineau\, 10 rue Maurice Halle\, 28000 Chartres
+DESCRIPTION:1vs1 all styles sur musique hip-hop\, avec un tour en 2vs2. A
+ rrivée à 12h30\, présélections à 13h sans retard possible\, public 
+ à 15h. Gratuit pour les danseurs qui passent les présélections\, 9 €
+  pour le public. À vérifier : le popping accepté et les âges.\nhttps:
+ //kepasa.fr/events/yautja-zone-battle-2027-01-23
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yautja Zone Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

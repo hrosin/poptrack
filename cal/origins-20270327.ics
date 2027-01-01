@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:origins-20270327@poptrack
+DTSTAMP:20270327T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Battle Origin's 6
+LOCATION:CCN d’Orléans\, 37 rue du Bourdon Blanc\, 45000 Orléans
+DESCRIPTION:1vs1 all styles à 15h. Inscription danseurs et billets (publ
+ ic 5 €) sur BilletWeb. Même jour que Funky Vib’z. À vérifier : le 
+ popping accepté.\nhttps://indagame-events.github.io/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battle Origin's 6 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

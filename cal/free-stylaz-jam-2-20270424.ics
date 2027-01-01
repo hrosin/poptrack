@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:free-stylaz-jam-2-20270424@poptrack
+DTSTAMP:20270424T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Free Stylaz Jam vol. 2
+LOCATION:Rottenburg am Neckar\, Allemagne
+DESCRIPTION:1vs1 hip-hop et 1vs1 breaking. Pas de catégorie popping. À 
+ vérifier : la salle\, les horaires et si le popping est accepté.\nhttps
+ ://kepasa.fr/events/free-stylaz-jam-vol-2-2027-04-24
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Free Stylaz Jam vol. 2 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:joat-montreal-2027-20270831@poptrack
+DTSTAMP:20270831T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270907
+SUMMARY:JOAT Festival
+LOCATION:Montréal\, Canada
+DESCRIPTION:Dates annoncées mais encore à confirmer. Festival avec batt
+ le popping \; la catégorie enfants ne te concerne pas.\nhttps://www.bonj
+ ourquebec.com/en/listing/events/joat-festival-international-de-street-dan
+ ce/2c1z
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JOAT Festival dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

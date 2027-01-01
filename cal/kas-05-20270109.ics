@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-05-20270109@poptrack
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Be The One\, spéciale Antilles
+LOCATION:Théâtre de La Merise\, Trappes
+DESCRIPTION:Présélections à 10h\, battle à 14h. 6 € pour les danseu
+ rs\, 10 € pour le public. À vérifier : les styles (Cyphly cite breaki
+ ng\, afro\, hip-hop et krump\, pas le popping) et les âges.\nhttps://kep
+ asa.fr/events/be-the-one-edition-speciale-antilles-2027-01-09
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Be The One\, spéciale Antilles dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

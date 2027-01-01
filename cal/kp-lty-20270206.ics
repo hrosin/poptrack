@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kp-lty-20270206@poptrack
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Light the Year Battles vol. 2
+LOCATION:Kaunas\, Lituanie
+DESCRIPTION:1vs1 popping ouvert à tous\, 300 € au vainqueur. 30 € l
+ ’inscription\, 5 € par catégorie en plus\, avant le 29/01 par formul
+ aire. À vérifier : la salle et les horaires.\nhttps://kepasa.fr/events/
+ light-the-year-battles-vol-2-2027-02-06
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Light the Year Battles vol. 2 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

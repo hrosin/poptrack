@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:process-dat-sound-2027-20270605@poptrack
+DTSTAMP:20270605T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Battle Process Dat Sound
+LOCATION:Théâtre Silvia Monfort\, 106 rue Brancion\, 75015 Paris
+DESCRIPTION:Battle all styles avec musiciens live. Préqualifs à 17h\, b
+ attle à 20h. Danseurs : 7 €\, inscription par e-mail à process.dat.so
+ und@gmail.com. Public : 10 ou 12 €. À vérifier : le popping accepté.
+ \nhttps://75.agendaculturel.fr/danse/battle-process-dat-sound.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battle Process Dat Sound dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:show-macera-selestat-20270122@poptrack
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Macéra (hip-hop contemporain)
+LOCATION:Les Tanzmatten\, Sélestat
+DESCRIPTION:Spectacle de hip-hop contemporain. Heure à vérifier.\nhttps
+ ://www.jds.fr/strasbourg/agenda/danse-35_B
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macéra (hip-hop contemporain) dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

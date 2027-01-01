@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-03-20270105@poptrack
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Gate8 Experimental Battle
+LOCATION:Centro Benedetto Acquarone\, Via Pio X 26\, 16043 Chiavari\, Ita
+ lie
+DESCRIPTION:1vs1 et 2vs2 all styles\, catégorie plus de 16 ans\, de 15h 
+ à 22h. Sélections en cypher\, duos du 2vs2 tirés au sort par le jury. 
+ Inscription par formulaire sur la page KEPASA ou à gate8event@gmail.com.
+  À vérifier : le popping accepté et le tarif.\nhttps://kepasa.fr/event
+ s/gate8-experimental-battle-2027-01-05
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gate8 Experimental Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kp-serres-20270110@poptrack
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Groove the Moove\, édition Serres
+LOCATION:Movement Dance Center\, Serres\, Grèce
+DESCRIPTION:1vs1 popping ouvert à tous\, battles de 14h à 18h. Atelier 
+ de Chris Kross à 14h.\nhttps://kepasa.fr/events/groove-the-moove-serres-
+ edition-2027-01-10
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Groove the Moove\, édition Serres dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

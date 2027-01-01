@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ascension-20270116@poptrack
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Battle Ascension Vol. 1
+LOCATION:Salle Aimable Cuvelier\, rue Raymond Spas\, 62218 Loison-sous-Le
+ ns
+DESCRIPTION:Funky styles\, réservé aux plus de 18 ans (il y a aussi du 
+ hip-hop). Le prix passe de 200 à 500 €. Portes à 14h\, présélection
+ s à 15h. Inscription par le lien du compte Instagram. À vérifier : le 
+ format et le tarif.\nhttps://www.instagram.com/_battle.ascension_/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battle Ascension Vol. 1 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wos-20270206@poptrack
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Wall of Sound
+LOCATION:Annexe du Palais des Sports\, Besançon
+DESCRIPTION:3vs3 all styles (600 €)\, aussi 3vs3 breaking et krump. Poi
+ ntage 13h30\, début 18h\, entrée gratuite. Pas de 1vs1 ni de catégorie
+  popping annoncés. À vérifier : ces détails viennent de Cyphly seulem
+ ent \; jury et inscription.\nhttps://cyphly.com/id/events/05bd3aad-a744-4
+ 0a3-9aab-09b2b2ea75b3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wall of Sound dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

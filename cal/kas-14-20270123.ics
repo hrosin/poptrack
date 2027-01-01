@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-14-20270123@poptrack
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Who You Want?
+LOCATION:Espace Jean Racine\, Saint-Rémy-lès-Chevreuse
+DESCRIPTION:1vs1 all styles (aussi en niveau débutant)\, qualifications 
+ en cypher. À vérifier : le popping accepté\, les horaires\, l’inscri
+ ption\, le jury et la salle.\nhttps://kepasa.fr/events/who-you-want-2027-
+ 01-23
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Who You Want? dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:winter-battle-caen-20270109@poptrack
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Winter Battle
+LOCATION:MJC Chemin Vert\, Le Sillon\, rue d’Isigny\, Caen
+DESCRIPTION:2vs2 all styles\, tu t’inscris seul. Rendez-vous à 14h\, p
+ rix libre\, pas de prix en argent. À vérifier : le popping accepté\, K
+ EPASA le classe en breaking.\nhttps://kepasa.fr/events/winter-battle-2027
+ -01-09
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Winter Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

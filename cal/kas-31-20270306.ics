@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-31-20270306@poptrack
+DTSTAMP:20270306T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Breaking Bora Battle
+LOCATION:Montedoro Shopping Center\, Muggia\, Italie
+DESCRIPTION:2vs2 all styles\, début à 9h30\, 500 €. À vérifier : le
+  lieu (centre commercial Montedoro)\, le popping accepté et les âges.\n
+ https://kepasa.fr/events/breaking-bora-battle-2nd-edition-2027-03-06
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breaking Bora Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

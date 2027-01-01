@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pink-funky-weekend-2027-20270505@poptrack
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270510
+SUMMARY:Pink Funky Weekend
+LOCATION:Hip Hop Arts\, 18 impasse Saint-Roch\, 31400 Toulouse
+DESCRIPTION:Festival funk et locking du 5 au 9 mai : battles\, jams\, mas
+ terclasses\, concerts et DJ sets. Pass sur HelloAsso. Même week-end que 
+ Battle of Attitude. À vérifier : s’il y a du popping (seul le locking
+  est cité)\, les horaires\, les tarifs et le jury.\nhttps://kepasa.fr/ev
+ ents/pink-funky-weekend-2027-2027-05-05
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pink Funky Weekend dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kymia-20270116@poptrack
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Battle KYMIA
+LOCATION:Proviedanse Sud\, 12 rue Meyrueis\, 34000 Montpellier
+DESCRIPTION:1vs1 « urbain contre académique »\, catégorie adultes\, d
+ e 17h à 21h. Inscription avant le 11/01 par message à @proviedansesud\,
+  avec ton style et ta musique. 5 € pour danser\, 8 € pour le public\,
+  en espèces. Tous les styles urbains sont acceptés.\nhttps://kepasa.fr/
+ events/battle-kymia-2027-01-16
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battle KYMIA dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

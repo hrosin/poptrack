@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kp-ubattle-20270226@poptrack
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:U-Battle
+LOCATION:Gastezena\, Jaialai Kalea 22\, Saint-Sébastien
+DESCRIPTION:Battles le samedi 27\, de 13h à 21h environ : 1vs1 Illusiona
+ ry Dance (animation\, robot\, waving\, liquid)\, puis 2vs2 all styles. 90
+ 0 € au total. Même week-end que le Kartel. À vérifier : pas de caté
+ gorie nommée popping.\nhttps://kepasa.fr/events/u-battle-2027-2027-02-26
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U-Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

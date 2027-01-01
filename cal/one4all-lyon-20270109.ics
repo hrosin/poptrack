@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one4all-lyon-20270109@poptrack
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:One4All Battle
+LOCATION:Boomrang\, 5 rue de l’Épée\, 69003 Lyon
+DESCRIPTION:1vs1 all styles\, top 8\, présélections à 16h. Inscription
+  gratuite\, entrée 4\,60 €. À vérifier : le popping accepté.\nhttps
+ ://kepasa.fr/events/one4all-battle-2027-01-09-33f10f
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:One4All Battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

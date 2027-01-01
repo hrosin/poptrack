@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kas-25-20270213@poptrack
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Dance Battle FL vol. 4
+LOCATION:Jugendtreff Camäleon\, Fabrikweg 3\, 9490 Vaduz\, Liechtenstein
+DESCRIPTION:2vs2 all style\, catégorie adultes dès 15 ans\, de 13h à 1
+ 7h. Inscription sur and8. À vérifier : le popping accepté\, le tarif e
+ t le jury.\nhttps://kepasa.fr/events/dance-battle-fl-vol-4-2027-02-13
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dance Battle FL vol. 4 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dancealive-final-2027-20270417@poptrack
+DTSTAMP:20270417T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:Dance Alive\, dernière qualif et finale (17-18 avril)
+LOCATION:Finale : Ryogoku Kokugikan\, Tokyo
+DESCRIPTION:Très gros événement : dernière qualification le 17 à Shi
+ buya Stream\, finale le 18 au Ryogoku Kokugikan. À vérifier : la catég
+ orie popping adulte (annoncée par Cyphly seulement)\, les horaires et l
+ ’inscription.\nhttps://dancealivejapan.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dance Alive\, dernière qualif et finale (17-18 avril) dans 7
+  jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

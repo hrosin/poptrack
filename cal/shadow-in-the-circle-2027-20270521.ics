@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:shadow-in-the-circle-2027-20270521@poptrack
+DTSTAMP:20270521T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:Shadow in the Circle\, 18e édition
+LOCATION:CDSHotels Città del Mare\, Terrasini
+DESCRIPTION:Trois jours de stages\, battles et soirées en Sicile\, avec 
+ Mr. Wiggles parmi les invités. À vérifier : les catégories de battle\
+ , donc le popping\, l’inscription et les tarifs.\nhttps://www.instagram
+ .com/shadowinthecircle/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shadow in the Circle\, 18e édition dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

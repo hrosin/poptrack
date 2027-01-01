@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jd-nl-20270227@poptrack
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Juste Debout Pays-Bas (qualif 2vs2)
+LOCATION:Annabel\, Schiestraat 20\, Rotterdam
+DESCRIPTION:Annabel\, Schiestraat 20\, présélections le 27. Veille du K
+ artel à Genève.\nhttps://www.dancemogul.com/juste-debout-2027-dashboard
+ /
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juste Debout Pays-Bas (qualif 2vs2) dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

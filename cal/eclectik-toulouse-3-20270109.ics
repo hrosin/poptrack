@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclectik-toulouse-3-20270109@poptrack
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Eclectik Battle\, 3e édition
+LOCATION:Ldanse\, 18 impasse Saint-Roch\, 31400 Toulouse
+DESCRIPTION:1vs1 all styles ouvert à toutes les danses\, de 14h à 17h30
+ . Le vainqueur choisit un partenaire pour une finale en 2vs2 contre les d
+ eux juges. Stage avec Isma. Inscription sur HelloAsso. À vérifier : le 
+ tarif et les noms des juges.\nhttps://kepasa.fr/events/eclectik-battle-ed
+ ition-3-2027-01-09
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eclectik Battle\, 3e édition dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

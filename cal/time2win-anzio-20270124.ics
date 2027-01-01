@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:time2win-anzio-20270124@poptrack
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Time2Win\, stages et battle
+LOCATION:CST Danza\, Anzio\, Italie
+DESCRIPTION:1vs1 all style open\, et un stage de popping avec Sano dans l
+ a journée. Prix en argent. À vérifier : les horaires\, le tarif et le 
+ jury.\nhttps://cyphly.com/id/events/04ac2283-8745-48e4-b1f3-9a55dd2dbf8b
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Time2Win\, stages et battle dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

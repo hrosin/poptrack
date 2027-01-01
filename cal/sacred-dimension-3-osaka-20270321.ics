@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sacred-dimension-3-osaka-20270321@poptrack
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Sacred Dimension\, Portal III
+LOCATION:Umekita Roots\, Osaka
+DESCRIPTION:Battle international de tutting et de finger styles\, 1vs1 se
+ lon le calendrier @whatbattlestoday\, pas de catégorie popping. À véri
+ fier : l’ouverture des inscriptions\, annoncée bientôt\, les horaires
+  et le tarif.\nhttps://www.instagram.com/sacred_dimension_/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sacred Dimension\, Portal III dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

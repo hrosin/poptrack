@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kp-funkexp-20270116@poptrack
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Reunion Camp vol. 5\, The Funk Experiment
+LOCATION:Jesenice\, Tchéquie
+DESCRIPTION:2vs2 funk styles\, ateliers popping dans la journée. À part
+ ir du top 8\, chaque tour impose une contrainte surprise. Inscription en 
+ ligne\, 300 CZK.\nhttps://kepasa.fr/events/reunion-camp-vol-5-the-funk-ex
+ periment-2027-01-16
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reunion Camp vol. 5\, The Funk Experiment dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:red-bull-combo-2027-20270130@poptrack
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Red Bull Combo
+LOCATION:Maison des Métallos\, 94 rue Jean-Pierre Timbaud\, 75011 Paris
+DESCRIPTION:Battle de crews 5vs5 all styles : plutôt pour regarder. À v
+ érifier : les horaires\, les billets et les crews.\nhttps://www.redbull.
+ com/fr-fr/events/red-bull-combo-france
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Red Bull Combo dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
