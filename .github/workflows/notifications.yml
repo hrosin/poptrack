@@ -1,5 +1,8 @@
 name: Notifications
 on:
+  push:
+    branches: [main]
+    paths: ['data/**']
   schedule:
     - cron: '7 18 * * *'
       timezone: "Europe/Paris"
