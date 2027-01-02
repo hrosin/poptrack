@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:The Movement Arena\, qualification Aarau
 LOCATION:Alte Reithalle\, Aarau
-DESCRIPTION:Qualification pour le battle d’Augst du 11 septembre\, pend
- ant la Tanzfest d’Aarau. À vérifier : les catégories\, donc le poppi
- ng\, les horaires et l’inscription.\nhttps://www.themovementarena.ch/
+DESCRIPTION:Breaking seulement (1vs1 pros dès 16 ans) : pas de popping. 
+ Qualification pour le battle d’Augst du 11 septembre\, pendant la Tanzf
+ est d’Aarau.\nhttps://and8.dance/en/e/5482
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

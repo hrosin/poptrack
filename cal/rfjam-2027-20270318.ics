@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rfjam-2027-20270318@poptrack
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:RFJAM\, Radikal Forze Jam
+LOCATION:Center Expo\, Da Nang
+DESCRIPTION:Catégorie popping le vendredi 19 (Bionic Boogie) : préséle
+ ctions\, top 16\, puis 7 to smoke contre les catégories tutting et junio
+ r. Tarif réduit jusqu’au 10 janvier. À vérifier : le jury\, les prix
+  et la date limite.\nhttps://rfjamsummerjam.com/RFJAM
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RFJAM\, Radikal Forze Jam dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

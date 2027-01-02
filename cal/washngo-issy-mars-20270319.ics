@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:washngo-issy-mars-20270319@poptrack
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Wash’N Go\, édition de mars
+LOCATION:35 rue Gabriel Péri\, 92130 Issy-les-Moulineaux
+DESCRIPTION:1vs1 all styles mensuel\, finale de la saison le 11 juin. À 
+ vérifier : le popping accepté\, l’horaire\, le tarif et le jury.\nhtt
+ ps://cyphly.com/id/events/0b0f3c90-7b2d-4a67-8ac4-6447316b51ab
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wash’N Go\, édition de mars dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

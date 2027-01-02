@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pop-on-battle-2027-20271107@poptrack
+DTSTAMP:20271107T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Pop On Battle 2027
+LOCATION:Séoul\, Corée du Sud
+DESCRIPTION:1vs1 popping\, date annoncée par l’organisateur. À vérif
+ ier : la salle (Rolling Hall à Séoul en 2026)\, le jury\, l’inscripti
+ on et le tarif\, pas encore annoncés.\nhttps://www.instagram.com/p/Dho4Y
+ c0IdTp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pop On Battle 2027 dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

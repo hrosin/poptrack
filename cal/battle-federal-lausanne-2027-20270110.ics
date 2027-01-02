@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:battle-federal-lausanne-2027-20270110@poptrack
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Battle Fédéral
+LOCATION:Flash Room\, chemin d’Entre-Bois 10\, 1018 Lausanne
+DESCRIPTION:Plutôt à regarder : 4 équipes régionales\, chaque juge ch
+ oisit 4 danseurs de son canton. Portes à 15h\, session à 15h30\, battle
+ s à 16h30\, entrée libre. À vérifier : le popping accepté et si on p
+ eut tenter la sélection sans habiter en Suisse.\nhttps://cyphly.com/id/e
+ vents/4c187ac1-3267-4d8c-afd5-4a6da3d2f1aa
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battle Fédéral dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -9,11 +9,11 @@ DTSTAMP:20270109T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Take The Lead 14
-LOCATION:Brno\, Tchéquie
+LOCATION:Babylon\, Brno
 DESCRIPTION:Catégorie funk\, aussi hip-hop\, house et dancehall\, selon 
  le calendrier @whatbattlestoday. Inscription sur czechdance.org. À véri
- fier : le popping dans la catégorie funk\, la salle\, les horaires\, le 
- tarif et le jury.\nhttps://czechdance.org/prihlasky/
+ fier : le popping dans la catégorie funk\, les horaires\, le tarif et le
+  jury.\nhttps://czechdance.org/prihlasky/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

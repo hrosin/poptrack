@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:panic39-anniversary-2027-20271016@poptrack
+DTSTAMP:20271016T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Panic 39\, 28e anniversaire
+LOCATION:Los Angeles\, États-Unis
+DESCRIPTION:Journée hip-hop avec battles de danse\, en Californie du Sud
+ . Le popping est cité par In Da Game seulement. À vérifier : la catég
+ orie popping\, la salle\, les horaires et l’inscription.\nhttps://panic
+ 39.com/pages/anniversary
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Panic 39\, 28e anniversaire dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

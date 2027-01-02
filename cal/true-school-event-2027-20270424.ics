@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PopTrack//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:true-school-event-2027-20270424@poptrack
+DTSTAMP:20270424T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:True School Event\, 17e édition
+LOCATION:La Friche la Belle de Mai\, Marseille
+DESCRIPTION:2vs2 all styles. Présélections le samedi 24 à 16h (inscrip
+ tion 10 €)\, finales le dimanche 25 de 14h30 à 19h\, prix en argent. I
+ nscription par e-mail à treizieme-cercle@hotmail.fr. À vérifier : le p
+ opping accepté et le jury.\nhttps://www.instagram.com/p/Dhqudcog93D/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:True School Event\, 17e édition dans 7 jours
+TRIGGER:-P6DT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

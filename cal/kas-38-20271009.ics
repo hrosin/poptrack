@@ -9,11 +9,10 @@ DTSTAMP:20271009T000000Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
 SUMMARY:Battle of the Capital\, finale
-LOCATION:Bruxelles\, Belgique
+LOCATION:GC De Platoo\, Bruxelles
 DESCRIPTION:1vs1 open style sur musique africaine uniquement\, avec les g
- agnants des qualifications. À vérifier : la salle et l’horaire.\nhttp
- s://kepasa.fr/events/battle-of-the-capital-championship-final-2027-2027-1
- 0-09
+ agnants des qualifications. À vérifier : l’horaire.\nhttps://kepasa.f
+ r/events/battle-of-the-capital-championship-final-2027-2027-10-09
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
